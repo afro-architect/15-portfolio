@@ -28,8 +28,16 @@ section{padding:3.5rem 5vw;max-width:1200px;margin:auto;border-top:1px solid var
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:.6rem 1.2rem;border-radius:4px;text-decoration:none;border:0;cursor:pointer;font:inherit}
 .btn:hover{background:var(--teal);color:#fff}
 form{display:grid;gap:.8rem;max-width:520px}input,select,textarea{padding:.6rem;border:1px solid var(--ink);border-radius:4px;font:inherit;background:#fff}
-.player{position:sticky;bottom:0;background:var(--ink);color:#fff;padding:.5rem 5vw;display:flex;gap:1rem;align-items:center}
 footer{padding:3rem 5vw;text-align:center;background:var(--ink);color:#fff}
 .hidden{display:none}
-@media(max-width:700px){nav{flex-direction:column;gap:.4rem}.hero{aspect-ratio:16/10}}
+.about{display:grid;grid-template-columns:minmax(200px,340px) 1fr;gap:2rem;align-items:start}
+.about img{width:100%;border-radius:6px;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;margin-top:1rem}
+.gallery a{display:block;background:var(--tint);border-radius:6px;overflow:hidden}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gallery.contain img{object-fit:contain}
+details{margin:1.5rem 0;border-top:1px solid var(--rule);padding-top:1rem}
+summary{cursor:pointer;font:700 1.15rem "Space Grotesk",sans-serif}
+.badge{max-width:320px;height:auto;border-radius:6px;display:block;margin-top:1rem}
+@media(max-width:700px){nav{flex-direction:column;gap:.4rem}.hero{aspect-ratio:16/10}.about{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
