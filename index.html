@@ -158,23 +158,24 @@
 <div class="grid">
 <article class="card"><img src="images/afroarchitects_website.jpeg" alt="Afro-Architects course website" loading="lazy"><div><h3>Building in Architecture guide</h3><p>A self-paced course for Black architecture students and aspiring architects, with 14 modules and 80+ lessons on architecture school, accreditation and licensure, studio skills, resources, and building community. Each module pairs lessons with class discussion and shared files, with candid guidance on funding, belonging, and burnout.</p><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div></article>
 <article class="card"><img src="images/cv_image.jpeg" alt="Interactive CV" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
-<article class="card"><img src="images/Cagp1.jpg" alt="Cards Against Group Projects" loading="lazy"><div><h3>Cards Against Group Projects</h3><p>A web-based classroom game.</p></div></article>
-<article class="card"><img src="images/codequest_website.jpeg" alt="CodeQuest website" loading="lazy"><div><h3>CodeQuest</h3></div></article>
-<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/codequest_website.mp4" type="video/mp4"></video><div><h3>CodeQuest walkthrough</h3></div></article>
+<article class="card">
+<button class="card-btn" id="openCagp" aria-haspopup="dialog">
+<span class="badge-count">4 photos &rsaquo;</span>
+<img src="images/Cagp1.jpg" alt="Cards Against Group Projects" loading="lazy">
+<div><h3>Cards Against Group Projects</h3><p>A web-based classroom game. Tap to view.</p></div>
+</button>
+</article>
+<article class="card">
+<button class="card-btn" id="openCq" aria-haspopup="dialog">
+<span class="badge-count">2 items &rsaquo;</span>
+<img src="images/codequest_website.jpeg" alt="CodeQuest website" loading="lazy">
+<div><h3>CodeQuest</h3><p>Tap to view.</p></div>
+</button>
+</article>
 <article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/ai_bubble_website.mp4" type="video/mp4"></video><div><h3>AI bubble</h3></div></article>
 <article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video><div><h3>Comic classifier</h3></div></article>
 <article class="card"><div><h3>Early self-taught work</h3><p>JSFiddle experiments and early projects showing progress over time.</p><a href="https://github.com/lesliemo">See GitHub</a></div></article>
 </div>
-
-<details>
-<summary>Cards Against Group Projects screenshots</summary>
-<div class="gallery contain">
-<a href="images/Cagp1.jpg" target="_blank" rel="noopener"><img src="images/Cagp1.jpg" alt="Cards Against Group Projects screenshot 1" loading="lazy"></a>
-<a href="images/Cagp2.jpg" target="_blank" rel="noopener"><img src="images/Cagp2.jpg" alt="Cards Against Group Projects screenshot 2" loading="lazy"></a>
-<a href="images/Cagp3.jpg" target="_blank" rel="noopener"><img src="images/Cagp3.jpg" alt="Cards Against Group Projects screenshot 3" loading="lazy"></a>
-<a href="images/Cagp4.jpg" target="_blank" rel="noopener"><img src="images/Cagp4.jpg" alt="Cards Against Group Projects screenshot 4" loading="lazy"></a>
-</div>
-</details>
 
 <details>
 <summary>Building in Architecture screenshots</summary>
@@ -414,6 +415,30 @@
 </div>
 </dialog>
 
+<dialog id="cagpDialog" aria-labelledby="cagpCap">
+<div class="modal-body">
+<button class="modal-close" id="closeCagp" aria-label="Close modal">&times;</button>
+<img id="cagpImg" src="images/Cagp1.jpg" alt="Cards Against Group Projects">
+<div class="modal-controls">
+<button class="modal-btn" id="prevCagp">&lsaquo; Prev</button>
+<p class="modal-caption" id="cagpCap">Cards Against Group Projects (1 of 4)</p>
+<button class="modal-btn" id="nextCagp">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="cqDialog" aria-labelledby="cqCap">
+<div class="modal-body">
+<button class="modal-close" id="closeCq" aria-label="Close modal">&times;</button>
+<img id="cqImg" src="images/codequest_website.jpeg" alt="CodeQuest website">
+<div class="modal-controls">
+<button class="modal-btn" id="prevCq">&lsaquo; Prev</button>
+<p class="modal-caption" id="cqCap">CodeQuest website (1 of 2)</p>
+<button class="modal-btn" id="nextCq">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
 <section id="contact">
 <p class="label">07</p><h2>Contact</h2>
 <p><a href="mailto:monicaleslie.pro@gmail.com">monicaleslie.pro@gmail.com</a> &middot; <a href="https://afro-architect.github.io/CV/">View CV</a></p>
@@ -473,6 +498,16 @@ gallery({dlg:'graphicDialog',img:'graphicImg',cap:'graphicCap',open:'openGraphic
 {src:'images/xitlaly.png',cap:'Xitlaly (1 of 3)'},
 {src:'images/boyce.jpg',cap:'Boyce (2 of 3)'},
 {src:'images/cinemagraph.gif',cap:'Cinemagraph (3 of 3)'}]});
+
+gallery({dlg:'cagpDialog',img:'cagpImg',cap:'cagpCap',open:'openCagp',close:'closeCagp',prev:'prevCagp',next:'nextCagp',data:[
+{src:'images/Cagp1.jpg',cap:'Cards Against Group Projects (1 of 4)'},
+{src:'images/Cagp2.jpg',cap:'Cards Against Group Projects (2 of 4)'},
+{src:'images/Cagp3.jpg',cap:'Cards Against Group Projects (3 of 4)'},
+{src:'images/Cagp4.jpg',cap:'Cards Against Group Projects (4 of 4)'}]});
+
+gallery({dlg:'cqDialog',img:'cqImg',cap:'cqCap',open:'openCq',close:'closeCq',prev:'prevCq',next:'nextCq',data:[
+{src:'images/codequest_website.jpeg',cap:'CodeQuest website (1 of 2)'},
+{src:'images/codequest_website.mp4',video:true,cap:'CodeQuest walkthrough (2 of 2)'}]});
 </script>
 </body>
 </html>
