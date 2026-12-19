@@ -209,9 +209,14 @@
 </article>
 <article class="card"><img src="images/nested bowls.png" alt="Nested ceramic bowls" loading="lazy"><div><h3>Ceramics</h3></div></article>
 <article class="card"><img src="images/screenprinting.jpg" alt="Screenprinting" loading="lazy"><div><h3>Screenprinting</h3></div></article>
-<article class="card"><img src="images/poster.png" alt="Poster design" loading="lazy"><div><h3>Poster design</h3></div></article>
+<article class="card">
+<button class="card-btn" id="openGD" aria-haspopup="dialog">
+<span class="badge-count">4 pieces &rsaquo;</span>
+<img src="images/xitlaly.png" alt="Graphic design: Xitlaly" loading="lazy">
+<div><h3>Graphic Design</h3><p>Portraits, animation, and pictograms. Tap to view.</p><p class="tags">GRAPHIC DESIGN &middot; ILLUSTRATION</p></div>
+</button>
+</article>
 <article class="card"><img src="images/podcast.png" alt="Podcast graphic" loading="lazy"><div><h3>Podcast</h3></div></article>
-<article class="card"><img src="images/pictograms.png" alt="Pictogram designs" loading="lazy"><div><h3>Pictograms</h3></div></article>
 </div>
 </section>
 
@@ -236,6 +241,18 @@
 <button class="modal-btn" id="prevF">&lsaquo; Prev</button>
 <p class="modal-caption" id="foodCap">Pompano (1 of 6)</p>
 <button class="modal-btn" id="nextF">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="gdDialog" aria-labelledby="gdCap">
+<div class="modal-body">
+<button class="modal-close" id="closeGD" aria-label="Close modal">&times;</button>
+<img id="gdImg" src="images/xitlaly.png" alt="Graphic design">
+<div class="modal-controls">
+<button class="modal-btn" id="prevG">&lsaquo; Prev</button>
+<p class="modal-caption" id="gdCap">Xitlaly (1 of 4)</p>
+<button class="modal-btn" id="nextG">Next &rsaquo;</button>
 </div>
 </div>
 </dialog>
@@ -296,6 +313,21 @@ fDlg.addEventListener('close',()=>fVid.pause());
 document.getElementById('prevF').onclick=()=>setF(fIdx-1);
 document.getElementById('nextF').onclick=()=>setF(fIdx+1);
 fDlg.onclick=(e)=>{if(e.target===fDlg)fDlg.close()};
+
+const gData=[
+{src:'images/xitlaly.png',cap:'Xitlaly (1 of 4)'},
+{src:'images/boyce.jpg',cap:'Boyce (2 of 4)'},
+{src:'images/cinemagraph.gif',cap:'Cinemagraph (3 of 4)'},
+{src:'images/pictograms.png',cap:'Pictograms (4 of 4)'}
+];
+let gIdx=0;
+const gDlg=document.getElementById('gdDialog'),gImg=document.getElementById('gdImg'),gCap=document.getElementById('gdCap');
+function setG(i){gIdx=(i+gData.length)%gData.length;gImg.src=gData[gIdx].src;gCap.textContent=gData[gIdx].cap}
+document.getElementById('openGD').onclick=()=>{setG(0);gDlg.showModal()};
+document.getElementById('closeGD').onclick=()=>gDlg.close();
+document.getElementById('prevG').onclick=()=>setG(gIdx-1);
+document.getElementById('nextG').onclick=()=>setG(gIdx+1);
+gDlg.onclick=(e)=>{if(e.target===gDlg)gDlg.close()};
 </script>
 </body>
 </html>
