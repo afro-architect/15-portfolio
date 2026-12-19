@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}</style>
+<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -70,20 +70,27 @@
 
 <details>
 <summary>Student work</summary>
-<div class="gallery" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/lava_student_demo.mp4" type="video/mp4"></video><figcaption>Lava</figcaption></figure>
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/milk_student_demo.mp4" type="video/mp4"></video><figcaption>Milk</figcaption></figure>
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/paper_circuit_students.mp4" type="video/mp4"></video><figcaption>Paper circuit</figcaption></figure>
-<figure style="margin:0"><img src="images/scratch.gif" alt="Scratch project" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#fff"><figcaption>Scratch</figcaption></figure>
+<div class="vgrid">
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/lava_student_demo.mp4" type="video/mp4"></video><figcaption>Lava</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/milk_student_demo.mp4" type="video/mp4"></video><figcaption>Milk</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_circuit_students.mp4" type="video/mp4"></video><figcaption>Paper circuit</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/catapult.mp4" type="video/mp4"></video><figcaption>Catapult</figcaption></figure>
+<figure><img src="images/catapult2_students.jpeg" alt="Catapult students 2" loading="lazy"><figcaption>Catapult 2</figcaption></figure>
+<figure><img src="images/catapult3_students.jpeg" alt="Catapult students 3" loading="lazy"><figcaption>Catapult 3</figcaption></figure>
+<figure><video controls muted loop playsinline preload="none"><source src="images/walking_water_student_demo.mp4" type="video/mp4"></video><figcaption>Walking water</figcaption></figure>
+<figure><img src="images/robot_dog_student.jpeg" alt="Robot dog student project" loading="lazy"><figcaption>Robot dog</figcaption></figure>
+<figure><img src="images/scratch.gif" alt="Scratch project" loading="lazy"><figcaption>Scratch</figcaption></figure>
 </div>
 </details>
 
 <details>
 <summary>Live demonstrations</summary>
-<div class="gallery" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/paper_copter.mp4" type="video/mp4"></video><figcaption>Paper copter</figcaption></figure>
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/bionic_hand.mp4" type="video/mp4"></video><figcaption>Bionic hand</figcaption></figure>
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/paper_circuit_demo.mp4" type="video/mp4"></video><figcaption>Paper circuit demo</figcaption></figure>
+<div class="vgrid">
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_copter.mp4" type="video/mp4"></video><figcaption>Paper copter</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/bionic_hand.mp4" type="video/mp4"></video><figcaption>Bionic hand</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/bionic_hand_demo.mp4" type="video/mp4"></video><figcaption>Bionic hand demo</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_circuit_demo.mp4" type="video/mp4"></video><figcaption>Paper circuit demo</figcaption></figure>
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_circuit_poppy_demo.mp4" type="video/mp4"></video><figcaption>Paper circuit poppy demo</figcaption></figure>
 </div>
 </details>
 </section>
@@ -99,18 +106,76 @@
 <article class="card"><a href="images/ascd_rubric.png" target="_blank" rel="noopener"><img src="images/ascd_rubric.png" alt="ASCD rubric" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>ASCD Rubric</h3></div></article>
 <article class="card"><a href="images/wireframe.png" target="_blank" rel="noopener"><img src="images/wireframe.png" alt="Wireframe" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>Wireframe</h3></div></article>
 <article class="card"><a href="images/pictograms.png" target="_blank" rel="noopener"><img src="images/pictograms.png" alt="Pictograms" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>Pictograms</h3></div></article>
-<article class="card soon"><div><h3>More curriculum samples coming soon</h3><p>HTML/CSS/JS, Python, robotics, AI literacy, and data visualization units.</p></div></article>
 </div>
+
+<details>
+<summary>Web design curriculum</summary>
+<div class="gallery contain">
+<a href="images/page-structure-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/page-structure-web-curriculum.jpeg" alt="Web curriculum: page structure" loading="lazy"></a>
+<a href="images/content-in-page-structure-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/content-in-page-structure-web-curriculum.jpeg" alt="Web curriculum: content in page structure" loading="lazy"></a>
+<a href="images/content-block-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/content-block-web-curriculum.jpeg" alt="Web curriculum: content block" loading="lazy"></a>
+<a href="images/grids-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/grids-web-curriculum.jpeg" alt="Web curriculum: grids" loading="lazy"></a>
+<a href="images/form-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/form-web-curriculum.jpeg" alt="Web curriculum: forms" loading="lazy"></a>
+<a href="images/text_hierarchy_web_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/text_hierarchy_web_curriculum.jpeg" alt="Web curriculum: text hierarchy" loading="lazy"></a>
+</div>
+</details>
+
+<details>
+<summary>CodeQuest curriculum</summary>
+<div class="gallery contain">
+<a href="images/codequest-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/codequest-curriculum.jpeg" alt="CodeQuest curriculum" loading="lazy"></a>
+<a href="images/codequest_website_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/codequest_website_curriculum.jpeg" alt="CodeQuest website curriculum 1" loading="lazy"></a>
+<a href="images/codequest_website_curriculum2.jpeg" target="_blank" rel="noopener"><img src="images/codequest_website_curriculum2.jpeg" alt="CodeQuest website curriculum 2" loading="lazy"></a>
+<a href="images/codequest_website_curriculum3.jpeg" target="_blank" rel="noopener"><img src="images/codequest_website_curriculum3.jpeg" alt="CodeQuest website curriculum 3" loading="lazy"></a>
+<a href="images/codequest_website_curriculum4.jpeg" target="_blank" rel="noopener"><img src="images/codequest_website_curriculum4.jpeg" alt="CodeQuest website curriculum 4" loading="lazy"></a>
+</div>
+</details>
+
+<details>
+<summary>No-tech coding &amp; UI curriculum</summary>
+<div class="gallery contain">
+<a href="images/no_tech_coding_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/no_tech_coding_curriculum.jpeg" alt="No-tech coding curriculum" loading="lazy"></a>
+<a href="images/no_tech_ui_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/no_tech_ui_curriculum.jpeg" alt="No-tech UI curriculum 1" loading="lazy"></a>
+<a href="images/no_tech_ui_curriculum2.jpeg" target="_blank" rel="noopener"><img src="images/no_tech_ui_curriculum2.jpeg" alt="No-tech UI curriculum 2" loading="lazy"></a>
+</div>
+</details>
+
+<details>
+<summary>Paper circuit curriculum</summary>
+<div class="gallery contain">
+<a href="images/paper_circuit_poppy_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/paper_circuit_poppy_curriculum.jpeg" alt="Paper circuit poppy curriculum" loading="lazy"></a>
+<a href="images/paper_circuit_poppy_graphic_design.jpeg" target="_blank" rel="noopener"><img src="images/paper_circuit_poppy_graphic_design.jpeg" alt="Paper circuit poppy graphic design" loading="lazy"></a>
+</div>
+</details>
+
+<div class="grid" style="margin-top:1.4rem"><article class="card soon"><div><h3>More curriculum samples coming soon</h3><p>Python, robotics, AI literacy, and data visualization units.</p></div></article></div>
 <img class="badge" src="images/adobe_education_trainer.png" alt="Adobe Education Trainer badge" loading="lazy">
 </section>
 
 <section id="code">
 <p class="label">03</p><h2>Code projects</h2>
 <div class="grid">
-<article class="card"><div><h3>Building in Architecture guide</h3><p>A self-paced course for Black architecture students and aspiring architects, with 14 modules and 80+ lessons on architecture school, accreditation and licensure, studio skills, resources, and building community. Each module pairs lessons with class discussion and shared files, with candid guidance on funding, belonging, and burnout.</p><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div></article>
-<article class="card"><img src="images/website.png" alt="Screenshot of a website project" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
+<article class="card"><img src="images/afroarchitects_website.jpeg" alt="Afro-Architects course website" loading="lazy"><div><h3>Building in Architecture guide</h3><p>A self-paced course for Black architecture students and aspiring architects, with 14 modules and 80+ lessons on architecture school, accreditation and licensure, studio skills, resources, and building community. Each module pairs lessons with class discussion and shared files, with candid guidance on funding, belonging, and burnout.</p><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div></article>
+<article class="card"><img src="images/cv_image.jpeg" alt="Interactive CV" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
+<article class="card"><img src="images/codequest_website.jpeg" alt="CodeQuest website" loading="lazy"><div><h3>CodeQuest</h3></div></article>
+<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/codequest_website.mp4" type="video/mp4"></video><div><h3>CodeQuest walkthrough</h3></div></article>
+<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/ai_bubble_website.mp4" type="video/mp4"></video><div><h3>AI bubble</h3></div></article>
+<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video><div><h3>Comic classifier</h3></div></article>
 <article class="card"><div><h3>Early self-taught work</h3><p>JSFiddle experiments and early projects showing progress over time.</p><a href="https://github.com/lesliemo">See GitHub</a></div></article>
 </div>
+
+<details>
+<summary>Building in Architecture screenshots</summary>
+<div class="gallery contain">
+<a href="images/afroarchitects_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitects_website.jpeg" alt="Afro-Architects screenshot 1" loading="lazy"></a>
+<a href="images/afroarchitets2_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets2_website.jpeg" alt="Afro-Architects screenshot 2" loading="lazy"></a>
+<a href="images/afroarchitets3_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets3_website.jpeg" alt="Afro-Architects screenshot 3" loading="lazy"></a>
+<a href="images/afroarchitets4_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets4_website.jpeg" alt="Afro-Architects screenshot 4" loading="lazy"></a>
+<a href="images/afroarchitets5_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets5_website.jpeg" alt="Afro-Architects screenshot 5" loading="lazy"></a>
+<a href="images/afroarchitets6_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets6_website.jpeg" alt="Afro-Architects screenshot 6" loading="lazy"></a>
+<a href="images/afroarchitets7_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets7_website.jpeg" alt="Afro-Architects screenshot 7" loading="lazy"></a>
+</div>
+</details>
 </section>
 
 <section id="architecture">
@@ -247,14 +312,14 @@
 </article>
 <article class="card">
 <button class="card-btn" id="openFood" aria-haspopup="dialog">
-<span class="badge-count">6 items &rsaquo;</span>
+<span class="badge-count">7 items &rsaquo;</span>
 <img src="images/pompano.jpg" alt="Pompano" loading="lazy">
 <div><h3>Food &amp; Kitchen Experiments</h3><p>Pompano, empanadas, dumplings, spiced paruppu, dal, and baked pies. Tap to view.</p><p class="tags">CULINARY &middot; RECIPES</p></div>
 </button>
 </article>
 <article class="card">
 <button class="card-btn" id="openCeramics" aria-haspopup="dialog">
-<span class="badge-count">3 items &rsaquo;</span>
+<span class="badge-count">4 items &rsaquo;</span>
 <img src="images/cover_photo.png" alt="Ceramic horno" loading="lazy">
 <div><h3>Ceramics</h3><p>Horno, nested bowls, and a lidded jar. Tap to view.</p><p class="tags">CERAMICS &middot; HANDBUILDING</p></div>
 </button>
@@ -272,16 +337,19 @@
 
 <details>
 <summary>Augmented reality</summary>
-<div style="max-width:720px;margin-top:1rem">
-<div style="position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/kBz47XsKvkM" title="Augmented reality project" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
-<p style="margin-top:.5rem"><a href="https://youtu.be/kBz47XsKvkM" target="_blank" rel="noopener">Watch on YouTube</a></p>
+<div class="vgrid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+<figure><video controls muted loop playsinline preload="none"><source src="images/ar controller.mp4" type="video/mp4"></video><figcaption>AR controller</figcaption></figure>
+<figure><div style="position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/kBz47XsKvkM" title="Augmented reality project" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><figcaption><a href="https://youtu.be/kBz47XsKvkM" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>
 </div>
 </details>
 
 <details>
 <summary>Personal builds</summary>
-<div class="gallery" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-<figure style="margin:0"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000"><source src="images/solar_bot_personal.mp4" type="video/mp4"></video><figcaption>Solar bot</figcaption></figure>
+<div class="vgrid">
+<figure><video controls muted loop playsinline preload="metadata"><source src="images/solar_bot_personal.mp4" type="video/mp4"></video><figcaption>Solar bot</figcaption></figure>
+<figure><video controls muted loop playsinline preload="none"><source src="images/3d_printed_6-valve_engine_wip_demo.mp4" type="video/mp4"></video><figcaption>3D printed 6-valve engine (work in progress)</figcaption></figure>
+<figure><video controls muted loop playsinline preload="none"><source src="images/laser_cut.mp4" type="video/mp4"></video><figcaption>Laser cut</figcaption></figure>
+<figure><video controls muted loop playsinline preload="none"><source src="images/cat_dj.mp4" type="video/mp4"></video><figcaption>Cat DJ</figcaption></figure>
 </div>
 </details>
 </section>
@@ -304,7 +372,7 @@
 <img id="foodImg" src="images/pompano.jpg" alt="Food and kitchen experiments">
 <div class="modal-controls">
 <button class="modal-btn" id="prevF">&lsaquo; Prev</button>
-<p class="modal-caption" id="foodCap">Pompano (1 of 6)</p>
+<p class="modal-caption" id="foodCap">Pompano (1 of 7)</p>
 <button class="modal-btn" id="nextF">Next &rsaquo;</button>
 </div>
 </div>
@@ -316,7 +384,7 @@
 <img id="ceramicsImg" src="images/cover_photo.png" alt="Ceramics">
 <div class="modal-controls">
 <button class="modal-btn" id="prevC">&lsaquo; Prev</button>
-<p class="modal-caption" id="ceramicsCap">Horno (1 of 3)</p>
+<p class="modal-caption" id="ceramicsCap">Horno (1 of 4)</p>
 <button class="modal-btn" id="nextC">Next &rsaquo;</button>
 </div>
 </div>
@@ -356,9 +424,14 @@ document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-press
 document.querySelectorAll('#g .card').forEach(c=>c.classList.toggle('hidden',btn.dataset.f!=='all'&&c.dataset.cat!==btn.dataset.f))});
 
 function gallery(o){let i=0;const d=document.getElementById(o.dlg),im=document.getElementById(o.img),cp=document.getElementById(o.cap);
-function set(n){i=(n+o.data.length)%o.data.length;im.src=o.data[i].src;cp.textContent=o.data[i].cap}
-document.getElementById(o.open).onclick=()=>{o.data.forEach(x=>{new Image().src=x.src});set(0);d.showModal()};
+const vd=document.createElement('video');vd.controls=true;vd.muted=true;vd.loop=true;vd.playsInline=true;vd.preload='metadata';vd.style.cssText='display:none;max-height:75vh;max-width:100%;border-radius:4px;background:#111';im.parentNode.insertBefore(vd,im);
+function set(n){i=(n+o.data.length)%o.data.length;const x=o.data[i];vd.pause();
+if(x.video){im.style.display='none';vd.style.display='block';vd.src=x.src;vd.play().catch(()=>{})}
+else{vd.style.display='none';im.style.display='block';im.src=x.src}
+cp.textContent=x.cap}
+document.getElementById(o.open).onclick=()=>{o.data.filter(x=>!x.video).forEach(x=>{new Image().src=x.src});set(0);d.showModal()};
 document.getElementById(o.close).onclick=()=>d.close();
+d.addEventListener('close',()=>vd.pause());
 document.getElementById(o.prev).onclick=()=>set(i-1);
 document.getElementById(o.next).onclick=()=>set(i+1);
 d.onclick=e=>{if(e.target===d)d.close()}}
@@ -370,17 +443,19 @@ gallery({dlg:'quiltDialog',img:'modalImg',cap:'modalCap',open:'openQuilts',close
 {src:'images/quilting.jpeg',cap:'Community quilt collection (4 of 4)'}]});
 
 gallery({dlg:'foodDialog',img:'foodImg',cap:'foodCap',open:'openFood',close:'closeFood',prev:'prevF',next:'nextF',data:[
-{src:'images/pompano.jpg',cap:'Pompano (1 of 6)'},
-{src:'images/empanadas.jpg',cap:'Handmade empanadas (2 of 6)'},
-{src:'images/dumplings.jpg',cap:'Steamed dumplings (3 of 6)'},
-{src:'images/paruppu.jpg',cap:'Spiced paruppu (4 of 6)'},
-{src:'images/dal.jpg',cap:'Homestyle dal (5 of 6)'},
-{src:'images/pie.jpeg',cap:'Fresh baked pie (6 of 6)'}]});
+{src:'images/pompano.jpg',cap:'Pompano (1 of 7)'},
+{src:'images/empanadas.jpg',cap:'Handmade empanadas (2 of 7)'},
+{src:'images/dumplings.jpg',cap:'Steamed dumplings (3 of 7)'},
+{src:'images/paruppu.jpg',cap:'Spiced paruppu (4 of 7)'},
+{src:'images/dal.jpg',cap:'Homestyle dal (5 of 7)'},
+{src:'images/pie.jpeg',cap:'Fresh baked pie (6 of 7)'},
+{src:'images/pie.mp4',video:true,cap:'Pie video (7 of 7)'}]});
 
 gallery({dlg:'ceramicsDialog',img:'ceramicsImg',cap:'ceramicsCap',open:'openCeramics',close:'closeCeramics',prev:'prevC',next:'nextC',data:[
-{src:'images/cover_photo.png',cap:'Horno (1 of 3)'},
-{src:'images/nested bowls.png',cap:'Nested bowls (2 of 3)'},
-{src:'images/lidded jar.png',cap:'Lidded jar (3 of 3)'}]});
+{src:'images/cover_photo.png',cap:'Horno (1 of 4)'},
+{src:'images/cover_photo.mp4',video:true,cap:'Horno video (2 of 4)'},
+{src:'images/nested bowls.png',cap:'Nested bowls (3 of 4)'},
+{src:'images/lidded jar.png',cap:'Lidded jar (4 of 4)'}]});
 
 gallery({dlg:'graphicDialog',img:'graphicImg',cap:'graphicCap',open:'openGraphic',close:'closeGraphic',prev:'prevG',next:'nextG',data:[
 {src:'images/xitlaly.png',cap:'Xitlaly (1 of 3)'},
