@@ -39,29 +39,33 @@
 
 <section id="teaching">
 <p class="label">01</p><h2>Teaching &amp; student work</h2>
-<!-- ============================================================
-  STUDENT WORK PLACEHOLDER (Monica: upload your own media here)
-  1. Put photos/videos in images/student-work/ (use compressed .webp/.jpg and short .mp4).
-  2. Copy the card template below into the grid for each project.
-  3. Use data-cat="coding", "robotics" or "design". To enable filter buttons, uncomment the .chips block.
-  4. Get media releases; avoid student names/faces unless permitted.
-
-  <article class="card" data-cat="coding">
-    <img src="images/student-work/FILENAME.webp" alt="Describe what the image shows" loading="lazy">
-    <div><h3>Project title</h3><p>One-line learning goal. Grade band.</p><p class="tags">PYTHON &middot; GRADES 6-8</p></div>
-  </article>
-  ============================================================ -->
-<!--
-<div class="chips" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="coding">Coding</button><button aria-pressed="false" data-f="robotics">Robotics</button><button aria-pressed="false" data-f="design">Design</button></div>
--->
+<div class="chips" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="robotics">Robotics</button><button aria-pressed="false" data-f="coding">Coding</button><button aria-pressed="false" data-f="design">Design</button></div>
 <div class="grid" id="g">
-<article class="card soon"><div><h3>Student work gallery coming soon</h3><p>Coding, robotics, and design projects from my classes.</p></div></article>
+<article class="card" data-cat="robotics">
+<video autoplay muted loop playsinline preload="metadata"><source src="images/Ferris_wheel.mp4" type="video/mp4"></video>
+<div><h3>Motorized Ferris Wheel</h3><p>Lego Spike Prime build demonstrating gear ratios, structural stability, and Scratch-based motor speed control.</p><p class="tags">ROBOTICS &middot; BLOCK CODING</p></div>
+</article>
+<article class="card" data-cat="robotics">
+<video autoplay muted loop playsinline preload="metadata"><source src="images/light_matrix.mp4" type="video/mp4"></video>
+<div><h3>LED Light Matrix Animation</h3><p>Interactive 3x3 light matrix triggered through custom sensor loops and event blocks.</p><p class="tags">ROBOTICS &middot; SENSORS &middot; SCRATCH</p></div>
+</article>
+<article class="card" data-cat="robotics">
+<video autoplay muted loop playsinline preload="metadata"><source src="images/Rover.mp4" type="video/mp4"></video>
+<div><h3>Autonomous Rover</h3><p>Multi-wheel drive base built for obstacle avoidance, navigation challenges, and autonomous locomotion.</p><p class="tags">ROBOTICS &middot; ENGINEERING</p></div>
+</article>
+<article class="card" data-cat="robotics">
+<video autoplay muted loop playsinline preload="metadata"><source src="images/Explorer.mp4" type="video/mp4"></video>
+<div><h3>Explorer Bot</h3><p>Student engineering prototype testing linkage mechanisms, gear articulation, and motor balance.</p><p class="tags">ROBOTICS &middot; MECHANICAL DESIGN</p></div>
+</article>
+<article class="card" data-cat="design">
+<img src="images/game design.png" alt="Game design project board" loading="lazy">
+<div><h3>Interactive Game Design</h3><p>Hands-on visual storytelling and game mechanic prototyping.</p><p class="tags">DESIGN &middot; INTERACTION</p></div>
+</article>
 </div>
 </section>
 
 <section id="curriculum">
 <p class="label">02</p><h2>Curriculum</h2>
-<!-- PLACEHOLDER: replace each card with a real unit. Add links to lesson plan PDFs/slides. -->
 <div class="grid">
 <article class="card soon"><div><h3>Curriculum samples coming soon</h3><p>HTML/CSS/JS, Python, robotics, AI literacy, and data visualization units.</p></div></article>
 </div>
@@ -165,16 +169,33 @@
 <section id="making">
 <p class="label">06</p><h2>Creative projects</h2>
 <div class="grid">
+<article class="card">
+<button class="card-btn" id="openQuilts" aria-haspopup="dialog">
+<span class="badge-count">4 photos &rsaquo;</span>
+<img src="images/quilts.jpg" alt="Quilts draped over wooden armchairs" loading="lazy">
+<div><h3>Quilts &amp; Textile Design</h3><p>Hand-pieced African mudcloth, calligraphy runners, and collaborative community quilts. Tap to view gallery.</p><p class="tags">TEXTILES &middot; PATTERN MAKING</p></div>
+</button>
+</article>
 <article class="card"><img src="images/empanadas.jpg" alt="Homemade empanadas" loading="lazy"><div><h3>Kitchen experiments</h3></div></article>
-<article class="card"><img src="images/quilting.jpeg" alt="Quilting project" loading="lazy"><div><h3>Quilting</h3></div></article>
 <article class="card"><img src="images/nested bowls.png" alt="Nested ceramic bowls" loading="lazy"><div><h3>Ceramics</h3></div></article>
 <article class="card"><img src="images/screenprinting.jpg" alt="Screenprinting" loading="lazy"><div><h3>Screenprinting</h3></div></article>
 <article class="card"><img src="images/poster.png" alt="Poster design" loading="lazy"><div><h3>Poster design</h3></div></article>
 <article class="card"><img src="images/podcast.png" alt="Podcast graphic" loading="lazy"><div><h3>Podcast</h3></div></article>
 <article class="card"><img src="images/pictograms.png" alt="Pictogram designs" loading="lazy"><div><h3>Pictograms</h3></div></article>
-<article class="card"><img src="images/game design.png" alt="Game design concept" loading="lazy"><div><h3>Game design</h3></div></article>
 </div>
 </section>
+
+<dialog id="quiltDialog" aria-labelledby="modalCap">
+<div class="modal-body">
+<button class="modal-close" id="closeQuilt" aria-label="Close modal">&times;</button>
+<img id="modalImg" src="images/quilts.jpg" alt="Quilts draped over armchairs">
+<div class="modal-controls">
+<button class="modal-btn" id="prevQ">&lsaquo; Prev</button>
+<p class="modal-caption" id="modalCap">Quilts draped over armchairs (1 of 4)</p>
+<button class="modal-btn" id="nextQ">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
 
 <section id="contact">
 <p class="label">07</p><h2>Contact</h2>
@@ -196,6 +217,21 @@ b.onclick=()=>{v.muted=!v.muted;b.innerHTML=v.muted?'&#128263; Sound off':'&#128
 document.querySelectorAll('.chips button').forEach(btn=>btn.onclick=()=>{
 document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===btn));
 document.querySelectorAll('#g .card').forEach(c=>c.classList.toggle('hidden',btn.dataset.f!=='all'&&c.dataset.cat!==btn.dataset.f))});
+
+const qData=[
+{src:'images/quilts.jpg',cap:'Quilts draped over armchairs (1 of 4)'},
+{src:'images/mudcloth_quilt.jpg',cap:'Handcrafted African mudcloth wall-hanging (2 of 4)'},
+{src:'images/japanese_quilt.jpg',cap:'Asian calligraphy quilted runner on cutting mat (3 of 4)'},
+{src:'images/quilting.jpeg',cap:'Community quilt collection (4 of 4)'}
+];
+let qIdx=0;
+const dlg=document.getElementById('quiltDialog'),mImg=document.getElementById('modalImg'),mCap=document.getElementById('modalCap');
+function setQ(i){qIdx=(i+qData.length)%qData.length;mImg.src=qData[qIdx].src;mCap.textContent=qData[qIdx].cap}
+document.getElementById('openQuilts').onclick=()=>{setQ(0);dlg.showModal()};
+document.getElementById('closeQuilt').onclick=()=>dlg.close();
+document.getElementById('prevQ').onclick=()=>setQ(qIdx-1);
+document.getElementById('nextQ').onclick=()=>setQ(qIdx+1);
+dlg.onclick=(e)=>{if(e.target===dlg)dlg.close()};
 </script>
 </body>
 </html>

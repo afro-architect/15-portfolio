@@ -20,11 +20,12 @@ section{padding:3.5rem 5vw;max-width:1200px;margin:auto;border-top:1px solid var
 .chips button{border:1px solid var(--ink);background:none;border-radius:999px;padding:.3rem .9rem;cursor:pointer;font:inherit}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
-.card{background:var(--tint);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--tint);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;position:relative}
 .card img,.card video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .card div{padding:1rem}.card h3{font-size:1.1rem}.card p{margin:.3rem 0;font-size:.95rem}
 .tags{font:.75rem "JetBrains Mono",monospace;color:var(--teal)}
-.soon{border:2px dashed var(--rule);background:transparent;justify-content:center;text-align:center;min-height:200px}
+.card-btn{cursor:pointer;text-align:left;border:0;font:inherit;color:inherit;padding:0;background:none;display:flex;flex-direction:column;width:100%}
+.badge-count{position:absolute;top:10px;right:10px;background:rgba(30,30,30,.85);color:#fff;font:600 .75rem "JetBrains Mono",monospace;padding:.2rem .5rem;border-radius:4px;letter-spacing:.05em}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:.6rem 1.2rem;border-radius:4px;text-decoration:none;border:0;cursor:pointer;font:inherit}
 .btn:hover{background:var(--teal);color:#fff}
 form{display:grid;gap:.8rem;max-width:520px}input,select,textarea{padding:.6rem;border:1px solid var(--ink);border-radius:4px;font:inherit;background:#fff}
@@ -39,5 +40,14 @@ footer{padding:3rem 5vw;text-align:center;background:var(--ink);color:#fff}
 details{margin:1.5rem 0;border-top:1px solid var(--rule);padding-top:1rem}
 summary{cursor:pointer;font:700 1.15rem "Space Grotesk",sans-serif}
 .badge{max-width:320px;height:auto;border-radius:6px;display:block;margin-top:1rem}
+dialog{border:0;border-radius:8px;padding:0;max-width:min(90vw,900px);width:100%;background:var(--ink);color:#fff;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(0,0,0,.75);backdrop-filter:blur(4px)}
+.modal-body{position:relative;display:flex;flex-direction:column;align-items:center;padding:1.5rem}
+.modal-body img{max-height:70vh;max-width:100%;object-fit:contain;border-radius:4px;display:block}
+.modal-controls{display:flex;justify-content:space-between;width:100%;align-items:center;margin-top:1rem;gap:1rem}
+.modal-btn{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:4px;padding:.4rem .9rem;cursor:pointer;font:inherit}
+.modal-btn:hover{background:rgba(255,255,255,.15)}
+.modal-close{position:absolute;top:10px;right:10px;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1;padding:.3rem}
+.modal-caption{font:500 .9rem "Inter",sans-serif;text-align:center;margin:0;color:#e5e5e5}
 @media(max-width:700px){nav{flex-direction:column;gap:.4rem}.hero{aspect-ratio:16/10}.about{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
