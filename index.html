@@ -123,7 +123,7 @@
 </details>
 
 <details>
-<summary>Drawings, sections &amp; site</summary>
+<summary>Representation studies</summary>
 <div class="gallery contain">
 <a href="images/site_map.png" target="_blank" rel="noopener"><img src="images/site_map.png" alt="Site map" loading="lazy"></a>
 <a href="images/plan draft 3.png" target="_blank" rel="noopener"><img src="images/plan draft 3.png" alt="Plan draft 3" loading="lazy"></a>
@@ -196,9 +196,9 @@
 </article>
 <article class="card">
 <button class="card-btn" id="openFood" aria-haspopup="dialog">
-<span class="badge-count">5 dishes &rsaquo;</span>
+<span class="badge-count">6 items &rsaquo;</span>
 <img src="images/empanadas.jpg" alt="Golden homemade empanadas" loading="lazy">
-<div><h3>Food &amp; Kitchen Experiments</h3><p>Homemade empanadas, dumplings, spiced paruppu, dal, and baked pies. Tap to view recipes &amp; dishes.</p><p class="tags">CULINARY &middot; RECIPES</p></div>
+<div><h3>Food &amp; Kitchen Experiments</h3><p>Pomfret, empanadas, dumplings, spiced paruppu, dal, and baked pies. Tap to view.</p><p class="tags">CULINARY &middot; RECIPES</p></div>
 </button>
 </article>
 <article class="card"><img src="images/nested bowls.png" alt="Nested ceramic bowls" loading="lazy"><div><h3>Ceramics</h3></div></article>
@@ -224,10 +224,11 @@
 <dialog id="foodDialog" aria-labelledby="foodCap">
 <div class="modal-body">
 <button class="modal-close" id="closeFood" aria-label="Close modal">&times;</button>
-<img id="foodImg" src="images/empanadas.jpg" alt="Homemade empanadas">
+<video id="foodVid" controls muted loop playsinline preload="metadata" style="display:none;max-height:75vh;max-width:100%;border-radius:4px;background:#111"></video>
+<img id="foodImg" src="images/empanadas.jpg" alt="Food and kitchen experiments">
 <div class="modal-controls">
 <button class="modal-btn" id="prevF">&lsaquo; Prev</button>
-<p class="modal-caption" id="foodCap">Handmade empanadas (1 of 5)</p>
+<p class="modal-caption" id="foodCap">Pomfret (1 of 6)</p>
 <button class="modal-btn" id="nextF">Next &rsaquo;</button>
 </div>
 </div>
@@ -270,17 +271,22 @@ document.getElementById('nextQ').onclick=()=>setQ(qIdx+1);
 dlg.onclick=(e)=>{if(e.target===dlg)dlg.close()};
 
 const fData=[
-{src:'images/empanadas.jpg',cap:'Handmade empanadas (1 of 5)'},
-{src:'images/dumplings.jpg',cap:'Steamed dumplings (2 of 5)'},
-{src:'images/paruppu.jpg',cap:'Spiced paruppu (3 of 5)'},
-{src:'images/dal.jpg',cap:'Homestyle dal (4 of 5)'},
-{src:'images/pie.jpg',cap:'Fresh baked pie (5 of 5)'}
+{type:'video',src:'images/pomfret.mp4',cap:'Pomfret (1 of 6)'},
+{src:'images/empanadas.jpg',cap:'Handmade empanadas (2 of 6)'},
+{src:'images/dumplings.jpg',cap:'Steamed dumplings (3 of 6)'},
+{src:'images/paruppu.jpg',cap:'Spiced paruppu (4 of 6)'},
+{src:'images/dal.jpg',cap:'Homestyle dal (5 of 6)'},
+{src:'images/pie.jpg',cap:'Fresh baked pie (6 of 6)'}
 ];
 let fIdx=0;
-const fDlg=document.getElementById('foodDialog'),fImg=document.getElementById('foodImg'),fCap=document.getElementById('foodCap');
-function setF(i){fIdx=(i+fData.length)%fData.length;fImg.src=fData[fIdx].src;fCap.textContent=fData[fIdx].cap}
-document.getElementById('openFood').onclick=()=>{setF(0);fDlg.showModal()};
+const fDlg=document.getElementById('foodDialog'),fImg=document.getElementById('foodImg'),fCap=document.getElementById('foodCap'),fVid=document.getElementById('foodVid');
+function setF(i){fIdx=(i+fData.length)%fData.length;const d=fData[fIdx];fVid.pause();
+if(d.type==='video'){fImg.style.display='none';fVid.style.display='block';fVid.src=d.src;fVid.play().catch(()=>{})}
+else{fVid.style.display='none';fImg.style.display='block';fImg.src=d.src}
+fCap.textContent=d.cap}
+document.getElementById('openFood').onclick=()=>{fData.filter(d=>!d.type).forEach(d=>{new Image().src=d.src});setF(0);fDlg.showModal()};
 document.getElementById('closeFood').onclick=()=>fDlg.close();
+fDlg.addEventListener('close',()=>fVid.pause());
 document.getElementById('prevF').onclick=()=>setF(fIdx-1);
 document.getElementById('nextF').onclick=()=>setF(fIdx+1);
 fDlg.onclick=(e)=>{if(e.target===fDlg)fDlg.close()};
