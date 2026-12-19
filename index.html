@@ -203,17 +203,17 @@
 <article class="card">
 <button class="card-btn" id="openFood" aria-haspopup="dialog">
 <span class="badge-count">6 items &rsaquo;</span>
-<video autoplay muted loop playsinline preload="metadata"><source src="images/pomfret.mp4" type="video/mp4"></video>
+<img src="images/pompano.jpg" alt="Pompano" loading="lazy">
 <div><h3>Food &amp; Kitchen Experiments</h3><p>Pompano, empanadas, dumplings, spiced paruppu, dal, and baked pies. Tap to view.</p><p class="tags">CULINARY &middot; RECIPES</p></div>
 </button>
 </article>
 <article class="card"><img src="images/nested bowls.png" alt="Nested ceramic bowls" loading="lazy"><div><h3>Ceramics</h3></div></article>
 <article class="card"><img src="images/screenprinting.jpg" alt="Screenprinting" loading="lazy"><div><h3>Screenprinting</h3></div></article>
 <article class="card">
-<button class="card-btn" id="openGD" aria-haspopup="dialog">
-<span class="badge-count">4 pieces &rsaquo;</span>
+<button class="card-btn" id="openGraphic" aria-haspopup="dialog">
+<span class="badge-count">4 items &rsaquo;</span>
 <img src="images/xitlaly.png" alt="Graphic design: Xitlaly" loading="lazy">
-<div><h3>Graphic Design</h3><p>Portraits, animation, and pictograms. Tap to view.</p><p class="tags">GRAPHIC DESIGN &middot; ILLUSTRATION</p></div>
+<div><h3>Graphic Design</h3><p>Portraits, a cinemagraph, and pictograms. Tap to view.</p><p class="tags">GRAPHIC DESIGN &middot; ILLUSTRATION</p></div>
 </button>
 </article>
 <article class="card"><img src="images/podcast.png" alt="Podcast graphic" loading="lazy"><div><h3>Podcast</h3></div></article>
@@ -235,8 +235,7 @@
 <dialog id="foodDialog" aria-labelledby="foodCap">
 <div class="modal-body">
 <button class="modal-close" id="closeFood" aria-label="Close modal">&times;</button>
-<video id="foodVid" controls muted loop playsinline preload="metadata" style="display:none;max-height:75vh;max-width:100%;border-radius:4px;background:#111"></video>
-<img id="foodImg" src="images/empanadas.jpg" alt="Food and kitchen experiments">
+<img id="foodImg" src="images/pompano.jpg" alt="Food and kitchen experiments">
 <div class="modal-controls">
 <button class="modal-btn" id="prevF">&lsaquo; Prev</button>
 <p class="modal-caption" id="foodCap">Pompano (1 of 6)</p>
@@ -245,13 +244,13 @@
 </div>
 </dialog>
 
-<dialog id="gdDialog" aria-labelledby="gdCap">
+<dialog id="graphicDialog" aria-labelledby="graphicCap">
 <div class="modal-body">
-<button class="modal-close" id="closeGD" aria-label="Close modal">&times;</button>
-<img id="gdImg" src="images/xitlaly.png" alt="Graphic design">
+<button class="modal-close" id="closeGraphic" aria-label="Close modal">&times;</button>
+<img id="graphicImg" src="images/xitlaly.png" alt="Graphic design work">
 <div class="modal-controls">
 <button class="modal-btn" id="prevG">&lsaquo; Prev</button>
-<p class="modal-caption" id="gdCap">Xitlaly (1 of 4)</p>
+<p class="modal-caption" id="graphicCap">Xitlaly (1 of 4)</p>
 <button class="modal-btn" id="nextG">Next &rsaquo;</button>
 </div>
 </div>
@@ -278,56 +277,33 @@ document.querySelectorAll('.chips button').forEach(btn=>btn.onclick=()=>{
 document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===btn));
 document.querySelectorAll('#g .card').forEach(c=>c.classList.toggle('hidden',btn.dataset.f!=='all'&&c.dataset.cat!==btn.dataset.f))});
 
-const qData=[
+function gallery(o){let i=0;const d=document.getElementById(o.dlg),im=document.getElementById(o.img),cp=document.getElementById(o.cap);
+function set(n){i=(n+o.data.length)%o.data.length;im.src=o.data[i].src;cp.textContent=o.data[i].cap}
+document.getElementById(o.open).onclick=()=>{o.data.forEach(x=>{new Image().src=x.src});set(0);d.showModal()};
+document.getElementById(o.close).onclick=()=>d.close();
+document.getElementById(o.prev).onclick=()=>set(i-1);
+document.getElementById(o.next).onclick=()=>set(i+1);
+d.onclick=e=>{if(e.target===d)d.close()}}
+
+gallery({dlg:'quiltDialog',img:'modalImg',cap:'modalCap',open:'openQuilts',close:'closeQuilt',prev:'prevQ',next:'nextQ',data:[
 {src:'images/quilts.jpg',cap:'Quilts draped over armchairs (1 of 4)'},
 {src:'images/mudcloth_quilt.jpg',cap:'Handcrafted African mudcloth wall-hanging (2 of 4)'},
 {src:'images/japanese_quilt.jpg',cap:'Asian calligraphy quilted runner on cutting mat (3 of 4)'},
-{src:'images/quilting.jpeg',cap:'Community quilt collection (4 of 4)'}
-];
-let qIdx=0;
-const dlg=document.getElementById('quiltDialog'),mImg=document.getElementById('modalImg'),mCap=document.getElementById('modalCap');
-function setQ(i){qIdx=(i+qData.length)%qData.length;mImg.src=qData[qIdx].src;mCap.textContent=qData[qIdx].cap}
-document.getElementById('openQuilts').onclick=()=>{setQ(0);dlg.showModal()};
-document.getElementById('closeQuilt').onclick=()=>dlg.close();
-document.getElementById('prevQ').onclick=()=>setQ(qIdx-1);
-document.getElementById('nextQ').onclick=()=>setQ(qIdx+1);
-dlg.onclick=(e)=>{if(e.target===dlg)dlg.close()};
+{src:'images/quilting.jpeg',cap:'Community quilt collection (4 of 4)'}]});
 
-const fData=[
-{type:'video',src:'images/pomfret.mp4',cap:'Pompano (1 of 6)'},
+gallery({dlg:'foodDialog',img:'foodImg',cap:'foodCap',open:'openFood',close:'closeFood',prev:'prevF',next:'nextF',data:[
+{src:'images/pompano.jpg',cap:'Pompano (1 of 6)'},
 {src:'images/empanadas.jpg',cap:'Handmade empanadas (2 of 6)'},
 {src:'images/dumplings.jpg',cap:'Steamed dumplings (3 of 6)'},
 {src:'images/paruppu.jpg',cap:'Spiced paruppu (4 of 6)'},
 {src:'images/dal.jpg',cap:'Homestyle dal (5 of 6)'},
-{src:'images/pie.jpg',cap:'Fresh baked pie (6 of 6)'}
-];
-let fIdx=0;
-const fDlg=document.getElementById('foodDialog'),fImg=document.getElementById('foodImg'),fCap=document.getElementById('foodCap'),fVid=document.getElementById('foodVid');
-function setF(i){fIdx=(i+fData.length)%fData.length;const d=fData[fIdx];fVid.pause();
-if(d.type==='video'){fImg.style.display='none';fVid.style.display='block';fVid.src=d.src;fVid.play().catch(()=>{})}
-else{fVid.style.display='none';fImg.style.display='block';fImg.src=d.src}
-fCap.textContent=d.cap}
-document.getElementById('openFood').onclick=()=>{fData.filter(d=>!d.type).forEach(d=>{new Image().src=d.src});setF(0);fDlg.showModal()};
-document.getElementById('closeFood').onclick=()=>fDlg.close();
-fDlg.addEventListener('close',()=>fVid.pause());
-document.getElementById('prevF').onclick=()=>setF(fIdx-1);
-document.getElementById('nextF').onclick=()=>setF(fIdx+1);
-fDlg.onclick=(e)=>{if(e.target===fDlg)fDlg.close()};
+{src:'images/pie.jpg',cap:'Fresh baked pie (6 of 6)'}]});
 
-const gData=[
+gallery({dlg:'graphicDialog',img:'graphicImg',cap:'graphicCap',open:'openGraphic',close:'closeGraphic',prev:'prevG',next:'nextG',data:[
 {src:'images/xitlaly.png',cap:'Xitlaly (1 of 4)'},
 {src:'images/boyce.jpg',cap:'Boyce (2 of 4)'},
 {src:'images/cinemagraph.gif',cap:'Cinemagraph (3 of 4)'},
-{src:'images/pictograms.png',cap:'Pictograms (4 of 4)'}
-];
-let gIdx=0;
-const gDlg=document.getElementById('gdDialog'),gImg=document.getElementById('gdImg'),gCap=document.getElementById('gdCap');
-function setG(i){gIdx=(i+gData.length)%gData.length;gImg.src=gData[gIdx].src;gCap.textContent=gData[gIdx].cap}
-document.getElementById('openGD').onclick=()=>{setG(0);gDlg.showModal()};
-document.getElementById('closeGD').onclick=()=>gDlg.close();
-document.getElementById('prevG').onclick=()=>setG(gIdx-1);
-document.getElementById('nextG').onclick=()=>setG(gIdx+1);
-gDlg.onclick=(e)=>{if(e.target===gDlg)gDlg.close()};
+{src:'images/pictograms.png',cap:'Pictograms (4 of 4)'}]});
 </script>
 </body>
 </html>
