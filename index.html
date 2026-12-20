@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.card-link a{margin-right:1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}.modal-curr.lesson{max-height:40vh;overflow:auto}.modal-curr.lesson h4{margin:.8rem 0 .3rem}.modal-curr.lesson p,.modal-curr.lesson li{font-size:.9rem;margin:.3rem 0}.modal-curr.lesson ol{padding-left:1.2rem;margin:.3rem 0}.vgrid details.mini{border:0;padding:0;margin:.3rem 0}.vgrid details.mini summary{font-size:.85rem;cursor:pointer}.vgrid details.mini p{font-size:.85rem;margin:.3rem 0}.fig-btn{all:unset;cursor:pointer;display:block;width:100%;position:relative}.fig-btn .badge-count{position:absolute;top:.5rem;right:.5rem;background:rgba(0,0,0,.7);color:#fff;font-size:.75rem;padding:.2rem .5rem;border-radius:999px}</style>
+<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.card-link a{margin-right:1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}.modal-curr.lesson{max-height:40vh;overflow:auto}.modal-curr.lesson h4{margin:.8rem 0 .3rem}.modal-curr.lesson p,.modal-curr.lesson li{font-size:.9rem;margin:.3rem 0}.modal-curr.lesson ol{padding-left:1.2rem;margin:.3rem 0}.vgrid details.mini{border:0;padding:0;margin:.3rem 0}.vgrid details.mini summary{font-size:.85rem;cursor:pointer}.vgrid details.mini p{font-size:.85rem;margin:.3rem 0}.fig-btn{all:unset;cursor:pointer;display:block;width:100%;position:relative}.fig-btn .badge-count{position:absolute;top:.5rem;right:.5rem;background:rgba(0,0,0,.7);color:#fff;font-size:.75rem;padding:.2rem .5rem;border-radius:999px}.vgrid img.contain,.card img.contain{object-fit:contain;background:#fff}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -84,7 +84,8 @@
 <figure><img src="images/water_filter_students.jpeg" alt="Water filter students" loading="lazy"><figcaption>Water filter</figcaption><details class="mini"><summary>Guiding question</summary><p>How does outside water get clean enough to drink, and who are the scientists that make that happen?</p></details></figure>
 <figure><img src="images/slime_polymer_lesson_students.jpeg" alt="Slime polymer lesson students" loading="lazy"><figcaption>Slime polymer lesson</figcaption><details class="mini"><summary>Guiding question</summary><p>How are plastics made? Students make slime to explore polymers.</p></details></figure>
 <figure><img src="images/owl_pellet_dissection_students.jpeg" alt="Owl pellet dissection students" loading="lazy"><figcaption>Owl pellet dissection</figcaption><details class="mini"><summary>Guiding question</summary><p>What do owls like to eat for their snacks?</p></details></figure>
-<figure><button class="fig-btn" id="openGb" aria-haspopup="dialog"><span class="badge-count">2 photos &rsaquo;</span><img src="images/gingerbread_house_students.jpeg" alt="Gingerbread house students" loading="lazy"></button><figcaption>Gingerbread house</figcaption><details class="mini"><summary>Guiding question</summary><p>How do architects make models? Building with cardstock and other materials develops motor skills and spatial reasoning.</p></details></figure>
+<figure><img src="images/cardstock_house_students.jpeg" alt="Cardstock house students" loading="lazy"><figcaption>Cardstock houses</figcaption><details class="mini"><summary>Guiding question</summary><p>How do architects make models? Building with cardstock develops motor skills and spatial reasoning.</p></details></figure>
+<figure><button class="fig-btn" id="openGb" aria-haspopup="dialog"><span class="badge-count">2 photos &rsaquo;</span><img src="images/gingerbread_house_students.jpeg" alt="Gingerbread house students" loading="lazy"></button><figcaption>Gingerbread house</figcaption></figure>
 </div>
 </details>
 
@@ -94,6 +95,7 @@
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_copter.mp4" type="video/mp4"></video><figcaption>Paper copter</figcaption></figure>
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/bionic_hand.mp4" type="video/mp4"></video><figcaption>Bionic hand</figcaption><details class="mini"><summary>Guiding question</summary><p>Students feel the tendons in the back of their hands, then build a cardstock hand with paper straws and string. The model simulates how scientists make models and robots that copy human traits and behaviors.</p></details></figure>
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/bionic_hand_demo.mp4" type="video/mp4"></video><figcaption>Bionic hand demo</figcaption></figure>
+<figure><img src="images/cardstock_house_demo.jpeg" alt="Cardstock house demo" loading="lazy"><figcaption>Cardstock house demo</figcaption></figure>
 </div>
 </details>
 </section>
@@ -119,7 +121,7 @@
 <div class="grid">
 <article class="card">
 <button class="card-btn" id="openCad" aria-haspopup="dialog">
-<span class="badge-count">4 items &rsaquo;</span>
+<span class="badge-count">5 items &rsaquo;</span>
 <img src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum" loading="lazy">
 <div><h3>Digital Fabrication curriculum</h3><p>CAD, 3D printing, and laser cutting. Tap to view.</p><p class="tags">CAD &middot; 3D PRINTING &middot; LASER CUTTING</p></div>
 </button>
@@ -170,6 +172,12 @@
 <a href="images/grids-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/grids-web-curriculum.jpeg" alt="Web curriculum: grids" loading="lazy"></a>
 <a href="images/form-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/form-web-curriculum.jpeg" alt="Web curriculum: forms" loading="lazy"></a>
 <a href="images/text_hierarchy_web_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/text_hierarchy_web_curriculum.jpeg" alt="Web curriculum: text hierarchy" loading="lazy"></a>
+<a href="images/webplan1.jpeg" target="_blank" rel="noopener"><img src="images/webplan1.jpeg" alt="Web planning sheet 1" loading="lazy"></a>
+<a href="images/webplan2.jpeg" target="_blank" rel="noopener"><img src="images/webplan2.jpeg" alt="Web planning sheet 2" loading="lazy"></a>
+<a href="images/webplan3.jpeg" target="_blank" rel="noopener"><img src="images/webplan3.jpeg" alt="Web planning sheet 3" loading="lazy"></a>
+<a href="images/webplan4.jpeg" target="_blank" rel="noopener"><img src="images/webplan4.jpeg" alt="Web planning sheet 4" loading="lazy"></a>
+<a href="images/wireframe.png" target="_blank" rel="noopener"><img src="images/wireframe.png" alt="Wireframe" loading="lazy"></a>
+<a href="images/website.png" target="_blank" rel="noopener"><img src="images/website.png" alt="Finished website example" loading="lazy"></a>
 </div>
 </details>
 
@@ -218,7 +226,7 @@
 <div class="card-link"><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div>
 </article>
 <article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/ai_bubble_website.mp4" type="video/mp4"></video><div><h3>AI bubble</h3><a href="https://afro-architect.github.io/Is-It-a-Bubble/">View live site</a></div></article>
-<article class="card"><div><h3>Lookbook Studio</h3><p>A browser tool for designing garment lookbooks. Users build looks on a figure from a library of linework pieces, plan garment details, and lay out linked lookbook pages they can download as a website.</p><p class="tags">DESIGN TOOL &middot; FASHION &middot; JAVASCRIPT</p><a href="https://afro-architect.github.io/lookbook-studio-demo-2026/">View live site</a></div></article>
+<article class="card"><img class="contain" src="images/Lookbook.png" alt="Lookbook Studio" loading="lazy"><div><h3>Lookbook Studio</h3><p>A browser tool for designing garment lookbooks. Users build looks on a figure from a library of linework pieces, plan garment details, and lay out linked lookbook pages they can download as a website.</p><p class="tags">DESIGN TOOL &middot; FASHION &middot; JAVASCRIPT</p><a href="https://afro-architect.github.io/lookbook-studio-demo-2026/">View live site</a></div></article>
 <article class="card"><div><h3>Website Planner</h3><p>A drag-and-drop tool where students plan a web page, then see the HTML and CSS it generates. It includes reflection prompts, a user flow view, and a way to share work with a teacher.</p><p class="tags">WEB DESIGN &middot; STUDENT TOOL &middot; JAVASCRIPT</p><a href="https://afro-architect.github.io/website-planner-tool/">View live site</a></div></article>
 <article class="card"><img src="images/cv_image.jpeg" alt="Interactive CV" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
 <article class="card"><div><h3>Early self-taught work</h3><p>JSFiddle experiments and early projects showing progress over time.</p><a href="https://github.com/lesliemo">See GitHub</a></div></article>
@@ -267,6 +275,7 @@
 <a href="images/thesis_model.jpeg" target="_blank" rel="noopener"><img src="images/thesis_model.jpeg" alt="Thesis model 1" loading="lazy"></a>
 <a href="images/thesis_model2.jpeg" target="_blank" rel="noopener"><img src="images/thesis_model2.jpeg" alt="Thesis model 2" loading="lazy"></a>
 </div>
+<figure style="margin:1rem 0 0"><video controls muted loop playsinline preload="none" style="width:100%;max-width:720px;border-radius:6px;background:#000"><source src="images/altadena.mp4" type="video/mp4"></video><figcaption>Altadena walkthrough</figcaption></figure>
 </details>
 
 <details>
@@ -287,6 +296,7 @@
 <a href="images/exploded_axon.png" target="_blank" rel="noopener"><img src="images/exploded_axon.png" alt="Exploded axonometric drawing" loading="lazy"></a>
 <a href="images/cube.png" target="_blank" rel="noopener"><img src="images/cube.png" alt="Cube" loading="lazy"></a>
 <a href="images/zuri.png" target="_blank" rel="noopener"><img src="images/zuri.png" alt="Zuri" loading="lazy"></a>
+<a href="images/Architecture Portfolio_Spread (1)_Page_2.png" target="_blank" rel="noopener"><img src="images/Architecture Portfolio_Spread (1)_Page_2.png" alt="Architecture portfolio spread" loading="lazy"></a>
 </div>
 </details>
 
@@ -323,6 +333,7 @@
 <details>
 <summary>Studio: Oakland Library</summary>
 <div class="gallery contain">
+<a href="images/OL_form0.png" target="_blank" rel="noopener"><img src="images/OL_form0.png" alt="Oakland Library studio image 0" loading="lazy"></a>
 <a href="images/sample works_Page_05.png" target="_blank" rel="noopener"><img src="images/sample works_Page_05.png" alt="Oakland Library rendering" loading="lazy"></a>
 <a href="images/sample works_Page_04.png" target="_blank" rel="noopener"><img src="images/sample works_Page_04.png" alt="Oakland Library floor plans" loading="lazy"></a>
 <a href="images/OL_form1.jpg" target="_blank" rel="noopener"><img src="images/OL_form1.jpg" alt="Oakland Library studio image 1" loading="lazy"></a>
@@ -385,9 +396,9 @@
 </article>
 <article class="card">
 <button class="card-btn" id="openFood" aria-haspopup="dialog">
-<span class="badge-count">9 items &rsaquo;</span>
+<span class="badge-count">10 items &rsaquo;</span>
 <img src="images/pompano.jpg" alt="Pompano" loading="lazy">
-<div><h3>Food &amp; Kitchen Experiments</h3><p>Pompano, empanadas, dumplings, spiced paruppu, dal, baked pies, and cider. Tap to view.</p><p class="tags">CULINARY &middot; RECIPES</p></div>
+<div><h3>Food &amp; Kitchen Experiments</h3><p>Pompano, pomfret, empanadas, dumplings, spiced paruppu, dal, baked pies, and cider. Tap to view.</p><p class="tags">CULINARY &middot; RECIPES</p></div>
 </button>
 </article>
 <article class="card">
@@ -400,13 +411,21 @@
 <article class="card"><img src="images/screenprinting.jpg" alt="Screenprinting" loading="lazy"><div><h3>Screenprinting</h3></div></article>
 <article class="card">
 <button class="card-btn" id="openGraphic" aria-haspopup="dialog">
-<span class="badge-count">4 items &rsaquo;</span>
+<span class="badge-count">6 items &rsaquo;</span>
 <img src="images/xitlaly.png" alt="Graphic design: Xitlaly" loading="lazy">
-<div><h3>Graphic Design</h3><p>Portraits, a cinemagraph, and a medical illustration. Tap to view.</p><p class="tags">GRAPHIC DESIGN &middot; ILLUSTRATION</p></div>
+<div><h3>Graphic Design</h3><p>Portraits, architect illustrations, a cinemagraph, and a medical illustration. Tap to view.</p><p class="tags">GRAPHIC DESIGN &middot; ILLUSTRATION</p></div>
 </button>
 </article>
 <article class="card"><img src="images/podcast.png" alt="Podcast graphic" loading="lazy"><div><h3>Podcast</h3></div></article>
 </div>
+
+<details>
+<summary>Fashion design</summary>
+<div class="vgrid">
+<figure><img class="contain" src="images/fashion_front.jpeg" alt="Fashion design, front view" loading="lazy"><figcaption>Front</figcaption></figure>
+<figure><img class="contain" src="images/fashion_back.jpeg" alt="Fashion design, back view" loading="lazy"><figcaption>Back</figcaption></figure>
+</div>
+</details>
 
 <details>
 <summary>Augmented reality</summary>
@@ -421,10 +440,14 @@
 <div class="vgrid">
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/solar_bot_personal.mp4" type="video/mp4"></video><figcaption>Solar bot</figcaption></figure>
 <figure><video controls muted loop playsinline preload="none"><source src="images/3d_printed_6-valve_engine_wip_demo.mp4" type="video/mp4"></video><figcaption>3D printed 6-valve engine (work in progress)</figcaption></figure>
+<figure><img src="images/vs_engine_parts.jpeg" alt="Engine parts" loading="lazy"><figcaption>Engine parts</figcaption></figure>
 <figure><video controls muted loop playsinline preload="none"><source src="images/robotic_hand.mp4" type="video/mp4"></video><figcaption>Robotic hand</figcaption></figure>
+<figure><img src="images/robotic_hand.jpeg" alt="Robotic hand" loading="lazy"><figcaption>Robotic hand</figcaption></figure>
 <figure><img src="images/robotic_hand_personal_wip.jpeg" alt="Robotic hand work in progress" loading="lazy"><figcaption>Robotic hand (work in progress)</figcaption></figure>
 <figure><img src="images/midi1.jpeg" alt="MIDI 1" loading="lazy"><figcaption>MIDI 1</figcaption></figure>
 <figure><img src="images/midi2.jpeg" alt="MIDI 2" loading="lazy"><figcaption>MIDI 2</figcaption></figure>
+<figure><video controls muted loop playsinline preload="none"><source src="images/lantern_in_tinkercad.mp4" type="video/mp4"></video><figcaption>Lantern in Tinkercad</figcaption></figure>
+<figure><img src="images/paper_lantern.jpeg" alt="Paper lantern" loading="lazy"><figcaption>Paper lantern</figcaption></figure>
 <figure><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg" alt="Faux stained glass lantern, laser cut and 3D printed" loading="lazy"><figcaption>Faux stained glass lantern (laser cut and 3D printed)</figcaption></figure>
 <figure><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal2.jpeg" alt="Faux stained glass lantern 2" loading="lazy"><figcaption>Faux stained glass lantern 2</figcaption></figure>
 <figure><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal3.jpeg" alt="Faux stained glass lantern 3" loading="lazy"><figcaption>Faux stained glass lantern 3</figcaption></figure>
@@ -450,7 +473,7 @@
 <img id="foodImg" src="images/pompano.jpg" alt="Food and kitchen experiments">
 <div class="modal-controls">
 <button class="modal-btn" id="prevF">&lsaquo; Prev</button>
-<p class="modal-caption" id="foodCap">Pompano (1 of 9)</p>
+<p class="modal-caption" id="foodCap">Pompano (1 of 10)</p>
 <button class="modal-btn" id="nextF">Next &rsaquo;</button>
 </div>
 </div>
@@ -474,7 +497,7 @@
 <img id="graphicImg" src="images/xitlaly.png" alt="Graphic design work">
 <div class="modal-controls">
 <button class="modal-btn" id="prevG">&lsaquo; Prev</button>
-<p class="modal-caption" id="graphicCap">Xitlaly (1 of 4)</p>
+<p class="modal-caption" id="graphicCap">Xitlaly (1 of 6)</p>
 <button class="modal-btn" id="nextG">Next &rsaquo;</button>
 </div>
 </div>
@@ -510,7 +533,7 @@
 <img id="cadImg" src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum">
 <div class="modal-controls">
 <button class="modal-btn" id="prevCad">&lsaquo; Prev</button>
-<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 4)</p>
+<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 5)</p>
 <button class="modal-btn" id="nextCad">Next &rsaquo;</button>
 </div>
 </div>
@@ -645,15 +668,16 @@ gallery({dlg:'quiltDialog',img:'modalImg',cap:'modalCap',open:'openQuilts',close
 {src:'images/locquilt.jpeg',cap:'Loc quilt (6 of 6)'}]});
 
 gallery({dlg:'foodDialog',img:'foodImg',cap:'foodCap',open:'openFood',close:'closeFood',prev:'prevF',next:'nextF',data:[
-{src:'images/pompano.jpg',cap:'Pompano (1 of 9)'},
-{src:'images/empanadas.jpg',cap:'Handmade empanadas (2 of 9)'},
-{src:'images/dumplings.jpg',cap:'Steamed dumplings (3 of 9)'},
-{src:'images/paruppu.jpg',cap:'Spiced paruppu (4 of 9)'},
-{src:'images/dal.jpg',cap:'Homestyle dal (5 of 9)'},
-{src:'images/pie.mp4',video:true,cap:'Pie video (6 of 9)'},
-{src:'images/pie.jpeg',cap:'Fresh baked pie (7 of 9)'},
-{src:'images/cider.mp4',video:true,cap:'Cider video (8 of 9)'},
-{src:'images/cider_personal.jpeg',cap:'Cider (9 of 9)'}]});
+{src:'images/pompano.jpg',cap:'Pompano (1 of 10)'},
+{src:'images/pomfret.mp4',video:true,cap:'Pomfret video (2 of 10)'},
+{src:'images/empanadas.jpg',cap:'Handmade empanadas (3 of 10)'},
+{src:'images/dumplings.jpg',cap:'Steamed dumplings (4 of 10)'},
+{src:'images/paruppu.jpg',cap:'Spiced paruppu (5 of 10)'},
+{src:'images/dal.jpg',cap:'Homestyle dal (6 of 10)'},
+{src:'images/pie.mp4',video:true,cap:'Pie video (7 of 10)'},
+{src:'images/pie.jpeg',cap:'Fresh baked pie (8 of 10)'},
+{src:'images/cider.mp4',video:true,cap:'Cider video (9 of 10)'},
+{src:'images/cider_personal.jpeg',cap:'Cider (10 of 10)'}]});
 
 gallery({dlg:'ceramicsDialog',img:'ceramicsImg',cap:'ceramicsCap',open:'openCeramics',close:'closeCeramics',prev:'prevC',next:'nextC',data:[
 {src:'images/cover_photo.png',cap:'Horno (1 of 4)'},
@@ -662,10 +686,12 @@ gallery({dlg:'ceramicsDialog',img:'ceramicsImg',cap:'ceramicsCap',open:'openCera
 {src:'images/lidded jar.png',cap:'Lidded jar (4 of 4)'}]});
 
 gallery({dlg:'graphicDialog',img:'graphicImg',cap:'graphicCap',open:'openGraphic',close:'closeGraphic',prev:'prevG',next:'nextG',data:[
-{src:'images/xitlaly.png',cap:'Xitlaly (1 of 4)'},
-{src:'images/boyce.jpg',cap:'Boyce (2 of 4)'},
-{src:'images/cinemagraph.gif',cap:'Cinemagraph (3 of 4)'},
-{src:'images/medical_illustration.jpeg',cap:'Medical illustration (4 of 4)'}]});
+{src:'images/xitlaly.png',cap:'Xitlaly (1 of 6)'},
+{src:'images/boyce.jpg',cap:'Boyce (2 of 6)'},
+{src:'images/BlackWomanArchitect.png',cap:'Black woman architect (3 of 6)'},
+{src:'images/BlackManArchitect.png',cap:'Black man architect (4 of 6)'},
+{src:'images/cinemagraph.gif',cap:'Cinemagraph (5 of 6)'},
+{src:'images/medical_illustration.jpeg',cap:'Medical illustration (6 of 6)'}]});
 
 gallery({dlg:'gameDialog',img:'gameImg',cap:'gameCap',open:'openGame',close:'closeGame',prev:'prevGm',next:'nextGm',data:[
 {src:'images/game design.png',cap:'Game design (1 of 7)'},
@@ -682,10 +708,11 @@ gallery({dlg:'mbDialog',img:'mbImg',cap:'mbCap',open:'openMb',close:'closeMb',pr
 {src:'images/MBAI3.jpg',cap:'Mission Bit AI curriculum (3 of 3)'}]});
 
 gallery({dlg:'cadDialog',img:'cadImg',cap:'cadCap',open:'openCad',close:'closeCad',prev:'prevCad',next:'nextCad',data:[
-{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 4)'},
-{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting (2 of 4)'},
-{src:'images/3d_printers_demo.jpeg',cap:'3D printers demo (3 of 4)'},
-{src:'images/mascots.mp4',video:true,cap:'Mascots (4 of 4)'}]});
+{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 5)'},
+{src:'images/dj.jpeg',cap:'DJ controller (2 of 5)'},
+{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting (3 of 5)'},
+{src:'images/3d_printers_demo.jpeg',cap:'3D printers demo (4 of 5)'},
+{src:'images/mascots.mp4',video:true,cap:'Mascots (5 of 5)'}]});
 
 gallery({dlg:'gbDialog',img:'gbImg',cap:'gbCap',open:'openGb',close:'closeGb',prev:'prevGb',next:'nextGb',data:[
 {src:'images/gingerbread_house_students.jpeg',cap:'Gingerbread house (1 of 2)'},
