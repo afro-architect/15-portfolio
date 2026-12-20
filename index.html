@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.card-link a{margin-right:1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}</style>
+<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.card-link a{margin-right:1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}.fig-btn{all:unset;cursor:pointer;display:block;width:100%;position:relative}.fig-btn .badge-count{position:absolute;top:.5rem;right:.5rem;background:rgba(0,0,0,.7);color:#fff;font-size:.75rem;padding:.2rem .5rem;border-radius:999px}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -84,8 +84,7 @@
 <figure><img src="images/water_filter_students.jpeg" alt="Water filter students" loading="lazy"><figcaption>Water filter</figcaption></figure>
 <figure><img src="images/slime_polymer_lesson_students.jpeg" alt="Slime polymer lesson students" loading="lazy"><figcaption>Slime polymer lesson</figcaption></figure>
 <figure><img src="images/owl_pellet_dissection_students.jpeg" alt="Owl pellet dissection students" loading="lazy"><figcaption>Owl pellet dissection</figcaption></figure>
-<figure><img src="images/gingerbread_house_students.jpeg" alt="Gingerbread house students" loading="lazy"><figcaption>Gingerbread house</figcaption></figure>
-<figure><img src="images/gingerbread_houses_students.jpeg" alt="Gingerbread houses students" loading="lazy"><figcaption>Gingerbread houses</figcaption></figure>
+<figure><button class="fig-btn" id="openGb" aria-haspopup="dialog"><span class="badge-count">2 photos &rsaquo;</span><img src="images/gingerbread_house_students.jpeg" alt="Gingerbread house students" loading="lazy"></button><figcaption>Gingerbread house</figcaption></figure>
 </div>
 </details>
 
@@ -95,7 +94,6 @@
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_copter.mp4" type="video/mp4"></video><figcaption>Paper copter</figcaption></figure>
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/bionic_hand.mp4" type="video/mp4"></video><figcaption>Bionic hand</figcaption></figure>
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/bionic_hand_demo.mp4" type="video/mp4"></video><figcaption>Bionic hand demo</figcaption></figure>
-<figure><img src="images/3d_printers_demo.jpeg" alt="3D printers demo" loading="lazy"><figcaption>3D printers demo</figcaption></figure>
 </div>
 </details>
 </section>
@@ -121,7 +119,7 @@
 <div class="grid">
 <article class="card">
 <button class="card-btn" id="openCad" aria-haspopup="dialog">
-<span class="badge-count">3 items &rsaquo;</span>
+<span class="badge-count">4 items &rsaquo;</span>
 <img src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum" loading="lazy">
 <div><h3>Digital Fabrication curriculum</h3><p>CAD, 3D printing, and laser cutting. Tap to view.</p><p class="tags">CAD &middot; 3D PRINTING &middot; LASER CUTTING</p></div>
 </button>
@@ -139,6 +137,7 @@
 <details>
 <summary>AI curriculum</summary>
 <ul style="margin:1rem 0 0">
+<li>AI literacy</li>
 <li>Large language models (LLMs)</li>
 <li>Generative AI</li>
 <li>Vibe coding agents</li>
@@ -508,8 +507,20 @@
 <img id="cadImg" src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum">
 <div class="modal-controls">
 <button class="modal-btn" id="prevCad">&lsaquo; Prev</button>
-<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 3)</p>
+<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 4)</p>
 <button class="modal-btn" id="nextCad">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="gbDialog" aria-labelledby="gbCap">
+<div class="modal-body">
+<button class="modal-close" id="closeGb" aria-label="Close modal">&times;</button>
+<img id="gbImg" src="images/gingerbread_house_students.jpeg" alt="Gingerbread house students">
+<div class="modal-controls">
+<button class="modal-btn" id="prevGb">&lsaquo; Prev</button>
+<p class="modal-caption" id="gbCap">Gingerbread house (1 of 2)</p>
+<button class="modal-btn" id="nextGb">Next &rsaquo;</button>
 </div>
 </div>
 </dialog>
@@ -667,9 +678,14 @@ gallery({dlg:'mbDialog',img:'mbImg',cap:'mbCap',open:'openMb',close:'closeMb',pr
 {src:'images/MBAI3.jpg',cap:'Mission Bit AI curriculum (3 of 3)'}]});
 
 gallery({dlg:'cadDialog',img:'cadImg',cap:'cadCap',open:'openCad',close:'closeCad',prev:'prevCad',next:'nextCad',data:[
-{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 3)'},
-{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting (2 of 3)'},
-{src:'images/mascots.mp4',video:true,cap:'Mascots (3 of 3)'}]});
+{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 4)'},
+{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting (2 of 4)'},
+{src:'images/3d_printers_demo.jpeg',cap:'3D printers demo (3 of 4)'},
+{src:'images/mascots.mp4',video:true,cap:'Mascots (4 of 4)'}]});
+
+gallery({dlg:'gbDialog',img:'gbImg',cap:'gbCap',open:'openGb',close:'closeGb',prev:'prevGb',next:'nextGb',data:[
+{src:'images/gingerbread_house_students.jpeg',cap:'Gingerbread house (1 of 2)'},
+{src:'images/gingerbread_houses_students.jpeg',cap:'Gingerbread houses (2 of 2)'}]});
 
 gallery({dlg:'gasDialog',img:'gasImg',cap:'gasCap',open:'openGas',close:'closeGas',prev:'prevGas',next:'nextGas',data:[
 {src:'images/afroarchitects_website.jpeg',cap:'Guide to Architecture School (1 of 7)'},
