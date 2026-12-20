@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}</style>
+<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.card-link a{margin-right:1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -69,6 +69,7 @@
 <img src="images/game design.png" alt="Game design project board" loading="lazy">
 <div><h3>Interactive Game Design</h3><p>Hands-on visual storytelling and game mechanic prototyping, including Cat DJ, Jeopardy, and Cards Against Group Projects, a web-based classroom game. Tap to view.</p><p class="tags">DESIGN &middot; INTERACTION</p></div>
 </button>
+<div class="card-link"><a href="https://afro-architect.github.io/cards-against-group-projects/">Cards Against Group Projects</a><a href="https://afro-architect.github.io/classroom-jeopardy/">Jeopardy</a><a href="https://afro-architect.github.io/catdj/">Cat DJ</a></div>
 </article>
 </div>
 
@@ -190,6 +191,15 @@
 <section id="code">
 <p class="label">03</p><h2>Code projects</h2>
 <div class="grid">
+<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video><div><h3>Comic classifier</h3><a href="https://afro-architect.github.io/Comic-Classifier/">View live site</a></div></article>
+<article class="card">
+<button class="card-btn" id="openCq" aria-haspopup="dialog">
+<span class="badge-count">2 items &rsaquo;</span>
+<img src="images/codequest_website.jpeg" alt="CodeQuest website" loading="lazy">
+<div><h3>CodeQuest</h3><p>Tap to view.</p></div>
+</button>
+<div class="card-link"><a href="https://afro-architect.github.io/CodeQuest/">View live site</a></div>
+</article>
 <article class="card">
 <button class="card-btn" id="openGas" aria-haspopup="dialog">
 <span class="badge-count">7 photos &rsaquo;</span>
@@ -198,16 +208,8 @@
 </button>
 <div class="card-link"><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div>
 </article>
+<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/ai_bubble_website.mp4" type="video/mp4"></video><div><h3>AI bubble</h3><a href="https://afro-architect.github.io/Is-It-a-Bubble/">View live site</a></div></article>
 <article class="card"><img src="images/cv_image.jpeg" alt="Interactive CV" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
-<article class="card">
-<button class="card-btn" id="openCq" aria-haspopup="dialog">
-<span class="badge-count">2 items &rsaquo;</span>
-<img src="images/codequest_website.jpeg" alt="CodeQuest website" loading="lazy">
-<div><h3>CodeQuest</h3><p>Tap to view.</p></div>
-</button>
-</article>
-<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/ai_bubble_website.mp4" type="video/mp4"></video><div><h3>AI bubble</h3></div></article>
-<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video><div><h3>Comic classifier</h3></div></article>
 <article class="card"><div><h3>Early self-taught work</h3><p>JSFiddle experiments and early projects showing progress over time.</p><a href="https://github.com/lesliemo">See GitHub</a></div></article>
 </div>
 </section>
@@ -262,6 +264,7 @@
 <a href="images/philips_exeter_elevation.png" target="_blank" rel="noopener"><img src="images/philips_exeter_elevation.png" alt="Elevation drawing" loading="lazy"></a>
 <a href="images/exploded_axon.png" target="_blank" rel="noopener"><img src="images/exploded_axon.png" alt="Exploded axonometric drawing" loading="lazy"></a>
 <a href="images/cube.png" target="_blank" rel="noopener"><img src="images/cube.png" alt="Cube" loading="lazy"></a>
+<a href="images/zuri.png" target="_blank" rel="noopener"><img src="images/zuri.png" alt="Zuri" loading="lazy"></a>
 </div>
 </details>
 
@@ -383,7 +386,7 @@
 <details>
 <summary>Augmented reality</summary>
 <div class="vgrid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
-<figure><video controls muted loop playsinline preload="none"><source src="images/ar controller.mp4" type="video/mp4"></video><figcaption>AR controller</figcaption></figure>
+<figure><video controls muted loop playsinline preload="none"><source src="images/ar controller.mp4" type="video/mp4"></video><figcaption>AR controller &middot; <a href="https://afro-architect.github.io/AR_controller/" target="_blank" rel="noopener">View live site</a></figcaption></figure>
 <figure><div style="position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/kBz47XsKvkM" title="Augmented reality project" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><figcaption><a href="https://youtu.be/kBz47XsKvkM" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>
 </div>
 </details>
