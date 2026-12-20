@@ -50,8 +50,11 @@
 </button>
 </article>
 <article class="card" data-cat="design">
+<button class="card-btn" id="openGame" aria-haspopup="dialog">
+<span class="badge-count">7 items &rsaquo;</span>
 <img src="images/game design.png" alt="Game design project board" loading="lazy">
-<div><h3>Interactive Game Design</h3><p>Hands-on visual storytelling and game mechanic prototyping.</p><p class="tags">DESIGN &middot; INTERACTION</p></div>
+<div><h3>Interactive Game Design</h3><p>Hands-on visual storytelling and game mechanic prototyping, including Cat DJ, Jeopardy, and Cards Against Group Projects, a web-based classroom game. Tap to view.</p><p class="tags">DESIGN &middot; INTERACTION</p></div>
+</button>
 </article>
 </div>
 
@@ -100,7 +103,6 @@
 <div class="grid">
 <article class="card"><a href="images/ascd_rubric.png" target="_blank" rel="noopener"><img src="images/ascd_rubric.png" alt="ASCD rubric" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>ASCD Rubric</h3></div></article>
 <article class="card"><a href="images/pictograms.png" target="_blank" rel="noopener"><img src="images/pictograms.png" alt="Pictograms" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>Pictograms</h3></div></article>
-<article class="card"><a href="images/Jeopardy.jpg" target="_blank" rel="noopener"><img src="images/Jeopardy.jpg" alt="Jeopardy" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>Jeopardy</h3></div></article>
 </div>
 
 <details>
@@ -156,13 +158,6 @@
 <div class="grid">
 <article class="card"><img src="images/afroarchitects_website.jpeg" alt="Guide to Architecture School website" loading="lazy"><div><h3>Guide to Architecture School</h3><p>A self-paced course for Black architecture students and aspiring architects, with 14 modules and 80+ lessons on architecture school, accreditation and licensure, studio skills, resources, and building community. Each module pairs lessons with class discussion and shared files, with candid guidance on funding, belonging, and burnout.</p><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div></article>
 <article class="card"><img src="images/cv_image.jpeg" alt="Interactive CV" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
-<article class="card">
-<button class="card-btn" id="openCagp" aria-haspopup="dialog">
-<span class="badge-count">4 photos &rsaquo;</span>
-<img src="images/Cagp1.jpg" alt="Cards Against Group Projects" loading="lazy">
-<div><h3>Cards Against Group Projects</h3><p>A web-based classroom game. Tap to view.</p></div>
-</button>
-</article>
 <article class="card">
 <button class="card-btn" id="openCq" aria-haspopup="dialog">
 <span class="badge-count">2 items &rsaquo;</span>
@@ -360,7 +355,6 @@
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/solar_bot_personal.mp4" type="video/mp4"></video><figcaption>Solar bot</figcaption></figure>
 <figure><video controls muted loop playsinline preload="none"><source src="images/3d_printed_6-valve_engine_wip_demo.mp4" type="video/mp4"></video><figcaption>3D printed 6-valve engine (work in progress)</figcaption></figure>
 <figure><video controls muted loop playsinline preload="none"><source src="images/laser_cut.mp4" type="video/mp4"></video><figcaption>Laser cut</figcaption></figure>
-<figure><video controls muted loop playsinline preload="none"><source src="images/cat_dj.mp4" type="video/mp4"></video><figcaption>Cat DJ</figcaption></figure>
 </div>
 </details>
 </section>
@@ -413,14 +407,14 @@
 </div>
 </dialog>
 
-<dialog id="cagpDialog" aria-labelledby="cagpCap">
+<dialog id="gameDialog" aria-labelledby="gameCap">
 <div class="modal-body">
-<button class="modal-close" id="closeCagp" aria-label="Close modal">&times;</button>
-<img id="cagpImg" src="images/Cagp1.jpg" alt="Cards Against Group Projects">
+<button class="modal-close" id="closeGame" aria-label="Close modal">&times;</button>
+<img id="gameImg" src="images/game design.png" alt="Interactive game design">
 <div class="modal-controls">
-<button class="modal-btn" id="prevCg">&lsaquo; Prev</button>
-<p class="modal-caption" id="cagpCap">Cards Against Group Projects (1 of 4)</p>
-<button class="modal-btn" id="nextCg">Next &rsaquo;</button>
+<button class="modal-btn" id="prevGm">&lsaquo; Prev</button>
+<p class="modal-caption" id="gameCap">Game design (1 of 7)</p>
+<button class="modal-btn" id="nextGm">Next &rsaquo;</button>
 </div>
 </div>
 </dialog>
@@ -509,11 +503,14 @@ gallery({dlg:'graphicDialog',img:'graphicImg',cap:'graphicCap',open:'openGraphic
 {src:'images/boyce.jpg',cap:'Boyce (2 of 3)'},
 {src:'images/cinemagraph.gif',cap:'Cinemagraph (3 of 3)'}]});
 
-gallery({dlg:'cagpDialog',img:'cagpImg',cap:'cagpCap',open:'openCagp',close:'closeCagp',prev:'prevCg',next:'nextCg',data:[
-{src:'images/Cagp1.jpg',cap:'Cards Against Group Projects (1 of 4)'},
-{src:'images/Cagp2.jpg',cap:'Cards Against Group Projects (2 of 4)'},
-{src:'images/Cagp3.jpg',cap:'Cards Against Group Projects (3 of 4)'},
-{src:'images/Cagp4.jpg',cap:'Cards Against Group Projects (4 of 4)'}]});
+gallery({dlg:'gameDialog',img:'gameImg',cap:'gameCap',open:'openGame',close:'closeGame',prev:'prevGm',next:'nextGm',data:[
+{src:'images/game design.png',cap:'Game design (1 of 7)'},
+{src:'images/cat_dj.mp4',video:true,cap:'Cat DJ (2 of 7)'},
+{src:'images/Jeopardy.jpg',cap:'Jeopardy (3 of 7)'},
+{src:'images/Cagp1.jpg',cap:'Cards Against Group Projects (4 of 7)'},
+{src:'images/Cagp2.jpg',cap:'Cards Against Group Projects (5 of 7)'},
+{src:'images/Cagp3.jpg',cap:'Cards Against Group Projects (6 of 7)'},
+{src:'images/Cagp4.jpg',cap:'Cards Against Group Projects (7 of 7)'}]});
 
 gallery({dlg:'cqDialog',img:'cqImg',cap:'cqCap',open:'openCq',close:'closeCq',prev:'prevCq',next:'nextCq',data:[
 {src:'images/codequest_website.jpeg',cap:'CodeQuest website (1 of 2)'},
