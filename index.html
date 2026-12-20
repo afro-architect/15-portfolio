@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}</style>
+<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -174,7 +174,14 @@
 <section id="code">
 <p class="label">03</p><h2>Code projects</h2>
 <div class="grid">
-<article class="card"><img src="images/afroarchitects_website.jpeg" alt="Guide to Architecture School website" loading="lazy"><div><h3>Guide to Architecture School</h3><p>A self-paced course for Black architecture students and aspiring architects, with 14 modules and 80+ lessons on architecture school, accreditation and licensure, studio skills, resources, and building community. Each module pairs lessons with class discussion and shared files, with candid guidance on funding, belonging, and burnout.</p><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div></article>
+<article class="card">
+<button class="card-btn" id="openGas" aria-haspopup="dialog">
+<span class="badge-count">7 photos &rsaquo;</span>
+<img src="images/afroarchitects_website.jpeg" alt="Guide to Architecture School website" loading="lazy">
+<div><h3>Guide to Architecture School</h3><p>A self-paced course for Black architecture students and aspiring architects, with 14 modules and 80+ lessons on architecture school, accreditation and licensure, studio skills, resources, and building community. Each module pairs lessons with class discussion and shared files, with candid guidance on funding, belonging, and burnout. Tap to view.</p></div>
+</button>
+<div class="card-link"><a href="https://afro-architect.github.io/Afro-Architects/">View live site</a></div>
+</article>
 <article class="card"><img src="images/cv_image.jpeg" alt="Interactive CV" loading="lazy"><div><h3>Interactive CV</h3><p>A web-based CV built with HTML and CSS.</p><a href="https://afro-architect.github.io/CV/">View live site</a></div></article>
 <article class="card">
 <button class="card-btn" id="openCq" aria-haspopup="dialog">
@@ -187,19 +194,6 @@
 <article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video><div><h3>Comic classifier</h3></div></article>
 <article class="card"><div><h3>Early self-taught work</h3><p>JSFiddle experiments and early projects showing progress over time.</p><a href="https://github.com/lesliemo">See GitHub</a></div></article>
 </div>
-
-<details>
-<summary>Guide to Architecture School</summary>
-<div class="gallery contain">
-<a href="images/afroarchitects_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitects_website.jpeg" alt="Guide to Architecture School image 1" loading="lazy"></a>
-<a href="images/afroarchitets2_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets2_website.jpeg" alt="Guide to Architecture School image 2" loading="lazy"></a>
-<a href="images/afroarchitets3_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets3_website.jpeg" alt="Guide to Architecture School image 3" loading="lazy"></a>
-<a href="images/afroarchitets4_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets4_website.jpeg" alt="Guide to Architecture School image 4" loading="lazy"></a>
-<a href="images/afroarchitets5_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets5_website.jpeg" alt="Guide to Architecture School image 5" loading="lazy"></a>
-<a href="images/afroarchitets6_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets6_website.jpeg" alt="Guide to Architecture School image 6" loading="lazy"></a>
-<a href="images/afroarchitets7_website.jpeg" target="_blank" rel="noopener"><img src="images/afroarchitets7_website.jpeg" alt="Guide to Architecture School image 7" loading="lazy"></a>
-</div>
-</details>
 </section>
 
 <section id="architecture">
@@ -472,6 +466,18 @@
 </div>
 </dialog>
 
+<dialog id="gasDialog" aria-labelledby="gasCap">
+<div class="modal-body">
+<button class="modal-close" id="closeGas" aria-label="Close modal">&times;</button>
+<img id="gasImg" src="images/afroarchitects_website.jpeg" alt="Guide to Architecture School">
+<div class="modal-controls">
+<button class="modal-btn" id="prevGas">&lsaquo; Prev</button>
+<p class="modal-caption" id="gasCap">Guide to Architecture School (1 of 7)</p>
+<button class="modal-btn" id="nextGas">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
 <dialog id="cqDialog" aria-labelledby="cqCap">
 <div class="modal-body">
 <button class="modal-close" id="closeCq" aria-label="Close modal">&times;</button>
@@ -572,6 +578,15 @@ gallery({dlg:'mbDialog',img:'mbImg',cap:'mbCap',open:'openMb',close:'closeMb',pr
 
 gallery({dlg:'cadDialog',img:'cadImg',cap:'cadCap',open:'openCad',close:'closeCad',prev:'prevCad',next:'nextCad',data:[
 {src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 1)'}]});
+
+gallery({dlg:'gasDialog',img:'gasImg',cap:'gasCap',open:'openGas',close:'closeGas',prev:'prevGas',next:'nextGas',data:[
+{src:'images/afroarchitects_website.jpeg',cap:'Guide to Architecture School (1 of 7)'},
+{src:'images/afroarchitets2_website.jpeg',cap:'Guide to Architecture School (2 of 7)'},
+{src:'images/afroarchitets3_website.jpeg',cap:'Guide to Architecture School (3 of 7)'},
+{src:'images/afroarchitets4_website.jpeg',cap:'Guide to Architecture School (4 of 7)'},
+{src:'images/afroarchitets5_website.jpeg',cap:'Guide to Architecture School (5 of 7)'},
+{src:'images/afroarchitets6_website.jpeg',cap:'Guide to Architecture School (6 of 7)'},
+{src:'images/afroarchitets7_website.jpeg',cap:'Guide to Architecture School (7 of 7)'}]});
 
 gallery({dlg:'cqDialog',img:'cqImg',cap:'cqCap',open:'openCq',close:'closeCq',prev:'prevCq',next:'nextCq',data:[
 {src:'images/codequest_website.jpeg',cap:'CodeQuest website (1 of 2)'},
