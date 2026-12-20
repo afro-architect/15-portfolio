@@ -264,6 +264,8 @@
 <a href="images/just_renderings_Page_2.png" target="_blank" rel="noopener"><img src="images/just_renderings_Page_2.png" alt="Thesis rendering sheet 2" loading="lazy"></a>
 <a href="images/just_renderings_Page_3.png" target="_blank" rel="noopener"><img src="images/just_renderings_Page_3.png" alt="Thesis rendering sheet 3" loading="lazy"></a>
 <a href="images/street_facing_axon.png" target="_blank" rel="noopener"><img src="images/street_facing_axon.png" alt="Street-facing axonometric drawing" loading="lazy"></a>
+<a href="images/thesis_model.jpeg" target="_blank" rel="noopener"><img src="images/thesis_model.jpeg" alt="Thesis model 1" loading="lazy"></a>
+<a href="images/thesis_model2.jpeg" target="_blank" rel="noopener"><img src="images/thesis_model2.jpeg" alt="Thesis model 2" loading="lazy"></a>
 </div>
 </details>
 
@@ -373,9 +375,9 @@
 <div class="grid">
 <article class="card">
 <button class="card-btn" id="openQuilts" aria-haspopup="dialog">
-<span class="badge-count">5 photos &rsaquo;</span>
+<span class="badge-count">6 photos &rsaquo;</span>
 <img src="images/quilts.jpg" alt="Quilts draped over wooden armchairs" loading="lazy">
-<div><h3>Quilts &amp; Textile Design</h3><p>Hand-pieced African mudcloth, calligraphy runners, appliqu&eacute;, and collaborative community quilts. Tap to view gallery.</p><p class="tags">TEXTILES &middot; PATTERN MAKING</p></div>
+<div><h3>Quilts &amp; Textile Design</h3><p>Hand-pieced African mudcloth, calligraphy runners, appliqu&eacute;, loc quilt, and collaborative community quilts. Tap to view gallery.</p><p class="tags">TEXTILES &middot; PATTERN MAKING</p></div>
 </button>
 </article>
 <article class="card">
@@ -420,6 +422,9 @@
 <figure><img src="images/robotic_hand_personal_wip.jpeg" alt="Robotic hand work in progress" loading="lazy"><figcaption>Robotic hand (work in progress)</figcaption></figure>
 <figure><img src="images/midi1.jpeg" alt="MIDI 1" loading="lazy"><figcaption>MIDI 1</figcaption></figure>
 <figure><img src="images/midi2.jpeg" alt="MIDI 2" loading="lazy"><figcaption>MIDI 2</figcaption></figure>
+<figure><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg" alt="Faux stained glass lantern, laser cut and 3D printed" loading="lazy"><figcaption>Faux stained glass lantern (laser cut and 3D printed)</figcaption></figure>
+<figure><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal2.jpeg" alt="Faux stained glass lantern 2" loading="lazy"><figcaption>Faux stained glass lantern 2</figcaption></figure>
+<figure><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal3.jpeg" alt="Faux stained glass lantern 3" loading="lazy"><figcaption>Faux stained glass lantern 3</figcaption></figure>
 </div>
 </details>
 </section>
@@ -430,7 +435,7 @@
 <img id="modalImg" src="images/quilts.jpg" alt="Quilts draped over armchairs">
 <div class="modal-controls">
 <button class="modal-btn" id="prevQ">&lsaquo; Prev</button>
-<p class="modal-caption" id="modalCap">Quilts draped over armchairs (1 of 5)</p>
+<p class="modal-caption" id="modalCap">Quilts draped over armchairs (1 of 6)</p>
 <button class="modal-btn" id="nextQ">Next &rsaquo;</button>
 </div>
 </div>
@@ -616,11 +621,12 @@ document.getElementById(o.next).onclick=()=>set(i+1);
 d.onclick=e=>{if(e.target===d)d.close()}}
 
 gallery({dlg:'quiltDialog',img:'modalImg',cap:'modalCap',open:'openQuilts',close:'closeQuilt',prev:'prevQ',next:'nextQ',data:[
-{src:'images/quilts.jpg',cap:'Quilts draped over armchairs (1 of 5)'},
-{src:'images/mudcloth_quilt.jpg',cap:'Handcrafted African mudcloth wall-hanging (2 of 5)'},
-{src:'images/japanese_quilt.jpg',cap:'Asian calligraphy quilted runner on cutting mat (3 of 5)'},
-{src:'images/quilting.jpeg',cap:'Community quilt collection (4 of 5)'},
-{src:'images/quilt_applique.jpeg',cap:'Quilt appliqu\u00e9 (5 of 5)'}]});
+{src:'images/quilts.jpg',cap:'Quilts draped over armchairs (1 of 6)'},
+{src:'images/mudcloth_quilt.jpg',cap:'Handcrafted African mudcloth wall-hanging (2 of 6)'},
+{src:'images/japanese_quilt.jpg',cap:'Asian calligraphy quilted runner on cutting mat (3 of 6)'},
+{src:'images/quilting.jpeg',cap:'Community quilt collection (4 of 6)'},
+{src:'images/quilt_applique.jpeg',cap:'Quilt appliqu\u00e9 (5 of 6)'},
+{src:'images/locquilt.jpeg',cap:'Loc quilt (6 of 6)'}]});
 
 gallery({dlg:'foodDialog',img:'foodImg',cap:'foodCap',open:'openFood',close:'closeFood',prev:'prevF',next:'nextF',data:[
 {src:'images/pompano.jpg',cap:'Pompano (1 of 9)'},
