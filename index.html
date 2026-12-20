@@ -99,20 +99,27 @@
 <div><h3>Mission Bit AI curriculum</h3><p>Intro to AI course materials. Tap to view.</p><p class="tags">AI LITERACY &middot; CURRICULUM DESIGN</p></div>
 </button>
 </article>
+<article class="card">
+<button class="card-btn" id="openCad" aria-haspopup="dialog">
+<span class="badge-count">1 photo &rsaquo;</span>
+<img src="images/cad_djcontroller.jpeg" alt="CAD curriculum" loading="lazy">
+<div><h3>CAD curriculum</h3><p>CAD course materials. Tap to view.</p><p class="tags">CAD &middot; CURRICULUM DESIGN</p></div>
+</button>
+</article>
 <article class="card"><a href="images/ascd_rubric.png" target="_blank" rel="noopener"><img src="images/ascd_rubric.png" alt="ASCD rubric" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>ASCD Rubric</h3></div></article>
 </div>
+
+<details>
+<summary>AI curriculum: LLMs</summary>
+<div class="vgrid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+<figure><div style="position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/uJA6HMp_cZI" title="LLMs video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><figcaption><a href="https://youtu.be/uJA6HMp_cZI" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>
+</div>
+</details>
 
 <details>
 <summary>Graphic design curriculum</summary>
 <div class="gallery contain">
 <a href="images/pictograms.png" target="_blank" rel="noopener"><img src="images/pictograms.png" alt="Pictograms" loading="lazy"></a>
-</div>
-</details>
-
-<details>
-<summary>CAD curriculum</summary>
-<div class="gallery contain">
-<a href="images/cad_djcontroller.jpeg" target="_blank" rel="noopener"><img src="images/cad_djcontroller.jpeg" alt="CAD DJ controller" loading="lazy"></a>
 </div>
 </details>
 
@@ -245,6 +252,17 @@
 <a href="images/philips_exeter_elevation.png" target="_blank" rel="noopener"><img src="images/philips_exeter_elevation.png" alt="Elevation drawing" loading="lazy"></a>
 <a href="images/exploded_axon.png" target="_blank" rel="noopener"><img src="images/exploded_axon.png" alt="Exploded axonometric drawing" loading="lazy"></a>
 <a href="images/cube.png" target="_blank" rel="noopener"><img src="images/cube.png" alt="Cube" loading="lazy"></a>
+</div>
+</details>
+
+<details>
+<summary>Revit</summary>
+<div class="gallery contain">
+<a href="images/revit1.jpeg" target="_blank" rel="noopener"><img src="images/revit1.jpeg" alt="Revit 1" loading="lazy"></a>
+<a href="images/revit2.jpeg" target="_blank" rel="noopener"><img src="images/revit2.jpeg" alt="Revit 2" loading="lazy"></a>
+<a href="images/revit3.jpeg" target="_blank" rel="noopener"><img src="images/revit3.jpeg" alt="Revit 3" loading="lazy"></a>
+<a href="images/revit4.jpeg" target="_blank" rel="noopener"><img src="images/revit4.jpeg" alt="Revit 4" loading="lazy"></a>
+<a href="images/revit5.jpeg" target="_blank" rel="noopener"><img src="images/revit5.jpeg" alt="Revit 5" loading="lazy"></a>
 </div>
 </details>
 
@@ -442,6 +460,18 @@
 </div>
 </dialog>
 
+<dialog id="cadDialog" aria-labelledby="cadCap">
+<div class="modal-body">
+<button class="modal-close" id="closeCad" aria-label="Close modal">&times;</button>
+<img id="cadImg" src="images/cad_djcontroller.jpeg" alt="CAD curriculum">
+<div class="modal-controls">
+<button class="modal-btn" id="prevCad">&lsaquo; Prev</button>
+<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 1)</p>
+<button class="modal-btn" id="nextCad">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
 <dialog id="cqDialog" aria-labelledby="cqCap">
 <div class="modal-body">
 <button class="modal-close" id="closeCq" aria-label="Close modal">&times;</button>
@@ -539,6 +569,9 @@ gallery({dlg:'mbDialog',img:'mbImg',cap:'mbCap',open:'openMb',close:'closeMb',pr
 {src:'images/MBAI1.jpg',cap:'Mission Bit AI curriculum (1 of 3)'},
 {src:'images/MBAI2.jpg',cap:'Mission Bit AI curriculum (2 of 3)'},
 {src:'images/MBAI3.jpg',cap:'Mission Bit AI curriculum (3 of 3)'}]});
+
+gallery({dlg:'cadDialog',img:'cadImg',cap:'cadCap',open:'openCad',close:'closeCad',prev:'prevCad',next:'nextCad',data:[
+{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 1)'}]});
 
 gallery({dlg:'cqDialog',img:'cqImg',cap:'cqCap',open:'openCq',close:'closeCq',prev:'prevCq',next:'nextCq',data:[
 {src:'images/codequest_website.jpeg',cap:'CodeQuest website (1 of 2)'},
