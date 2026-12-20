@@ -363,7 +363,7 @@
 </section>
 
 <section id="music">
-<p class="label">05</p><h2>Sound</h2>
+<p class="label">05</p><h2>Music production</h2>
 <div class="vgrid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
 <figure><div style="position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/Fh21Uvm8Cw0" title="King Tides mix" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><figcaption>King Tides mix &middot; <a href="https://youtu.be/Fh21Uvm8Cw0" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>
 <figure><img src="images/dj.jpeg" alt="DJ" loading="lazy"><figcaption>DJ</figcaption></figure>
@@ -432,11 +432,8 @@
 <div class="vgrid">
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/solar_bot_personal.mp4" type="video/mp4"></video><figcaption>Solar bot</figcaption></figure>
 <figure><button class="fig-btn" id="openEng" aria-haspopup="dialog"><span class="badge-count">2 items &rsaquo;</span><video muted playsinline preload="metadata" src="images/3d_printed_6-valve_engine_wip_demo.mp4#t=0.5"></video></button><figcaption>3D printed 6-valve engine (work in progress)</figcaption></figure>
-<figure><video controls muted loop playsinline preload="none"><source src="images/robotic_hand.mp4" type="video/mp4"></video><figcaption>Robotic hand</figcaption></figure>
-<figure><img src="images/robotic_hand.jpeg" alt="Robotic hand" loading="lazy"><figcaption>Robotic hand</figcaption></figure>
-<figure><img src="images/robotic_hand_personal_wip.jpeg" alt="Robotic hand work in progress" loading="lazy"><figcaption>Robotic hand (work in progress)</figcaption></figure>
-<figure><img src="images/midi1.jpeg" alt="MIDI 1" loading="lazy"><figcaption>MIDI 1</figcaption></figure>
-<figure><img src="images/midi2.jpeg" alt="MIDI 2" loading="lazy"><figcaption>MIDI 2</figcaption></figure>
+<figure><button class="fig-btn" id="openRh" aria-haspopup="dialog"><span class="badge-count">2 items &rsaquo;</span><video muted playsinline preload="metadata" src="images/robotic_hand.mp4#t=0.5"></video></button><figcaption>Robotic hand</figcaption></figure>
+<figure><button class="fig-btn" id="openMidi" aria-haspopup="dialog"><span class="badge-count">2 photos &rsaquo;</span><img src="images/midi1.jpeg" alt="MIDI" loading="lazy"></button><figcaption>MIDI</figcaption></figure>
 <figure><img src="images/paper_lantern.jpeg" alt="Paper lantern" loading="lazy"><figcaption>Paper lantern</figcaption></figure>
 <figure><button class="fig-btn" id="openGlass" aria-haspopup="dialog"><span class="badge-count">3 photos &rsaquo;</span><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg" alt="Faux stained glass lantern, laser cut and 3D printed" loading="lazy"></button><figcaption>Faux stained glass lantern (laser cut and 3D printed)</figcaption></figure>
 </div>
@@ -559,6 +556,30 @@
 <button class="modal-btn" id="prevEng">&lsaquo; Prev</button>
 <p class="modal-caption" id="engCap">3D printed 6-valve engine (1 of 2)</p>
 <button class="modal-btn" id="nextEng">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="rhDialog" aria-labelledby="rhCap">
+<div class="modal-body">
+<button class="modal-close" id="closeRh" aria-label="Close modal">&times;</button>
+<img id="rhImg" src="images/robotic_hand_personal_wip.jpeg" alt="Robotic hand" style="display:none">
+<div class="modal-controls">
+<button class="modal-btn" id="prevRh">&lsaquo; Prev</button>
+<p class="modal-caption" id="rhCap">Robotic hand (1 of 2)</p>
+<button class="modal-btn" id="nextRh">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="midiDialog" aria-labelledby="midiCap">
+<div class="modal-body">
+<button class="modal-close" id="closeMidi" aria-label="Close modal">&times;</button>
+<img id="midiImg" src="images/midi1.jpeg" alt="MIDI">
+<div class="modal-controls">
+<button class="modal-btn" id="prevMidi">&lsaquo; Prev</button>
+<p class="modal-caption" id="midiCap">MIDI (1 of 2)</p>
+<button class="modal-btn" id="nextMidi">Next &rsaquo;</button>
 </div>
 </div>
 </dialog>
@@ -767,6 +788,14 @@ gallery({dlg:'csDialog',img:'csImg',cap:'csCap',open:'openCs',close:'closeCs',pr
 gallery({dlg:'engDialog',img:'engImg',cap:'engCap',open:'openEng',close:'closeEng',prev:'prevEng',next:'nextEng',data:[
 {src:'images/3d_printed_6-valve_engine_wip_demo.mp4',video:true,cap:'3D printed 6-valve engine, work in progress (1 of 2)'},
 {src:'images/vs_engine_parts.jpeg',cap:'Engine parts (2 of 2)'}]});
+
+gallery({dlg:'rhDialog',img:'rhImg',cap:'rhCap',open:'openRh',close:'closeRh',prev:'prevRh',next:'nextRh',data:[
+{src:'images/robotic_hand.mp4',video:true,cap:'Robotic hand (1 of 2)'},
+{src:'images/robotic_hand_personal_wip.jpeg',cap:'Robotic hand, work in progress (2 of 2)'}]});
+
+gallery({dlg:'midiDialog',img:'midiImg',cap:'midiCap',open:'openMidi',close:'closeMidi',prev:'prevMidi',next:'nextMidi',data:[
+{src:'images/midi1.jpeg',cap:'MIDI (1 of 2)'},
+{src:'images/midi2.jpeg',cap:'MIDI (2 of 2)'}]});
 
 gallery({dlg:'glassDialog',img:'glassImg',cap:'glassCap',open:'openGlass',close:'closeGlass',prev:'prevGlass',next:'nextGlass',data:[
 {src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg',cap:'Faux stained glass lantern (1 of 3)'},
