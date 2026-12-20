@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}</style>
+<style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -44,9 +44,23 @@
 <div class="grid" id="g">
 <article class="card" data-cat="robotics">
 <button class="card-btn" id="openRobots" aria-haspopup="dialog">
-<span class="badge-count">5 videos &rsaquo;</span>
+<span class="badge-count">6 items &rsaquo;</span>
 <video autoplay muted loop playsinline preload="metadata"><source src="images/Ferris_wheel.mp4" type="video/mp4"></video>
-<div><h3>Robotics</h3><p>Featuring the Motorized Ferris Wheel, a Lego Spike Prime build demonstrating gear ratios, structural stability, and Scratch-based motor speed control. Also an LED light matrix, autonomous rover, explorer bot, and launcher. Tap to view.</p><p class="tags">ROBOTICS &middot; ENGINEERING &middot; BLOCK CODING</p></div>
+<div><h3>Robotics</h3><p>Featuring the Motorized Ferris Wheel, a Lego Spike Prime build demonstrating gear ratios, structural stability, and Scratch-based motor speed control. Also an LED light matrix, autonomous rover, explorer bot, launcher, and robot dog. Tap to view.</p><p class="tags">ROBOTICS &middot; ENGINEERING &middot; BLOCK CODING</p></div>
+</button>
+</article>
+<article class="card" data-cat="science">
+<button class="card-btn" id="openWater" aria-haspopup="dialog">
+<span class="badge-count">3 videos &rsaquo;</span>
+<video autoplay muted loop playsinline preload="metadata"><source src="images/lava_student_demo.mp4" type="video/mp4"></video>
+<div><h3>Water &amp; Wonder</h3><p>Student science demos with lava, milk, and walking water. Tap to view.</p><p class="tags">SCIENCE &middot; STUDENT WORK</p></div>
+</button>
+</article>
+<article class="card" data-cat="science">
+<button class="card-btn" id="openSport" aria-haspopup="dialog">
+<span class="badge-count">3 items &rsaquo;</span>
+<video autoplay muted loop playsinline preload="metadata"><source src="images/catapult.mp4" type="video/mp4"></video>
+<div><h3>Science in Sport</h3><p>Student-built catapults. Tap to view.</p><p class="tags">SCIENCE &middot; ENGINEERING</p></div>
 </button>
 </article>
 <article class="card" data-cat="design">
@@ -61,14 +75,6 @@
 <details>
 <summary>Student work</summary>
 <div class="vgrid">
-<figure><video controls muted loop playsinline preload="metadata"><source src="images/lava_student_demo.mp4" type="video/mp4"></video><figcaption>Lava</figcaption></figure>
-<figure><video controls muted loop playsinline preload="metadata"><source src="images/milk_student_demo.mp4" type="video/mp4"></video><figcaption>Milk</figcaption></figure>
-<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_circuit_students.mp4" type="video/mp4"></video><figcaption>Paper circuit</figcaption></figure>
-<figure><video controls muted loop playsinline preload="metadata"><source src="images/catapult.mp4" type="video/mp4"></video><figcaption>Catapult</figcaption></figure>
-<figure><img src="images/catapult2_students.jpeg" alt="Catapult students 2" loading="lazy"><figcaption>Catapult 2</figcaption></figure>
-<figure><img src="images/catapult3_students.jpeg" alt="Catapult students 3" loading="lazy"><figcaption>Catapult 3</figcaption></figure>
-<figure><video controls muted loop playsinline preload="none"><source src="images/walking_water_student_demo.mp4" type="video/mp4"></video><figcaption>Walking water</figcaption></figure>
-<figure><img src="images/robot_dog_student.jpeg" alt="Robot dog student project" loading="lazy"><figcaption>Robot dog</figcaption></figure>
 <figure><img src="images/scratch.gif" alt="Scratch project" loading="lazy"><figcaption>Scratch</figcaption></figure>
 </div>
 </details>
@@ -104,9 +110,16 @@
 <div class="grid">
 <article class="card">
 <button class="card-btn" id="openCad" aria-haspopup="dialog">
-<span class="badge-count">1 photo &rsaquo;</span>
+<span class="badge-count">2 items &rsaquo;</span>
 <img src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum" loading="lazy">
 <div><h3>Digital Fabrication curriculum</h3><p>CAD, 3D printing, and laser cutting. Tap to view.</p><p class="tags">CAD &middot; 3D PRINTING &middot; LASER CUTTING</p></div>
+</button>
+</article>
+<article class="card">
+<button class="card-btn" id="openPc" aria-haspopup="dialog">
+<span class="badge-count">5 items &rsaquo;</span>
+<video autoplay muted loop playsinline preload="metadata"><source src="images/paper_circuit_poppy_demo.mp4" type="video/mp4"></video>
+<div><h3>Paper circuits</h3><p>Featuring the paper circuit poppy. Demos, student work, and curriculum. Tap to view.</p><p class="tags">PAPER CIRCUITS &middot; CURRICULUM DESIGN</p></div>
 </button>
 </article>
 <article class="card"><a href="images/ascd_rubric.png" target="_blank" rel="noopener"><img src="images/ascd_rubric.png" alt="ASCD rubric" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>ASCD Rubric</h3></div></article>
@@ -167,18 +180,6 @@
 <a href="images/no_tech_coding_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/no_tech_coding_curriculum.jpeg" alt="No-tech coding curriculum" loading="lazy"></a>
 <a href="images/no_tech_ui_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/no_tech_ui_curriculum.jpeg" alt="No-tech UI curriculum 1" loading="lazy"></a>
 <a href="images/no_tech_ui_curriculum2.jpeg" target="_blank" rel="noopener"><img src="images/no_tech_ui_curriculum2.jpeg" alt="No-tech UI curriculum 2" loading="lazy"></a>
-</div>
-</details>
-
-<details>
-<summary>Paper circuit curriculum</summary>
-<div class="gallery contain">
-<a href="images/paper_circuit_poppy_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/paper_circuit_poppy_curriculum.jpeg" alt="Paper circuit poppy curriculum" loading="lazy"></a>
-<a href="images/paper_circuit_poppy_graphic_design.jpeg" target="_blank" rel="noopener"><img src="images/paper_circuit_poppy_graphic_design.jpeg" alt="Paper circuit poppy graphic design" loading="lazy"></a>
-</div>
-<div class="vgrid">
-<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_circuit_demo.mp4" type="video/mp4"></video><figcaption>Paper circuit demo</figcaption></figure>
-<figure><video controls muted loop playsinline preload="metadata"><source src="images/paper_circuit_poppy_demo.mp4" type="video/mp4"></video><figcaption>Paper circuit poppy demo</figcaption></figure>
 </div>
 </details>
 
@@ -392,7 +393,6 @@
 <div class="vgrid">
 <figure><video controls muted loop playsinline preload="metadata"><source src="images/solar_bot_personal.mp4" type="video/mp4"></video><figcaption>Solar bot</figcaption></figure>
 <figure><video controls muted loop playsinline preload="none"><source src="images/3d_printed_6-valve_engine_wip_demo.mp4" type="video/mp4"></video><figcaption>3D printed 6-valve engine (work in progress)</figcaption></figure>
-<figure><video controls muted loop playsinline preload="none"><source src="images/laser_cut.mp4" type="video/mp4"></video><figcaption>Laser cut</figcaption></figure>
 </div>
 </details>
 </section>
@@ -475,7 +475,7 @@
 <img id="cadImg" src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum">
 <div class="modal-controls">
 <button class="modal-btn" id="prevCad">&lsaquo; Prev</button>
-<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 1)</p>
+<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 2)</p>
 <button class="modal-btn" id="nextCad">Next &rsaquo;</button>
 </div>
 </div>
@@ -511,8 +511,44 @@
 <img id="robotsImg" src="images/game design.png" alt="Robotics" style="display:none">
 <div class="modal-controls">
 <button class="modal-btn" id="prevR">&lsaquo; Prev</button>
-<p class="modal-caption" id="robotsCap">Motorized Ferris Wheel (1 of 5)</p>
+<p class="modal-caption" id="robotsCap">Motorized Ferris Wheel (1 of 6)</p>
 <button class="modal-btn" id="nextR">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="waterDialog" aria-labelledby="waterCap">
+<div class="modal-body">
+<button class="modal-close" id="closeWater" aria-label="Close modal">&times;</button>
+<img id="waterImg" src="images/game design.png" alt="Water and Wonder" style="display:none">
+<div class="modal-controls">
+<button class="modal-btn" id="prevW">&lsaquo; Prev</button>
+<p class="modal-caption" id="waterCap">Lava (1 of 3)</p>
+<button class="modal-btn" id="nextW">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="sportDialog" aria-labelledby="sportCap">
+<div class="modal-body">
+<button class="modal-close" id="closeSport" aria-label="Close modal">&times;</button>
+<img id="sportImg" src="images/catapult2_students.jpeg" alt="Science in Sport" style="display:none">
+<div class="modal-controls">
+<button class="modal-btn" id="prevS">&lsaquo; Prev</button>
+<p class="modal-caption" id="sportCap">Catapult (1 of 3)</p>
+<button class="modal-btn" id="nextS">Next &rsaquo;</button>
+</div>
+</div>
+</dialog>
+
+<dialog id="pcDialog" aria-labelledby="pcCap">
+<div class="modal-body">
+<button class="modal-close" id="closePc" aria-label="Close modal">&times;</button>
+<img id="pcImg" src="images/paper_circuit_poppy_curriculum.jpeg" alt="Paper circuits" style="display:none">
+<div class="modal-controls">
+<button class="modal-btn" id="prevPc">&lsaquo; Prev</button>
+<p class="modal-caption" id="pcCap">Paper circuit poppy demo (1 of 5)</p>
+<button class="modal-btn" id="nextPc">Next &rsaquo;</button>
 </div>
 </div>
 </dialog>
@@ -540,6 +576,7 @@ document.querySelectorAll('#g .card').forEach(c=>c.classList.toggle('hidden',btn
 
 function gallery(o){let i=0;const d=document.getElementById(o.dlg),im=document.getElementById(o.img),cp=document.getElementById(o.cap);
 const vd=document.createElement('video');vd.controls=true;vd.muted=true;vd.loop=true;vd.playsInline=true;vd.preload='metadata';vd.style.cssText='display:none;max-height:75vh;max-width:100%;border-radius:4px;background:#111';im.parentNode.insertBefore(vd,im);
+if(o.curr&&o.curr.length){const dt=document.createElement('details');dt.className='modal-curr';dt.innerHTML='<summary>Curriculum: replicate these activities</summary>'+o.curr.map(c=>'<a href="'+c.src+'" target="_blank" rel="noopener">'+c.cap+'</a>').join('');im.closest('.modal-body').appendChild(dt)}
 function set(n){i=(n+o.data.length)%o.data.length;const x=o.data[i];vd.pause();
 if(x.video){im.style.display='none';vd.style.display='block';vd.src=x.src;vd.play().catch(()=>{})}
 else{vd.style.display='none';im.style.display='block';im.src=x.src}
@@ -592,7 +629,8 @@ gallery({dlg:'mbDialog',img:'mbImg',cap:'mbCap',open:'openMb',close:'closeMb',pr
 {src:'images/MBAI3.jpg',cap:'Mission Bit AI curriculum (3 of 3)'}]});
 
 gallery({dlg:'cadDialog',img:'cadImg',cap:'cadCap',open:'openCad',close:'closeCad',prev:'prevCad',next:'nextCad',data:[
-{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 1)'}]});
+{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 2)'},
+{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting (2 of 2)'}]});
 
 gallery({dlg:'gasDialog',img:'gasImg',cap:'gasCap',open:'openGas',close:'closeGas',prev:'prevGas',next:'nextGas',data:[
 {src:'images/afroarchitects_website.jpeg',cap:'Guide to Architecture School (1 of 7)'},
@@ -608,11 +646,29 @@ gallery({dlg:'cqDialog',img:'cqImg',cap:'cqCap',open:'openCq',close:'closeCq',pr
 {src:'images/codequest_website.mp4',video:true,cap:'CodeQuest walkthrough (2 of 2)'}]});
 
 gallery({dlg:'robotsDialog',img:'robotsImg',cap:'robotsCap',open:'openRobots',close:'closeRobots',prev:'prevR',next:'nextR',data:[
-{src:'images/Ferris_wheel.mp4',video:true,cap:'Motorized Ferris Wheel (1 of 5)'},
-{src:'images/light_matrix.mp4',video:true,cap:'LED Light Matrix Animation (2 of 5)'},
-{src:'images/Rover.mp4',video:true,cap:'Autonomous Rover (3 of 5)'},
-{src:'images/explorer.mp4',video:true,cap:'Explorer Bot (4 of 5)'},
-{src:'images/launcher_students.mp4',video:true,cap:'Launcher (5 of 5)'}]});
+{src:'images/Ferris_wheel.mp4',video:true,cap:'Motorized Ferris Wheel (1 of 6)'},
+{src:'images/light_matrix.mp4',video:true,cap:'LED Light Matrix Animation (2 of 6)'},
+{src:'images/Rover.mp4',video:true,cap:'Autonomous Rover (3 of 6)'},
+{src:'images/explorer.mp4',video:true,cap:'Explorer Bot (4 of 6)'},
+{src:'images/launcher_students.mp4',video:true,cap:'Launcher (5 of 6)'},
+{src:'images/robot_dog_student.jpeg',cap:'Robot dog (6 of 6)'}]});
+
+gallery({dlg:'waterDialog',img:'waterImg',cap:'waterCap',open:'openWater',close:'closeWater',prev:'prevW',next:'nextW',curr:[],data:[
+{src:'images/lava_student_demo.mp4',video:true,cap:'Lava (1 of 3)'},
+{src:'images/milk_student_demo.mp4',video:true,cap:'Milk (2 of 3)'},
+{src:'images/walking_water_student_demo.mp4',video:true,cap:'Walking water (3 of 3)'}]});
+
+gallery({dlg:'sportDialog',img:'sportImg',cap:'sportCap',open:'openSport',close:'closeSport',prev:'prevS',next:'nextS',curr:[],data:[
+{src:'images/catapult.mp4',video:true,cap:'Catapult (1 of 3)'},
+{src:'images/catapult2_students.jpeg',cap:'Catapult 2 (2 of 3)'},
+{src:'images/catapult3_students.jpeg',cap:'Catapult 3 (3 of 3)'}]});
+
+gallery({dlg:'pcDialog',img:'pcImg',cap:'pcCap',open:'openPc',close:'closePc',prev:'prevPc',next:'nextPc',data:[
+{src:'images/paper_circuit_poppy_demo.mp4',video:true,cap:'Paper circuit poppy demo (1 of 5)'},
+{src:'images/paper_circuit_demo.mp4',video:true,cap:'Paper circuit demo (2 of 5)'},
+{src:'images/paper_circuit_students.mp4',video:true,cap:'Paper circuit student work (3 of 5)'},
+{src:'images/paper_circuit_poppy_curriculum.jpeg',cap:'Paper circuit poppy curriculum (4 of 5)'},
+{src:'images/paper_circuit_poppy_graphic_design.jpeg',cap:'Paper circuit poppy graphic design (5 of 5)'}]});
 </script>
 </body>
 </html>
