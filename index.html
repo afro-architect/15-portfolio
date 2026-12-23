@@ -151,8 +151,22 @@
 <li>Neural networks</li>
 </ul>
 <div class="grid" style="margin-top:1rem">
-<article class="card"><img src="images/teach-your-machine.jpg" alt="Teach Your Machine" loading="lazy"><div><h3>Teach Your Machine</h3><p class="tags">AI LITERACY &middot; MACHINE LEARNING</p><a href="https://afro-architect.github.io/teach-your-machine/">View live site</a></div></article>
-<article class="card"><img src="images/Teen.jpg" alt="Teen Lab" loading="lazy"><div><h3>Teen Lab</h3><a href="https://afro-architect.github.io/teach-your-machine/teen/">View live site</a></div></article>
+<article class="card">
+<button class="card-btn" id="openTym" aria-haspopup="dialog">
+<img src="images/teach-your-machine.jpg" alt="Teach Your Machine" loading="lazy">
+<div><h3>Teach Your Machine</h3><p>A garden story that shows grades 2 to 4 how computers learn from examples. Tap for audio, transcript and the process comic.</p><p class="tags">AI LITERACY &middot; MACHINE LEARNING</p></div>
+<img class="comic-strip" src="images/comics/teach-your-machine-strip.jpg" alt="Comic preview of the Teach Your Machine process" loading="lazy">
+</button>
+<div class="card-link"><a href="https://afro-architect.github.io/teach-your-machine/">View live site</a></div>
+</article>
+<article class="card">
+<button class="card-btn" id="openTeen" aria-haspopup="dialog">
+<img src="images/Teen.jpg" alt="Teen Lab" loading="lazy">
+<div><h3>Teen Lab</h3><p>The teen version of Teach Your Machine: test, question and make with pretend AI tools. Tap for audio, transcript and the process comic.</p></div>
+<img class="comic-strip" src="images/comics/teen-lab-strip.jpg" alt="Comic preview of the Teen Lab process" loading="lazy">
+</button>
+<div class="card-link"><a href="https://afro-architect.github.io/teach-your-machine/teen/">View live site</a></div>
+</article>
 <article class="card"><img src="images/Server.jpg" alt="Server for running a local AI model" loading="lazy"><div><h3>Choosing a Local AI Server</h3><p class="tags">AI LITERACY &middot; LOCAL AI</p><a href="https://afro-architect.github.io/locally-hosting-classroom-ai/#background">View live site</a></div></article>
 <article class="card"><div style="padding:0;position:relative;aspect-ratio:4/3;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/uJA6HMp_cZI" title="LLMs video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><div><h3>Large language models</h3><a href="https://youtu.be/uJA6HMp_cZI" target="_blank" rel="noopener">Watch on YouTube</a></div></article>
 <article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/not_like_us.mp4" type="video/mp4"></video><div><h3>Classification tutorial</h3><p>Using IBM's Machine Learning for Kids platform.</p></div></article>
@@ -800,6 +814,93 @@
 </div></div>
 </dialog>
 
+<dialog id="teachDialog" class="proj-modal" aria-labelledby="teachTitle">
+<div class="modal-body arq-body">
+<button class="modal-close" id="closeTym" aria-label="Close modal">&times;</button>
+<img src="images/teach-your-machine.jpg" alt="Teach Your Machine" style="max-height:40vh">
+<div class="proj-extra"><h3 id="teachTitle">Teach Your Machine</h3>
+<p><a href="https://afro-architect.github.io/teach-your-machine/" target="_blank" rel="noopener">View live site</a></p>
+<div class="proj-audio" data-player>
+<p class="proj-label">Listen to the story (synthetic voice)</p>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
+<audio preload="none" src="audio/teach-your-machine-narration.mp3"></audio>
+</div>
+<p class="proj-label">The process as a comic</p>
+<button type="button" class="comic-thumb" data-zoom="images/comics/teach-your-machine-comic.jpg" data-alt="Six-panel comic about Teach Your Machine: learning from examples, seeds and watering, dots and a line, a toolshed server, basil and a succulent, and red and orange peppers."><img src="images/comics/teach-your-machine-comic.jpg" alt="Six-panel comic about Teach Your Machine: learning from examples, seeds and watering, dots and a line, a toolshed server, basil and a succulent, and red and orange peppers." loading="lazy"><span>Tap to zoom</span></button>
+<p class="proj-label">NotebookLM podcast (placeholder, real episode coming soon)</p>
+<audio class="proj-pod" controls preload="none" src="audio/teach-your-machine-podcast.mp3" aria-label="Teach Your Machine podcast placeholder"></audio>
+<details class="proj-transcript"><summary>Transcript</summary>
+<h4>Cold open</h4>
+<p>How do you explain machine learning to a seven-year-old? I started in a garden. When you see lots of roses, you learn what a rose looks like. A computer can learn from examples too. The model is what grows, and the examples are the seeds.</p>
+<h4>Who it is for</h4>
+<p>Teach Your Machine is a website for students in grades 2 to 4. It uses a garden story, short sentences and large touch controls. Students grow a flower for each step and each right answer.</p>
+<p>The garden does the translating. Data is a seed packet with names on it. Training is watering. A server is a toolshed, and a website's instructions are the gardener who gets things from the shed. Too little or too much learning is like too little or too much water.</p>
+<h4>Four lessons</h4>
+<h5>Build a model</h5>
+<p>Students plant red and blue dots, press Learn, and watch the computer draw a line between them. This one is a real learning method, called logistic regression. It can only draw a straight line, so some dot patterns cannot be solved. That is worth talking about: models make mistakes too.</p>
+<h5>Open a toolshed</h5>
+<p>With a grown-up, students run a small server on their own computer. The command keeps other people on the same Wi-Fi from opening the folder. Phones and tablets can read the lesson and take the quiz, but the code needs a laptop or desktop.</p>
+<h5>Train and test</h5>
+<p>Students teach a machine to name three kinds of iris flowers with a short Python program. They split the flowers into a study bed and a test bed. If the computer sees the test flowers first, it can just remember their names, and that is not real learning. In eight trial runs the score ranged from 87 to 100 out of 100.</p>
+<p>Basil and a succulent carry the idea. A machine that only practiced with basil might give a succulent far too much water.</p>
+<h5>Fair data</h5>
+<p>Students teach the Pepper Picking Robot which colors to pick. Show it only red peppers, and it may leave the orange ones behind. That is bias: leaving examples out can make a model unfair. The robot is a pretend model. It only checks which colors you picked, to show the idea.</p>
+<h4>How it changed</h4>
+<p>The first version had a home page and three lessons. I had the reading level lowered to grades 2 to 4, added the fair data lesson and moved the comparisons into a garden story. A phone check found the menu stuck over the lesson and copy buttons covering code, and both were fixed. The first character pictures looked flat, so they were remade in 3D. One put the wrong child in the wheelchair, and it was fixed.</p>
+<h4>Who did what</h4>
+<p>I chose the site idea, the audience, the garden story, the toolshed and gardener, the reading level and the order of changes. Perplexity Computer, an AI assistant, wrote all of the code and the first drafts of the text. The character pictures were made with Nano Banana Pro, a Google image model. The characters are invented. I am responsible for the final content.</p>
+<h4>Where it stands</h4>
+<p>The site is <a href="https://afro-architect.github.io/teach-your-machine/" target="_blank" rel="noopener">live</a>, and its code and lessons are openly licensed.</p>
+<p>It has not been tested with real students, real iPads or phones, or screen readers, and it has no formal reading-level score. Those are the next things to find out.</p>
+</details>
+</div></div>
+</dialog>
+
+<dialog id="teenDialog" class="proj-modal" aria-labelledby="teenTitle">
+<div class="modal-body arq-body">
+<button class="modal-close" id="closeTeen" aria-label="Close modal">&times;</button>
+<img src="images/Teen.jpg" alt="Teen Lab" style="max-height:40vh">
+<div class="proj-extra"><h3 id="teenTitle">Teen Lab</h3>
+<p><a href="https://afro-architect.github.io/teach-your-machine/teen/" target="_blank" rel="noopener">View live site</a></p>
+<div class="proj-audio" data-player>
+<p class="proj-label">Listen to the story (synthetic voice)</p>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
+<audio preload="none" src="audio/teen-lab-narration.mp3"></audio>
+</div>
+<p class="proj-label">The process as a comic</p>
+<button type="button" class="comic-thumb" data-zoom="images/comics/teen-lab-comic.jpg" data-alt="Six-panel comic about Teen Lab: AI in your phone, checking answers, a camera tested on more skin tones, a beat lab, a yarn network and an agent that asks first."><img src="images/comics/teen-lab-comic.jpg" alt="Six-panel comic about Teen Lab: AI in your phone, checking answers, a camera tested on more skin tones, a beat lab, a yarn network and an agent that asks first." loading="lazy"><span>Tap to zoom</span></button>
+<p class="proj-label">NotebookLM podcast (placeholder, real episode coming soon)</p>
+<audio class="proj-pod" controls preload="none" src="audio/teen-lab-podcast.mp3" aria-label="Teen Lab podcast placeholder"></audio>
+<details class="proj-transcript"><summary>Transcript</summary>
+<h4>Cold open</h4>
+<p>AI picks your songs, sorts your photos and finishes your sentences. It can be useful and still be wrong. Teen Lab is a place to catch it being wrong, and to ask who it leaves out.</p>
+<h4>Who it is for</h4>
+<p>Teen Lab is the teen version of Teach Your Machine. It teaches how AI systems work through style, music, food, games, sports, friendships and life after high school. It is written for about a 4th to 6th grade reading level, with large touch controls.</p>
+<p>It starts with a picture word bank of 18 terms. Everything that looks like AI behavior is a small pretend version that runs on the page. The people, scores, chatbot characters and hiring results are made up, and the page does not send or save what students type.</p>
+<h4>Words and seeing</h4>
+<p>In Words, students guess the next word, cut text into tokens and sort made-up answers. A chatbot role play and a sticky note truth test ask whether a confident voice makes something seem true.</p>
+<p>In Seeing, a pretend camera learns from starter photos that show only light-skinned hands. Students change the light, view, background and hand skin tone, find where it fails, add training photos and test again. The gap is in the photos, not in any person.</p>
+<h4>Picks, making and learning</h4>
+<p>In Picks, students move weights and watch a pretend feed change. They act out a world where a hidden score decides who gets to talk, then write a rule to make it fairer.</p>
+<p>In Make, there is an eight bar beat lab with stems, loops, loop chopping and saving as MP3. There is also a maker and detective game about fakes, and two arms races about exams and hiring.</p>
+<p>In Learning, one neuron decides whether to go to a pickup game, and a yarn game turns a class into a network. When the news changes, the weights change too.</p>
+<h4>Agents and fairness</h4>
+<p>An agent is a tool that can plan and do tasks, not just predict responses. Students decide what a pretend agent may touch. They look for sneaky screens that push people, and practice saying yes and no.</p>
+<h4>You and AI</h4>
+<p>The personal side is woven into the AI tabs instead of sitting apart. Retraining a model sits next to relearning after a setback. Footer cards cover help in a crisis, the growing brain and strategies for success. In the US, anyone can call or text <a href="https://988lifeline.org/get-help/" target="_blank" rel="noopener">988</a>.</p>
+<h4>How it changed</h4>
+<p>The first pictures looked too young. The redo moved to a Studio Ghibli inspired 3D world with four friends who are diverse in different ways. The reinforcement learning activity was confusing and looked stuck, so it got numbered steps and a message after each try. Separate tabs for personal growth were braided into the AI tabs.</p>
+<h4>Who did what</h4>
+<p>I chose the topics, audience, reading level and visual style, designed the cast changes and many of the activities, and reviewed each round. Perplexity Computer, an AI assistant, wrote the code and first drafts of the page text. The pictures were made with Nano Banana Pro, a Google image model. The characters are invented. I am responsible for the final content.</p>
+<h4>Where it stands</h4>
+<p>Teen Lab is a <a href="https://afro-architect.github.io/teach-your-machine/teen/" target="_blank" rel="noopener">live draft</a> that has not yet been used with students.</p>
+<p>Real phones and tablets, a formal reading-level score and screen readers are still untested, and a counselor has not reviewed the wellbeing activities. That review should happen before anyone uses them with a class. People who share the identities shown should also be asked how the characters are portrayed.</p>
+</details>
+</div></div>
+</dialog>
+
 <dialog id="zoomDialog" aria-label="Full comic">
 <div class="zoom-bar"><button type="button" data-z="out" aria-label="Zoom out">&minus;</button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit</button><button type="button" data-z="close">Close</button></div>
 <div class="zoom-stage"><img alt="" draggable="false"></div>
@@ -1159,7 +1260,10 @@ const cc=document.getElementById('ccDialog');
 document.getElementById('openCc').onclick=()=>cc.showModal();
 document.getElementById('closeCc').onclick=()=>cc.close();
 cc.onclick=e=>{if(e.target===cc)cc.close()};
-[cc,document.getElementById('lbDialog')].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
+[['teach','Tym'],['teen','Teen']].forEach(([k,i])=>{const d=document.getElementById(k+'Dialog');
+document.getElementById('open'+i).onclick=()=>d.showModal();document.getElementById('close'+i).onclick=()=>d.close();
+d.onclick=e=>{if(e.target===d)d.close()}});
+[cc,...['lbDialog','teachDialog','teenDialog'].map(i=>document.getElementById(i))].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
 const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 document.querySelectorAll('[data-player]').forEach(p=>{
 const a=p.querySelector('audio'),b=p.querySelector('.arq-play'),r=p.querySelector('.proj-seek'),tm=p.querySelector('.proj-time'),nt=p.querySelector('.arq-note');
