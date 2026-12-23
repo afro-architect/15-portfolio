@@ -206,7 +206,13 @@
 <section id="code">
 <p class="label">03</p><h2>Code projects</h2>
 <div class="grid">
-<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video><div><h3>Comic classifier</h3><a href="https://afro-architect.github.io/Comic-Classifier/">View live site</a></div></article>
+<article class="card"><video class="demo" controls muted loop playsinline preload="none"><source src="images/comic_classifier_website.mp4" type="video/mp4"></video>
+<button class="card-btn" id="openCc" aria-haspopup="dialog">
+<div><h3>Comic classifier</h3><p>A camera tool that draws what it sees as a pen-and-ink comic. Tap for audio, transcript and the process comic.</p></div>
+<img class="comic-strip" src="images/comics/comic-classifier-strip.jpg" alt="Comic preview of the Comic Classifier process" loading="lazy">
+</button>
+<div class="card-link"><a href="https://afro-architect.github.io/Comic-Classifier/">View live site</a></div>
+</article>
 <article class="card">
 <button class="card-btn" id="openCq" aria-haspopup="dialog">
 <span class="badge-count">2 items &rsaquo;</span>
@@ -228,7 +234,8 @@
 <button class="card-btn" id="openLb" aria-haspopup="dialog">
 <span class="badge-count">4 photos &rsaquo;</span>
 <img class="contain" src="images/Lookbook.png" alt="Lookbook Studio app" loading="lazy">
-<div><h3>Lookbook Studio</h3><p>A browser tool for designing garment lookbooks. Users build looks on a figure from a library of linework pieces, plan garment details, and lay out linked lookbook pages they can download as a website. Tap to view.</p><p class="tags">DESIGN TOOL &middot; FASHION &middot; JAVASCRIPT</p></div>
+<div><h3>Lookbook Studio</h3><p>A browser tool for designing garment lookbooks. Users build looks on a figure from a library of linework pieces, plan garment details, and lay out linked lookbook pages they can download as a website. Tap for photos, audio, transcript and the process comic.</p><p class="tags">DESIGN TOOL &middot; FASHION &middot; JAVASCRIPT</p></div>
+<img class="comic-strip" src="images/comics/lookbook-studio-strip.jpg" alt="Comic preview of the Lookbook Studio process" loading="lazy">
 </button>
 <div class="card-link"><a href="https://afro-architect.github.io/lookbook-studio-demo-2026/">View live site</a></div>
 </article>
@@ -621,6 +628,94 @@
 <p class="modal-caption" id="lbCap">Lookbook (1 of 4)</p>
 <button class="modal-btn" id="nextLb">Next &rsaquo;</button>
 </div>
+<div class="proj-extra"><h3>Lookbook Studio</h3><p><a href="https://afro-architect.github.io/lookbook-studio-demo-2026/" target="_blank" rel="noopener">View live site</a></p>
+<div class="proj-audio" data-player>
+<p class="proj-label">Listen to the story (synthetic voice)</p>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
+<audio preload="none" src="audio/lookbook-studio-narration.mp3"></audio>
+</div>
+<p class="proj-label">The process as a comic</p>
+<button type="button" class="comic-thumb" data-zoom="images/comics/lookbook-studio-comic.jpg" data-alt="Six-panel comic about how Lookbook Studio was built: narrow size choices, technical sheets, a figure in many sizes, optional body features, Fit check in training, and planned testing."><img src="images/comics/lookbook-studio-comic.jpg" alt="Six-panel comic about how Lookbook Studio was built: narrow size choices, technical sheets, a figure in many sizes, optional body features, Fit check in training, and planned testing." loading="lazy"><span>Tap to zoom</span></button>
+<p class="proj-label">NotebookLM podcast (placeholder, real episode coming soon)</p>
+<audio class="proj-pod" controls preload="none" src="audio/lookbook-studio-podcast.mp3" aria-label="Lookbook Studio podcast placeholder"></audio>
+<details class="proj-transcript"><summary>Transcript</summary>
+<h4>Cold open</h4>
+<p>A sketch of a garment looks finished long before anyone knows whether it will work on a real body. Most of those drawings assume one body. If yours is different, especially if you're shopping on a budget and your size narrows the choices, you're left guessing whether a sleeve will cover what you want covered, or whether a waistband will sit where the picture says it will.</p>
+<p>Lookbook Studio is my attempt to take some of that guessing out, and to hand more of the design process to the person wearing the clothes.</p>
+<h4>Where it started</h4>
+<p>The goal was an interactive web tool for exploring how clothing details can be combined into custom clothes. A style you liked would become a technical sheet: something you could refer to while making the pattern and putting the garment together.</p>
+<p>The pieces around that goal mattered as much as the sheet itself. A library of garment pieces and detail pictures gives you a vocabulary. Lookbook pages let you lay out looks, compare them and share them. I wanted design to feel open to people who don't have a stylist, a dressmaker or a large budget, and who may not find many flattering options in their size.</p>
+<p>One inspiration is credited in the project: <a href="https://www.netflix.com/tudum/articles/survival-of-the-thickest-release-date-news" target="_blank" rel="noopener">Survival of the Thickest</a>, the Netflix comedy co-created by Michelle Buteau and Danielle Sanchez-Witzel, in which Buteau plays a size-inclusive stylist. Lookbook Studio is independent and not affiliated with the show.</p>
+<p>The earliest version saved in the repository already had a lookbook builder, a garment planner that asked who the clothes were for and what they'd do in them, a detail library, and a fitting room with a simple figure. It had no technical sheets yet.</p>
+<h4>From styles to technical sheets</h4>
+<p>The sheets took the shape of my own reference sheets, in three columns:</p>
+<ol><li>Pattern pieces and a cutting guide.</li><li>Flat drawings with callouts.</li><li>Sewing steps in order, with a key explaining the marks.</li></ol>
+<p>They fill in from choices you've already made elsewhere: the pieces on the figure, the details you ticked in the planner, and pictures in the library. Garment terms have plain definitions you can tap.</p>
+<p>One honest boundary stayed in from the start. These are references, not graded patterns. A graded pattern is one that has been properly redrawn for each size, and the tool doesn't do that. So the cut counts are left blank and the sheet says what it is.</p>
+<p>For the linework, I drew the garment designs, used Gemini to rework the lines and Copilot to batch-convert drawings into a scalable format. Perplexity wrote the code.</p>
+<h4>The fitting room changed the project</h4>
+<p>To be size inclusive, a tool has to show size. That sounds obvious. It turned out to be where most of the work went.</p>
+<p>The first answer was a short menu of bodies, with garments scaled to match. But scaling a drawing isn't the same as fitting it. The arms and head didn't stay in proportion. The shoulders looked wrong. At larger sizes the arms stayed thin, and a person looking for their own size wouldn't get a realistic read of anything.</p>
+<p>So I asked for a figure with volume that followed sizing conventions. What we built:</p>
+<ul><li>Proportions taken from a US misses size chart, scaled from size 8. The chart stops at 22, so sizes 24 and 26 are an extension.</li><li>Sizes 4 to 26, five body shapes, and a separate bra band and cup, so that size 18 hourglass with a 44H bust is a real choice.</li><li>Arms, legs and, more modestly, the head that grow with the body.</li><li>Your own measurements, or a brand's size chart, if the built-in numbers don't match you.</li></ul>
+<h4>What Comic Classifier taught the mannequin</h4>
+<p>My other project, Comic Classifier, turns a camera picture into a drawing. There, I had pushed toward building forms out of simple solids that can be joined together or cut away from each other.</p>
+<p>I brought that idea straight across. I asked for deeper contours on the mannequin, like a higher relief built from blocks that are joined or subtracted where appropriate. The figure became a set of rounded shapes (head, neck, limbs, torso, bust, hips and belly) that merge, with light from one side and darker creases where they meet.</p>
+<p>It's still a flat front view with shading. You can't turn it around, and depth from the side doesn't show.</p>
+<h4>Naming the areas people worry about</h4>
+<p>Size alone doesn't answer the question many people actually ask in a fitting room: what is this garment going to do to the part of me I think about most?</p>
+<p>I'm a size 16 with loose skin on my upper arms. I want to know whether a short sleeve hides it or draws the eye to it. So I put together a table of the everyday names people use, such as "apron belly" or "batwing," next to the clinical terms.</p>
+<p>The result is an optional Body features menu. It starts off, and nothing is required. You can add soft upper arms, a lower belly fold, a rounded mid-belly, fuller hips and thighs, inner thighs that touch and more, each as light, medium or full. The everyday description comes first, with the clinical term in small type underneath for anyone who wants to use it with a doctor or physical therapist. With a sleeve on, the tool says how much of the upper arm it covers and whether the hem lands across the widest part.</p>
+<p>The language is deliberate. The shapes are for comparing garments. They are not a diagnosis, a goal or a judgment. Whether to conceal or accentuate is the wearer's call.</p>
+<p>Some things on my list aren't drawn yet, including back rolls, a lower-set bum and skin texture. A front view can't show them well.</p>
+<h4>Resizing that behaves more like clothing</h4>
+<p>Once the body changed, the clothes had to respond. Stretching a whole drawing wider doesn't show how a detail will sit.</p>
+<ul><li>Tops and bottoms are now cut into thin horizontal strips, and each strip is widened to follow the figure at that height.</li><li>You can pinch in or widen just the middle of a garment, and move that band up or down. This came from a skirt whose waistband stuck out when everything else sat correctly.</li><li>A fit button lines the waistband up with the figure's waist. It only makes small changes, so it doesn't quietly redesign the garment.</li><li>From size 14 up, or with certain body features on, technical sheets add pattern and assembly checks for your size. These come from the fitting appendix in my garment library document.</li></ul>
+<p>This gets closer to how a detail might fit or need adjusting. It does not simulate fabric. Garments don't drape, fold or stretch, and the sheets still aren't graded.</p>
+<h4>Skin tone, and a second use we hadn't planned</h4>
+<p>I asked for medium and deep dark skin options on the mannequin, then for a way to match more closely, using foundation shades and undertones. Foundation is a vocabulary many people already have for their own skin.</p>
+<p>The figure now offers preset tones, 50 Fenty Pro Filt'r shade numbers, and a choice of depth from 1 to 10 with an undertone. The depth steps use the colors of the <a href="https://skintone.google/" target="_blank" rel="noopener">Monk Skin Tone Scale</a>. Fenty doesn't publish color values, so the shades are approximations and not brand swatches. An early version read orange at one depth. I suggested that it could be a real copper undertone, and copper became the fifth option, while the accidental orange in the others was toned down.</p>
+<p>That opened a question beyond size. If you can see a garment color against a tone like yours, the fitting room might also help a client think about which palette flatters them. Today that's something you judge by eye. The tool doesn't analyze color or recommend a palette.</p>
+<p>The influence also ran back the other way. Those depths and undertones became a checklist for testing Comic Classifier's hand detection on a wider range of skin.</p>
+<h4>The stretch goal: teaching it to see</h4>
+<p>The next ambition was Fit check: use computer vision to recognize clothing details and, eventually, make recommendations from what you've set in the fitting room. It was modeled on the idea behind Comic Classifier, a camera tool that runs in your browser.</p>
+<h5>What we tried</h5>
+<ol><li>A model that searches a picture for any phrase you type (OWL-ViT). It failed here. Its boxes covered most of the torso, and an off-the-shoulder puff-sleeve top never got either label.</li><li>A popular clothing cutout model. We ruled it out because its license doesn't allow commercial use.</li><li>A two-step approach, which worked much better.</li></ol>
+<h5>What's inside now</h5>
+<p>Think of it as find first, then compare.</p>
+<ul><li>Google's MediaPipe finds the clothing and locates the body's pose, so the tool knows roughly where the neckline, sleeves and legs are.</li><li><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP" target="_blank" rel="noopener">Marqo FashionSigLIP</a>, a model tuned on fashion products, compares each of those areas with short text descriptions.</li></ul>
+<p>Both can run in the browser, so your photo isn't uploaded, and both carry an open license. It's a large download, about 140 MB, which only starts when you tap.</p>
+<p>It shows three suggestions per area, and you choose, or choose "None of these." It can also say "Not sure."</p>
+<h5>How well it did</h5>
+<p>We tested 23 photos, 22 of them of darker-skinned people. On the 14 held back from setup, the first suggestion was right for 8 of 12 necklines, 12 of 12 sleeves and 5 of 5 leg or skirt areas. Those counts include only the areas it managed to find, and it missed some entirely. On the other photos, sleeves did noticeably worse.</p>
+<p>That's a small test, run by the builder and not by wearers. With only one light-skinned photo it can't compare across skin tones, and it hasn't been properly tested on phones.</p>
+<h5>Where it stops</h5>
+<p>Fit check is labeled "in training" in the app. In plain terms, we haven't trained anything yet. It uses models other people trained. It suggests detail names from a single photo, and it doesn't yet make recommendations from your fitting room settings. Live camera analysis is planned, with an estimate of April 2027.</p>
+<h4>The line we chose not to cross</h4>
+<p>We could imagine going further: a model that looks at a person and decides their body type, their "problem areas" or their skin color. I stopped short of that for ethical reasons.</p>
+<p>Those are things a person should get to say about themselves, or leave unsaid. A machine that announces your challenging area is doing the opposite of what the Body features menu is for. So in this tool you choose those settings yourself. The camera looks for the clothes, and uses body position only to work out where on the clothes to look.</p>
+<p>The open question is how else a model could be useful to the people this is for. Ideas to explore, none built:</p>
+<ul><li>Comparing what it sees with your garment planner answers, and nudging you when a detail looks different from what you noted.</li><li>Labeling a thrift find or something already in your closet, so you can try a similar piece on the figure.</li><li>Helping you search the detail library when you don't know what a feature is called.</li></ul>
+<h4>Other people working on this</h4>
+<p>Parts of this exist elsewhere, and they're worth knowing.</p>
+<ul><li><a href="https://freesewing.eu/docs/about/" target="_blank" rel="noopener">FreeSewing</a> is open-source software that drafts sewing patterns to your own measurements. It does the pattern drafting that my sheets don't.</li><li><a href="https://blog.google/products-and-platforms/products/shopping/ai-virtual-try-on-google-shopping/" target="_blank" rel="noopener">Google's virtual try-on</a> shows clothes on real models across sizes and skin tones, using the Monk scale.</li><li><a href="https://style.me/virtual-fitting/" target="_blank" rel="noopener">Style.me</a> offers retailers avatars built from measurements, body shape and skin tone.</li><li><a href="https://arxiv.org/abs/2306.03642" target="_blank" rel="noopener">GarmentCode</a> is research on writing sewing patterns as adjustable programs that can be refit to different bodies.</li><li>Some retail products, such as <a href="https://irisphera.com/" target="_blank" rel="noopener">Irisphera</a>, describe recommending clothes from body shape and color analysis.</li></ul>
+<p>I haven't done a full survey, so I won't claim Lookbook Studio is the only one of its kind. What I care about is the combination: design choices, a figure you set yourself, sewing references and no account.</p>
+<h4>Two projects, one practice</h4>
+<ul><li>Comic Classifier's building blocks shaped the mannequin's relief.</li><li>Its camera approach inspired Fit check, though the two ended up using different models.</li><li>The mannequin's skin tones became a testing checklist for the classifier.</li><li>Both run in the browser, publish as simple web pages, record what failed, and say what's untested.</li></ul>
+<h4>Where it stands</h4>
+<p>Lookbook Studio is <a href="https://afro-architect.github.io/lookbook-studio-demo-2026/" target="_blank" rel="noopener">live</a>. You can plan a garment, try it on a figure you've adjusted, build lookbook pages and make a technical sheet.</p>
+<p>It can't yet grade a pattern, show how fabric drapes, or tell you what suits you.</p>
+<h4>What we'd like to test</h4>
+<p>The next tests that matter are with the people this is for. What follows is a working plan, not an established protocol. We haven't run these steps with participants, and they may change.</p>
+<p>We want to know four things:</p>
+<ul><li>Does the figure feel recognizable across sizes and body shapes?</li><li>Does the language for body features feel respectful and useful?</li><li>Can someone use a technical sheet to make or alter a garment?</li><li>How often does Fit check name details correctly across skin tones, lighting and busy backgrounds?</li></ul>
+<p>The steps might look like this. We'd invite a small group of adults who vary in size, skin tone and sewing experience. Before anything else, we'd explain what's collected, where it's stored, who can see it and when it's deleted, and ask for consent. Body features would stay optional, and anyone could skip a question or stop.</p>
+<p>Each person would set up a figure on their own phone or tablet, try a few details and make a technical sheet. Then we'd ask what felt accurate, what felt off and what was missing.</p>
+<p>For Fit check, we'd use photos shared with permission, write down the right answers before running them, and report the misses by skin tone and setting. Someone who sews would review whether the sheet's steps make sense.</p>
+<p>Then we'd publish what we learned, including what failed, and say what we changed. What we won't do is ask a model to judge anyone's body type, challenging areas or skin color.</p>
+</details>
+</div>
 </div>
 </dialog>
 
@@ -634,6 +729,80 @@
 <button class="modal-btn" id="nextTb">Next &rsaquo;</button>
 </div>
 </div>
+</dialog>
+
+<dialog id="ccDialog" aria-labelledby="ccTitle">
+<div class="modal-body arq-body">
+<button class="modal-close" id="closeCc" aria-label="Close modal">&times;</button>
+<div class="proj-extra"><h3 id="ccTitle">Comic classifier</h3>
+<video controls muted loop playsinline preload="none" src="images/comic_classifier_website.mp4"></video>
+<p><a href="https://afro-architect.github.io/Comic-Classifier/" target="_blank" rel="noopener">View live site</a></p>
+<div class="proj-audio" data-player>
+<p class="proj-label">Listen to the story (synthetic voice)</p>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
+<audio preload="none" src="audio/comic-classifier-narration.mp3"></audio>
+</div>
+<p class="proj-label">The process as a comic</p>
+<button type="button" class="comic-thumb" data-zoom="images/comics/comic-classifier-comic.jpg" data-alt="Six-panel comic about how Comic Classifier was built: a missed smile, drawing what the camera sees, building from simple solids, adding relief, testing on darker skin, and where it stands."><img src="images/comics/comic-classifier-comic.jpg" alt="Six-panel comic about how Comic Classifier was built: a missed smile, drawing what the camera sees, building from simple solids, adding relief, testing on darker skin, and where it stands." loading="lazy"><span>Tap to zoom</span></button>
+<p class="proj-label">NotebookLM podcast (placeholder, real episode coming soon)</p>
+<audio class="proj-pod" controls preload="none" src="audio/comic-classifier-podcast.mp3" aria-label="Comic Classifier podcast placeholder"></audio>
+<details class="proj-transcript"><summary>Transcript</summary>
+<h4>Cold open</h4>
+<p>A few students stood in front of a camera and smiled. We had built a smiling versus not smiling classifier in Teachable Machine, and we were running it live. My darker-skinned students were smiling, and the machine said they weren't.</p>
+<p>I teach students of color, and I'm dark skinned myself. So when I build a camera tool for a classroom, the first question isn't whether it works. It's who it works for.</p>
+<p>This is the story of Comic Classifier: what I asked for, what broke, what we changed, and what we still don't know.</p>
+<h4>The original scope</h4>
+<p>The first prompt, in July 2026, was called "Teach-a-Machine, See-a-Comic." It worked like Teachable Machine or Machine Learning for Kids: you name a few classes, record examples with your camera, and train a small model in the browser. The difference was the output. Instead of confidence bars, an "artist agent" would turn each prediction into a pen-and-ink comic panel, with a caption, a narrator character, and a comic book you could export.</p>
+<p>On paper, it did all of that. But the artist wasn't looking at anything. The classifier said "mug," and the app drew its stock mug. It read the word "smiling" in a class name and drew a smile. An empty room once came out as a confident thumbs up.</p>
+<p>That same day I said what I actually meant: I wanted the drawing to match what the camera and computer vision see. It took until December to make that real.</p>
+<h4>A renderer that draws what it sees</h4>
+<p>In December we came back to it. The first attempt added construction lines and moved the stock drawing around. That wasn't what I'd asked for. The classifier should only name the thing. The drawing has to come from the camera.</p>
+<p>So the artist became a pipeline, in plain terms:</p>
+<ol><li>Cut the object out of the picture. This is the mask.</li><li>Trace its outline, including holes like the inside of a mug handle.</li><li>Guess its volume.</li><li>Light that volume from the upper left.</li><li>Hatch the dark parts with pen strokes.</li></ol>
+<p>None of these ideas is new on its own, and that's worth saying. Computer graphics researchers have been making pen-and-ink pictures for decades. Hertzmann and Zorin showed <a href="https://cims.nyu.edu/gcl/papers/hertzmann2000iss.pdf" target="_blank" rel="noopener">how to draw silhouettes and hatching on smooth surfaces</a> in 2000, and Praun and colleagues got <a href="https://gfx.cs.princeton.edu/proj/hatching/" target="_blank" rel="noopener">hatching to run in real time</a> in 2001. They started from 3D models, so they knew the true shape. We start from one flat photo.</p>
+<p>There are also newer AI models that turn photos straight into line drawings, such as <a href="https://carolineec.github.io/informative_drawings/" target="_blank" rel="noopener">Informative Drawings</a> and <a href="https://arxiv.org/html/2202.05822" target="_blank" rel="noopener">CLIPasso</a>. We didn't use either one. Our drawing is built by rules we can read and change, which suits a teaching tool: you can point at each step.</p>
+<p>What we used to put it online: TensorFlow.js, MediaPipe and Transformers.js to run models inside the browser, React and Vite to build the app, and GitHub Pages to host it. Pictures stay on your device.</p>
+<h4>From flat pictures to building blocks</h4>
+<p>The drawings came out blobby. A mug would have a clean top and a solid black bottom.</p>
+<p>My diagnosis was that we were treating three-dimensional, angled objects as flat views. When the AI checked the code, it found no isometric or orthographic projection step at all. The drawing was the camera's own flat view, and the only 3D idea was a guessed height for each pixel. That guess assumed a simple, symmetrical shape. Where the real object didn't match, the drawing fell apart, and heavy shading piled up on the lower right.</p>
+<p>I'd wanted a voxel layer in the middle: build the object out of simple solids, adding some and cutting others away, the way you would in a 3D modeling program. My architecture training is all over this. We pushed it further: boxes, rounded boxes, capsules, cones, ovals and ring shapes, each tried against the mask to see which fits best, then smaller pieces added or subtracted to cover what's left.</p>
+<p>To be precise, these aren't true voxels. It's what people call two and a half D: one height for each point in the picture, shaped by the building blocks. It never sees the back of the mug.</p>
+<p>This has a long history too. In 1987 Irving Biederman proposed that people recognize objects from <a href="https://www.cs.utexas.edu/~grauman/courses/spring2007/395T/papers/Recognition-by-Components.PDF" target="_blank" rel="noopener">a small set of simple solids he called geons</a>. In 2017 researchers <a href="https://arxiv.org/abs/1612.00404" target="_blank" rel="noopener">trained a network to rebuild objects out of blocks</a>. Ours is humbler: it fits shapes by rule and trains nothing.</p>
+<h4>Adding relief, and arguing with shadows</h4>
+<p>Relief means the sense that a drawing rises off the page. We got there with several models, each with one job. MobileNet was in my first prompt. The AI recommended the others, I approved them, and here is why.</p>
+<ul><li><strong>MobileNet</strong> turns each frame into a list of numbers, and a simple nearest-neighbor vote compares it with your examples. It's small, and training is instant. Teachable Machine also <a href="https://dl.acm.org/doi/fullHtml/10.1145/3334480.3382839" target="_blank" rel="noopener">builds on MobileNet</a>.</li><li><strong>MediaPipe's Interactive Segmenter</strong> cuts the object out. You point at a spot and it returns that object. We chose it because it isn't limited to a fixed list of categories.</li><li><strong>Depth Anything V2 Small</strong> guesses, from one photo, which parts are near and which are far. It replaces some of our made-up height with an estimate from the actual picture. When it lines up with the object, it supplies 60 percent of the relief.</li><li><strong>MediaPipe's Hand Landmarker</strong> marks 21 joints on each hand, so the app knows where fingers are even when they're hard to see.</li><li><strong>EfficientDet-Lite0</strong> is a small finder for everyday things like cups and phones. An optional larger one, <strong>OWL-ViT</strong>, can look for things by name, such as a cane or a wheelchair, though it is still weak at canes.</li></ul>
+<p>We also turned one option down, YOLO-World, because its license didn't fit.</p>
+<p>Shadows were their own fight. Our first relief was so tall that the shadow side turned solid black, so we made it much shallower. An early version mistook skin against a light wall for shadow and erased part of a hand.</p>
+<p>Then there were curled fingers. A fist drew as one lump. I asked whether we could treat the knuckles as cylinders and draw lines where the shadows fall between them. The AI's answer was to change the order: use the hand's structure first and shadows second, because shadows on dark skin can be low contrast, and one fixed shadow rule would treat light and dark hands differently. So each curled finger became a bent stack of cylinders, and each shadow line is measured against that hand's own range of light and dark. If there's no clear shadow, the line is drawn lighter, to show it's a guess.</p>
+<h4>Failure, and a hypothesis</h4>
+<p>It kept failing. And I kept thinking about my students and that smile classifier. My hypothesis: these models haven't seen enough darker skin.</p>
+<p>That isn't a far-fetched worry. The <a href="https://proceedings.mlr.press/v81/buolamwini18a.html" target="_blank" rel="noopener">Gender Shades study</a> found commercial systems misclassified darker-skinned women far more than anyone else, with error rates up to 34.7 percent. Lauren Rhue found emotion tools <a href="https://www.rhsmith.umd.edu/research/race-factor-facial-recognition-tech" target="_blank" rel="noopener">reading Black faces as more negative</a>.</p>
+<p>For our hand model specifically, Google's own <a href="https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Hand%20Tracking%20(Lite_Full)%20with%20Fairness%20Oct%202021.pdf" target="_blank" rel="noopener">fairness report</a> says it found no error pattern by skin tone. But in its table, the darkest of six groups does have the highest error: 6.21 against an average of 5.08. That measures how precisely joints are placed, not how often a hand is missed, and not a mug held in a busy kitchen.</p>
+<p>So what did our own tests show? In the first round, the hand finder found 22 of 27 darker-skin hands. We didn't run a matching set of lighter hands, so we can't say skin tone caused the misses. When we traced the biggest failures, they had other causes. The app was reading the whole room along with the hand. Drawings vanished when the page reloaded. Panels were being drawn before the detailed cutout was ready.</p>
+<p>The hypothesis is still open. It is not proven, and it is not ruled out. And we never retrained any of these models. We use them as they come, plus the examples you record.</p>
+<h4>How testing changed</h4>
+<p>At first, testing meant one stock photo on a computer. I asked whether it worked on dark brown skin, and the honest answer was that it hadn't been tested.</p>
+<p>So I set a condition: I wouldn't test it myself until it had been tested across darker skin tones and real conditions. Then came rounds: 27 photos, 25 photos, then 18 more with low light, busy rooms, dark objects and assistive items. Every round went into the project notes, failures included.</p>
+<p>Stock photos still weren't my kitchen. So I tested on my own phone and sent back what I saw: photos, exported comic books, and then GIFs. One GIF gave 27 frames of my hand, with a black mug and with a thumbs up, in different parts of my home. On those frames, with examples taken from other people's photos, cropping to the hand first took correct names from 14 of 27 to 23 of 27. A second GIF, not used for tuning, went from 2 to 8 out of 9. Those were offline runs on a computer, not the phone.</p>
+<p>One decision changed the design. Most people won't think about their background, so the app should do that work, not them.</p>
+<p>I also asked for a test log, so we could compare each panel with the camera picture that made it, instead of relying on my memory of what went wrong.</p>
+<h4>Where the Lookbook came in</h4>
+<p>Meanwhile, I was building a second project, Lookbook Studio, and the two started talking to each other.</p>
+<p>First, Comic Classifier taught the Lookbook. My mannequin looked like a stick alien, and I asked whether it could have more volume using the same voxel primitives and boolean operations. It was rebuilt from overlapping solids.</p>
+<p>Then the Lookbook gave something back. Its mannequin has skin tones and undertones, including depth steps from 1 to 10 and cool, neutral, warm, olive and copper. Copper began when I noticed an orange cast and asked whether it could be a copper undertone. These colors are on-screen approximations, not measurements of real skin.</p>
+<p>I asked whether we could use that range to train the classifier on skin tone, and then whether we could find photographs that cover it. The outcome wasn't what I expected. You can't simply search a photo set for a paint swatch. One carefully labeled set, Google's <a href="https://skintone.google/mste-dataset" target="_blank" rel="noopener">Monk Skin Tone Examples</a>, says it should not be used to train models. Another, <a href="https://sites.google.com/view/11khands" target="_blank" rel="noopener">11k Hands</a>, is for academic use and shows only the backs and palms of hands.</p>
+<p>So the swatches became something different: a checklist for testing, asking which tones, and which undertones, we have actually tried. The training examples we did use for the cropping test came from <a href="https://arxiv.org/html/2206.08219v2/" target="_blank" rel="noopener">HaGRID, a large hand gesture set</a>, which we didn't sort by tone. A test set balanced by skin tone has not been built yet. That's next.</p>
+<h4>Where it stands</h4>
+<p>It can now draw what's in front of it: a thumbs up with finger cylinders, often a mug that looks like a mug. It also still loses mug handles, draws rough shapes in clutter, and takes its time.</p>
+<p>What I'd tell another teacher is this. The failures were the lesson. Students can see a drawing go wrong in a way they can't see a confidence score go wrong. Then they can ask the questions we asked: What did the camera see? Who was it tested on? And who decides when it works?</p>
+</details>
+</div></div>
+</dialog>
+
+<dialog id="zoomDialog" aria-label="Full comic">
+<div class="zoom-bar"><button type="button" data-z="out" aria-label="Zoom out">&minus;</button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit</button><button type="button" data-z="close">Close</button></div>
+<div class="zoom-stage"><img alt="" draggable="false"></div>
 </dialog>
 
 <dialog id="arqDialog" aria-labelledby="arqTitle">
@@ -983,6 +1152,47 @@ d.addEventListener('close',()=>{a.pause();ui(false)});
 b.onclick=()=>{nt.textContent='';if(a.paused){a.play().catch(()=>{nt.textContent='Audio coming soon.'})}else{a.pause()}};
 a.onplay=()=>ui(true);a.onpause=()=>ui(false);a.onended=()=>ui(false);
 a.onerror=()=>{nt.textContent='Audio coming soon.';ui(false)}})();
+
+// Project modals: Comic Classifier and Lookbook Studio
+(function(){
+const cc=document.getElementById('ccDialog');
+document.getElementById('openCc').onclick=()=>cc.showModal();
+document.getElementById('closeCc').onclick=()=>cc.close();
+cc.onclick=e=>{if(e.target===cc)cc.close()};
+[cc,document.getElementById('lbDialog')].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+document.querySelectorAll('[data-player]').forEach(p=>{
+const a=p.querySelector('audio'),b=p.querySelector('.arq-play'),r=p.querySelector('.proj-seek'),tm=p.querySelector('.proj-time'),nt=p.querySelector('.arq-note');
+const ui=on=>{b.innerHTML=on?'&#10073;&#10073; Pause':'&#9654; Listen';b.setAttribute('aria-pressed',on)};
+const fail=()=>{nt.textContent='Audio could not load.';ui(false)};
+b.onclick=()=>{nt.textContent='';a.paused?a.play().catch(fail):a.pause()};
+a.onplay=()=>{ui(true);document.querySelectorAll('audio,video').forEach(m=>{if(m!==a)m.pause()})};
+a.onpause=a.onended=()=>ui(false);a.onerror=fail;
+a.ontimeupdate=a.onloadedmetadata=()=>{if(a.duration){r.value=a.currentTime/a.duration*1000;tm.textContent=fmt(a.currentTime)+' / '+fmt(a.duration)}};
+r.oninput=()=>{if(a.duration)a.currentTime=r.value/1000*a.duration}});
+document.querySelectorAll('.proj-pod').forEach(a=>a.addEventListener('play',()=>document.querySelectorAll('audio,video').forEach(m=>{if(m!==a)m.pause()})));
+// Comic zoom: pinch, drag, buttons, double tap
+const z=document.getElementById('zoomDialog'),st=z.querySelector('.zoom-stage'),im=st.querySelector('img');
+let s=1,x=0,y=0,fit=1,last=0;const pts=new Map();
+function draw(){const w=im.naturalWidth*s,h=im.naturalHeight*s,W=st.clientWidth,H=st.clientHeight;
+x=w<=W?(W-w)/2:Math.min(0,Math.max(W-w,x));y=h<=H?(H-h)/2:Math.min(0,Math.max(H-h,y));
+im.style.transform=`translate(${x}px,${y}px) scale(${s})`}
+function zoom(n,cx=st.clientWidth/2,cy=st.clientHeight/2){n=Math.min(Math.max(n,fit),Math.max(2,fit*6));x=cx-(cx-x)*n/s;y=cy-(cy-y)*n/s;s=n;draw()}
+function reset(){fit=Math.min(st.clientWidth/im.naturalWidth,st.clientHeight/im.naturalHeight);s=fit;x=y=0;draw()}
+document.querySelectorAll('[data-zoom]').forEach(t=>t.onclick=()=>{im.alt=t.dataset.alt;im.src=t.dataset.zoom;z.showModal();im.decode().then(reset).catch(()=>{})});
+z.querySelector('.zoom-bar').onclick=e=>{const k=e.target.dataset.z;if(k==='in')zoom(s*1.5);else if(k==='out')zoom(s/1.5);else if(k==='fit')reset();else if(k==='close')z.close()};
+const at=e=>{const r=st.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+st.onpointerdown=e=>{st.setPointerCapture(e.pointerId);pts.set(e.pointerId,at(e));
+if(pts.size===1){const n=Date.now(),p=at(e);if(n-last<300){s>fit*1.2?reset():zoom(fit*3,p.x,p.y);last=0}else last=n}};
+st.onpointermove=e=>{if(!pts.has(e.pointerId))return;const o=[...pts.values()],prev=pts.get(e.pointerId),p=at(e);pts.set(e.pointerId,p);
+if(pts.size===1){x+=p.x-prev.x;y+=p.y-prev.y;draw()}
+else if(pts.size===2){const n=[...pts.values()],d=a=>Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),m=a=>({x:(a[0].x+a[1].x)/2,y:(a[0].y+a[1].y)/2});
+x+=m(n).x-m(o).x;y+=m(n).y-m(o).y;zoom(s*d(n)/(d(o)||1),m(n).x,m(n).y)}};
+st.onpointerup=st.onpointercancel=e=>pts.delete(e.pointerId);
+st.onwheel=e=>{e.preventDefault();const p=at(e);zoom(s*(e.deltaY<0?1.15:1/1.15),p.x,p.y)};
+addEventListener('resize',()=>{if(z.open)reset()});
+z.addEventListener('close',()=>pts.clear());
+})();
 </script>
 </body>
 </html>
