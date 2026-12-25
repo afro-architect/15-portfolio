@@ -87,3 +87,6 @@ details.proj-transcript{border-color:rgba(255,255,255,.25)}
 .comic-thumb{margin:0 auto;align-self:center}
 #ccDialog .modal-close,#lbDialog .modal-close{position:sticky;top:8px;align-self:flex-end;flex:none;width:44px;height:44px;margin-bottom:-44px;z-index:3;background:#333;border-radius:50%}
 .proj-modal .modal-close{position:sticky;top:8px;align-self:flex-end;flex:none;width:44px;height:44px;margin-bottom:-44px;z-index:3;background:#333;border-radius:50%}
+/* wayfinding: the menu word for the section on screen gets the same colour as a tapped link */
+nav a[aria-current]{color:var(--accent)}
+@media(hover:none){nav a:hover:not([aria-current]){color:var(--ink)}}
