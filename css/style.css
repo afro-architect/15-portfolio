@@ -90,3 +90,14 @@ details.proj-transcript{border-color:rgba(255,255,255,.25)}
 /* wayfinding: the menu word for the section on screen gets the same colour as a tapped link */
 nav a[aria-current]{color:var(--accent)}
 @media(hover:none){nav a:hover:not([aria-current]){color:var(--ink)}}
+/* Tarot animated cards */
+.card video.tarot-thumb{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#0d1030;pointer-events:none}
+.proj-modal .tarot-loops video[src$="reading-demo.mp4"]{object-fit:contain;background:#11122f}
+
+.tarot-loops{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;position:relative;padding:0 11%;max-width:385px;margin:0 auto}
+.tarot-loops::-webkit-scrollbar{display:none}
+.proj-modal .tarot-loops video{flex:0 0 100%;min-width:0;max-height:none;aspect-ratio:2/3;scroll-snap-align:center;border-radius:8px;display:block}
+.tarot-nav{display:flex;justify-content:center;align-items:center;gap:1.25rem;margin:.6rem 0 1rem}
+.tarot-nav button{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font-size:1.6rem;line-height:1;cursor:pointer}
+.tarot-carousel{width:100%;flex:none}
+.proj-modal .tarot-loops img{flex:0 0 100%;width:100%;min-width:0;max-height:none;aspect-ratio:2/3;object-fit:contain;background:#0d1030;border-radius:8px;scroll-snap-align:center}
