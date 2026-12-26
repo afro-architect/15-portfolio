@@ -13,7 +13,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav><a class="brand" href="#top">Monica Leslie</a>
-<ul><li><a href="#about">About</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#curriculum">Curriculum</a></li><li><a href="#code">Code</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#music">Music</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<ul><li><a href="#about">About</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#curriculum">Curriculum</a></li><li><a href="#code">Code</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#music">Music</a></li><li><a href="#making">Creative projects</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 <header class="hero" id="top">
 <video id="hv" autoplay muted loop playsinline><source src="images/15-web-hero.mp4" type="video/mp4"></video>
 <button class="mute" id="mb" aria-label="Toggle video sound">&#128263; Sound off</button>
@@ -1313,6 +1313,15 @@ const mark=()=>{const line=bar.offsetHeight+innerHeight*.3;let i=-1;secs.forEach
 if(scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=links.length-1;
 links.forEach((a,n)=>n===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);addEventListener('load',mark);mark()})();
+</script>
+<script>
+/* Keep menu jumps on target while lazy images above are still loading. */
+(()=>{const bar=document.querySelector('nav');let timers=[];
+const stop=()=>{timers.forEach(clearTimeout);timers=[]};
+['wheel','touchstart','keydown'].forEach(t=>addEventListener(t,stop,{passive:true}));
+document.querySelectorAll('nav a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const el=document.querySelector(a.hash);if(!el)return;stop();
+el.style.scrollMarginTop=bar.offsetHeight+'px';
+timers=[600,1400,2400,3600].map(ms=>setTimeout(()=>{if(Math.abs(el.getBoundingClientRect().top-bar.offsetHeight)>8)el.scrollIntoView()},ms))}))})();
 </script>
 </body>
 </html>
