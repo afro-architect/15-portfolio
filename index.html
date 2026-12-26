@@ -461,8 +461,11 @@
 <div class="card-link"><a href="https://afro-architect.github.io/our-ai-our-rules/">View live site</a></div>
 </article>
 <article class="card">
-<a href="https://afro-architect.github.io/architects-of-tomorrow-tarot/" target="_blank" rel="noopener"><img src="images/tarot.jpg" alt="Architects of Tomorrow Tarot title above five illustrated tarot cards" loading="lazy"></a>
+<button class="card-btn" id="openTarot" aria-haspopup="dialog">
+<span class="badge-count">Listen &rsaquo;</span>
+<img src="images/tarot.jpg" alt="Architects of Tomorrow Tarot title above five illustrated tarot cards" loading="lazy">
 <div><h3>Architects of Tomorrow Tarot</h3><p>A 78-card web tarot deck centering Afrocentric, intergenerational community, with readings, animated cards, and narration. I art-directed and built it using AI-generated art, animation, and voice.</p><p class="tags">ILLUSTRATION &middot; AI &middot; WEB</p></div>
+</button>
 <div class="card-link"><a href="https://afro-architect.github.io/architects-of-tomorrow-tarot/" target="_blank" rel="noopener">View live site</a></div>
 </article>
 <article class="card" style="opacity:.6;filter:grayscale(1)">
@@ -914,6 +917,35 @@
 <div class="zoom-stage"><img alt="" draggable="false"></div>
 </dialog>
 
+<dialog id="tarotDialog" class="proj-modal" aria-labelledby="tarotTitle">
+<div class="modal-body arq-body">
+<button class="modal-close" id="closeTarot" aria-label="Close modal">&times;</button>
+<img src="images/tarot.jpg" alt="Architects of Tomorrow Tarot title above five illustrated tarot cards" style="max-height:40vh">
+<div class="proj-extra"><h3 id="tarotTitle">Architects of Tomorrow Tarot</h3>
+<p><a href="https://afro-architect.github.io/architects-of-tomorrow-tarot/" target="_blank" rel="noopener">View live site</a></p>
+<div class="proj-audio" data-player>
+<p class="proj-label">Listen: a celebration of the deck (synthetic voice)</p>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
+<audio preload="none" src="audio/tarot-narration.mp3"></audio>
+</div>
+<p><a href="files/architects-of-tomorrow.pdf" download>Download the written description (PDF)</a></p>
+<p class="proj-label" id="tarotPodLabel">NotebookLM podcast coming soon</p>
+<audio class="proj-pod" id="tarotPod" controls hidden preload="metadata" src="audio/tarot-podcast.mp3" aria-label="Architects of Tomorrow podcast" onloadedmetadata="this.hidden=false;document.getElementById('tarotPodLabel').textContent='NotebookLM podcast'"></audio>
+<details class="proj-transcript"><summary>Transcript</summary>
+<p>Seventy-eight cards, and every one of them is a celebration. The Architects of Tomorrow is a tarot deck I art-directed with AI-generated art, animation, and voice. It keeps the familiar bones of tarot, then does something rare. It puts Black life at the center and fills it with skill, tenderness, style, and joy.</p>
+<p>Look at who holds the wisdom. The Empress is a chic elder with silver locs, on a living timber throne, smiling straight at you. The Emperor sits in mudcloth, steady and warm. Grandmothers, young inventors, builders, healers, and a judge all appear with deep skin tones, glorious hair, and visible faces. And they are never just standing there. They are teaching, mending, cooking, sailing, and dancing.</p>
+<p>Then look at what this deck dares to reimagine. Strength has no lion. It is an older woman's hand on a young speaker's shoulder as they step up to the microphone. The Chariot is a wheelchair racer flying down the track while her community cheers. The Hierophant is a judge who leans down to truly listen. Justice is a restorative circle. Death is people sharing keys, beside a young plant and packed boxes: one chapter closing, and another opening. The Tower's storm breaks over builders who keep on raising timber.</p>
+<p>Even the hardest suit is transformed. Swords so often mean pain. Here they also mean brilliance and repair. A silver-haired engineer and three apprentices mend a cracked solar panel. A young innovator delivers a solar kit to her neighbors. A matriarch leads a repair circle around swords that have been laid down. At sunrise, neighbors gather around a model wind turbine with the finished one up on the hill.</p>
+<p>And everywhere, people take care of each other. In The Hermit, an elder lights the path so a young hiker can find the way. In the Ten of Wands, farmers carry one bundle together. In the Four of Swords, a young person naps while an elder keeps watch. In the Five of Cups, grief is met with company. Rest is honored here. So is delight: friends at a roller rink, a grandmother sharing oranges among sunflowers, a graduate inside a ring of light.</p>
+<p>The values are communal ones: learn from your elders, build together, repair what breaks, steward what you have, and pass it on. Some of you may know them from Kwanzaa, whose principles include collective work and responsibility, purpose, and creativity. Some know them through Pan-African study. Here they are part of an ordinary day, any day of the year.</p>
+<p>That is why I call this deck spiritual medicine. If you have rarely seen yourself as the wise one, the protected one, or the one worth celebrating, here you are. Draw a card and ask, where could I practice this today? When someone on a card is being helped, ask who helps you, and whom you can help. When someone is resting, let yourself rest too. It is medicine for reflection, not a cure, and it sits happily beside faith, therapy, and friendship.</p>
+<p>There is an Akan idea from Ghana called Sankofa: go back and get it. This deck reaches back for what is good and carries it forward, gorgeously. And if this is not your heritage, come as a welcome guest, and celebrate with care.</p>
+<p>So shuffle, take a breath, and meet the architects. One of them may look like who you are becoming.</p>
+</details>
+</div></div>
+</dialog>
+
 <dialog id="arqDialog" aria-labelledby="arqTitle">
 <div class="modal-body arq-body">
 <button class="modal-close" id="closeArq" aria-label="Close modal">&times;</button>
@@ -1268,10 +1300,10 @@ const cc=document.getElementById('ccDialog');
 document.getElementById('openCc').onclick=()=>cc.showModal();
 document.getElementById('closeCc').onclick=()=>cc.close();
 cc.onclick=e=>{if(e.target===cc)cc.close()};
-[['teach','Tym'],['teen','Teen']].forEach(([k,i])=>{const d=document.getElementById(k+'Dialog');
+[['teach','Tym'],['teen','Teen'],['tarot','Tarot']].forEach(([k,i])=>{const d=document.getElementById(k+'Dialog');
 document.getElementById('open'+i).onclick=()=>d.showModal();document.getElementById('close'+i).onclick=()=>d.close();
 d.onclick=e=>{if(e.target===d)d.close()}});
-[cc,...['lbDialog','teachDialog','teenDialog'].map(i=>document.getElementById(i))].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
+[cc,...['lbDialog','teachDialog','teenDialog','tarotDialog'].map(i=>document.getElementById(i))].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
 const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 document.querySelectorAll('[data-player]').forEach(p=>{
 const a=p.querySelector('audio'),b=p.querySelector('.arq-play'),r=p.querySelector('.proj-seek'),tm=p.querySelector('.proj-time'),nt=p.querySelector('.arq-note');
