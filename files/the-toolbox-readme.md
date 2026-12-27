@@ -1,6 +1,6 @@
 # The Toolbox (working title)
 
-**Status: work in progress.** This is a private draft. A clinician, domestic abuse advocate or voice hearer has not reviewed the wording. It is not therapy, diagnosis or crisis care, and it can't replace being witnessed by a person.
+**Status: work in progress.** This is an early draft, shared publicly: https://afro-architect.github.io/the-toolbox/ A clinician, domestic abuse advocate or voice hearer has not reviewed the wording. It is not therapy, diagnosis or crisis care, and it can't replace being witnessed by a person.
 
 ## Site description
 
