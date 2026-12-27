@@ -6,7 +6,7 @@
 
 The Toolbox is a reflection and coping-strategy library held in liberation psychology. Visitors describe what they are experiencing, look at which needs are met or unmet, and are offered strategies that fit. They can try one, tap how it feels now (better, same or harder), and record it in a personal plan.
 
-- 42 strategies, each with a moving image, narration and transcript
+- 45 strategies, each with a moving image, narration and transcript
 - Paths: Name it, Toolbox, Underneath, Protection and relationships, My plan
 - Browsing without naming anything
 - Ground me, Get help now and Quick exit kept within reach
@@ -62,6 +62,16 @@ Listing a source does not mean every strategy has been tested. Each strategy sta
 - Social support and PTSD in betrayal trauma: https://pmc.ncbi.nlm.nih.gov/articles/PMC8075088/
 - Fight, flight, freeze, fawn (notes that fawn has a less developed evidence base): https://pmc.ncbi.nlm.nih.gov/articles/PMC13680432/
 - Advocacy for women experiencing partner abuse, Cochrane review: https://www.cochrane.org/CD005043/BEHAV_advocacy-interventions-help-women-who-experience-intimate-partner-abuse-access-community-resources
+
+### Nature and movement
+
+- Blue space and health, systematic review (Gascon et al., 2017): https://bluehealth2020.eu/publications/systematic-review-bluespace/
+- Forest bathing, systematic review and meta-analysis (Siah et al., 2023): https://pubmed.ncbi.nlm.nih.gov/36864583/
+- Forest bathing, meta-analysis rating certainty very low (Andrade et al., 2026): https://pmc.ncbi.nlm.nih.gov/articles/PMC12932220/
+- Exercise for depression, network meta-analysis (Noetel et al., BMJ 2024): https://www.bmj.com/content/384/bmj-2023-075847
+- Exercise and BDNF, meta-analysis (Szuhany et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4314337/
+- What counts as moderate activity, NHS: https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+- John Ratey, Spark: The Revolutionary New Science of Exercise and the Brain (book, 2008)
 
 ### Frameworks
 
