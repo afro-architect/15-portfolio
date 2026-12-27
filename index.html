@@ -927,8 +927,22 @@
 <dialog id="toolboxDialog" class="proj-modal" aria-labelledby="toolboxTitle">
 <div class="modal-body arq-body">
 <button class="modal-close" id="closeToolbox" aria-label="Close modal">&times;</button>
+<div class="tarot-carousel toolbox-carousel">
+<div class="tarot-loops">
+<video class="loopv" muted loop playsinline preload="none" poster="images/toolbox/collective.jpg" src="images/toolbox/collective.mp4" aria-label="Join others upstream: neighbors building garden beds together"></video>
+<video class="loopv" muted loop playsinline preload="none" poster="images/toolbox/culture.jpg" src="images/toolbox/culture.mp4" aria-label="Return to your own traditions: a man and a teen drumming with family"></video>
+<video class="loopv" muted loop playsinline preload="none" poster="images/toolbox/validate.jpg" src="images/toolbox/validate.mp4" aria-label="Say it back to yourself: a man speaking kindly to his reflection"></video>
+<video class="loopv" muted loop playsinline preload="none" controls poster="images/toolbox-demo.jpg" src="images/toolbox-demo.mp4" aria-label="Walkthrough of the site, no sound"></video>
+</div>
+<div class="tarot-nav"><button type="button" data-dir="-1" aria-label="Previous slide">&#8249;</button><span class="tarot-count" aria-live="polite">1 of 4</span><button type="button" data-dir="1" aria-label="Next slide">&#8250;</button></div>
+</div>
 <div class="proj-extra"><h3 id="toolboxTitle" style="padding-right:52px">The Toolbox (work in progress)</h3>
-<video controls muted loop playsinline preload="metadata" poster="images/toolbox-demo.jpg" src="images/toolbox-demo.mp4" aria-label="Walkthrough of the site, no sound"></video>
+<div class="proj-audio" data-player>
+<p class="proj-label">Listen: about The Toolbox (synthetic voice)</p>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
+<audio preload="none" src="audio/toolbox-narration.mp3"></audio>
+</div>
 <p>A reflection and coping library held in liberation psychology. It is not therapy, diagnosis or crisis care. The site is a private draft and its wording has not been reviewed yet.</p>
 <h4 class="proj-label">My intentions</h4>
 <p>I want coping support that does not jeopardize autonomy for anyone who isn't creating harm. You choose what fits, and you can browse without naming anything.</p>
@@ -1527,13 +1541,13 @@ const io=new IntersectionObserver(es=>es.forEach(e=>e.intersectionRatio>=.6?e.ta
 document.querySelectorAll('.loopv').forEach(v=>{v.muted=true;io.observe(v)});})();
 </script>
 <script>
-/* Tarot carousel: arrows and position counter; swiping uses native scroll snap. */
-(()=>{const t=document.querySelector('.tarot-loops'),n=[...t.children],c=document.querySelector('.tarot-count');let i=0;
+/* Carousels: arrows and position counter; swiping uses native scroll snap. */
+document.querySelectorAll('.tarot-carousel').forEach(box=>{const t=box.querySelector('.tarot-loops'),n=[...t.children],c=box.querySelector('.tarot-count');let i=0;
 const mid=e=>e.offsetLeft+e.offsetWidth/2;
 t.addEventListener('scroll',()=>{const m=n[0].offsetLeft+n[0].offsetWidth/2+t.scrollLeft;
 i=n.reduce((b,e,k)=>Math.abs(mid(e)-m)<Math.abs(mid(n[b])-m)?k:b,0);c.textContent=`${i+1} of ${n.length}`},{passive:true});
-document.querySelectorAll('.tarot-nav button').forEach(b=>b.onclick=()=>{const k=(i+ +b.dataset.dir+n.length)%n.length;
-t.scrollTo({left:mid(n[k])-mid(n[0]),behavior:'smooth'})});})();
+box.querySelectorAll('.tarot-nav button').forEach(b=>b.onclick=()=>{const k=(i+ +b.dataset.dir+n.length)%n.length;
+t.scrollTo({left:mid(n[k])-mid(n[0]),behavior:'smooth'})});});
 </script>
 </body>
 </html>

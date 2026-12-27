@@ -101,3 +101,5 @@ nav a[aria-current]{color:var(--accent)}
 .tarot-nav button{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font-size:1.6rem;line-height:1;cursor:pointer}
 .tarot-carousel{width:100%;flex:none}
 .proj-modal .tarot-loops img{flex:0 0 100%;width:100%;min-width:0;max-height:none;aspect-ratio:2/3;object-fit:contain;background:#0d1030;border-radius:8px;scroll-snap-align:center}
+/* Toolbox carousel: square loops, then the 4:3 walkthrough shown whole. */
+.proj-modal .toolbox-carousel .tarot-loops video{aspect-ratio:1;object-fit:contain;background:#000}
