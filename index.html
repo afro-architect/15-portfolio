@@ -468,6 +468,13 @@
 </button>
 <div class="card-link"><a href="https://afro-architect.github.io/architects-of-tomorrow-tarot/" target="_blank" rel="noopener">View live site</a></div>
 </article>
+<article class="card">
+<button class="card-btn" id="openToolbox" aria-haspopup="dialog">
+<span class="badge-count">In progress &rsaquo;</span>
+<video class="loopv tarot-thumb" muted loop playsinline preload="none" poster="images/toolbox-demo.jpg" src="images/toolbox-demo.mp4" aria-label="Walkthrough: finding a coping strategy and adding it to a plan"></video>
+<div><h3>The Toolbox</h3><p>A trauma-informed coping-strategy site: find a strategy, try it, and make a plan.</p><p class="tags" style="color:#8a2f1d;font-weight:700">WORK IN PROGRESS</p><p class="tags">WEB &middot; COMMUNITY CARE &middot; AI</p></div>
+</button>
+</article>
 <article class="card" style="opacity:.6;filter:grayscale(1)">
 <button class="card-btn" id="openArq" aria-haspopup="dialog">
 <span class="badge-count">In progress &rsaquo;</span>
@@ -917,6 +924,24 @@
 <div class="zoom-stage"><img alt="" draggable="false"></div>
 </dialog>
 
+<dialog id="toolboxDialog" class="proj-modal" aria-labelledby="toolboxTitle">
+<div class="modal-body arq-body">
+<button class="modal-close" id="closeToolbox" aria-label="Close modal">&times;</button>
+<div class="proj-extra"><h3 id="toolboxTitle" style="padding-right:52px">The Toolbox (work in progress)</h3>
+<video controls muted loop playsinline preload="metadata" poster="images/toolbox-demo.jpg" src="images/toolbox-demo.mp4" aria-label="Walkthrough of the site, no sound"></video>
+<p>A reflection and coping library held in liberation psychology. It is not therapy, diagnosis or crisis care. The site is a private draft and its wording has not been reviewed yet.</p>
+<h4 class="proj-label">My intentions (DRAFT for Monica to rewrite)</h4>
+<p>I want coping support that does not jeopardize autonomy for anyone who isn't creating harm. You choose what fits, and you can browse without naming anything.</p>
+<p>I look beyond U.S. agencies for evidence, to public health work in other nations too. I hold that the antidote to anxiety is self-trust. And when someone needs to be witnessed by an actual supportive human, the site should say so.</p>
+<p><a href="files/the-toolbox-readme.md" download>Download the README: description, frameworks and citations</a></p>
+<p class="proj-label" id="toolboxPodLabel">NotebookLM podcast coming soon</p>
+<audio class="proj-pod" controls hidden preload="metadata" src="audio/toolbox-podcast.mp3" aria-label="The Toolbox podcast" onloadedmetadata="this.hidden=false;document.getElementById('toolboxPodLabel').textContent='NotebookLM podcast'"></audio>
+<details class="proj-transcript"><summary>Podcast transcript</summary>
+<p>Coming with the podcast episode.</p>
+</details>
+</div></div>
+</dialog>
+
 <dialog id="tarotDialog" class="proj-modal" aria-labelledby="tarotTitle">
 <div class="modal-body arq-body">
 <button class="modal-close" id="closeTarot" aria-label="Close modal">&times;</button>
@@ -1312,10 +1337,10 @@ const cc=document.getElementById('ccDialog');
 document.getElementById('openCc').onclick=()=>cc.showModal();
 document.getElementById('closeCc').onclick=()=>cc.close();
 cc.onclick=e=>{if(e.target===cc)cc.close()};
-[['teach','Tym'],['teen','Teen'],['tarot','Tarot']].forEach(([k,i])=>{const d=document.getElementById(k+'Dialog');
+[['teach','Tym'],['teen','Teen'],['tarot','Tarot'],['toolbox','Toolbox']].forEach(([k,i])=>{const d=document.getElementById(k+'Dialog');
 document.getElementById('open'+i).onclick=()=>d.showModal();document.getElementById('close'+i).onclick=()=>d.close();
 d.onclick=e=>{if(e.target===d)d.close()}});
-[cc,...['lbDialog','teachDialog','teenDialog','tarotDialog'].map(i=>document.getElementById(i))].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
+[cc,...['lbDialog','teachDialog','teenDialog','tarotDialog','toolboxDialog'].map(i=>document.getElementById(i))].forEach(d=>d.addEventListener('close',()=>d.querySelectorAll('audio,video').forEach(m=>m.pause())));
 const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 document.querySelectorAll('[data-player]').forEach(p=>{
 const a=p.querySelector('audio'),b=p.querySelector('.arq-play'),r=p.querySelector('.proj-seek'),tm=p.querySelector('.proj-time'),nt=p.querySelector('.arq-note');
