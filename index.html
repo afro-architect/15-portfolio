@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio of Monica Leslie: STEAM curriculum, student work, code, architecture, and music.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=1227b">
+<link rel="stylesheet" href="css/style.css?v=1227d">
 <style>.gallery a.ext{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:1rem;text-align:center;font:600 1rem "Space Grotesk",sans-serif;color:var(--ink)}.gallery a.ext::after{content:"Open site"}.gallery a.hub::after{content:"Open site";top:6px;bottom:auto}.gallery a.hub .hub-label{position:absolute;left:0;right:0;bottom:0;padding:.5rem .7rem;background:rgba(30,30,30,.82);color:#fff;font:600 .85rem "Space Grotesk",sans-serif;text-align:left}.gallery video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}.vgrid figure{margin:0}.vgrid video,.vgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}.card video.demo{object-fit:contain;background:#111}.card-btn video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card-link{padding:0 1rem 1rem}.card-link a{margin-right:1rem}.modal-curr{margin-top:1rem;text-align:left}.modal-curr a{display:block;margin:.3rem 0}.modal-curr.lesson{max-height:40vh;overflow:auto}.modal-curr.lesson h4{margin:.8rem 0 .3rem}.modal-curr.lesson p,.modal-curr.lesson li{font-size:.9rem;margin:.3rem 0}.modal-curr.lesson ol{padding-left:1.2rem;margin:.3rem 0}.vgrid details.mini{border:0;padding:0;margin:.3rem 0}.vgrid details.mini summary{font-size:.85rem;cursor:pointer}.vgrid details.mini p{font-size:.85rem;margin:.3rem 0}.fig-btn{all:unset;cursor:pointer;display:block;width:100%;position:relative}.fig-btn .badge-count{position:absolute;top:.5rem;right:.5rem;z-index:1;background:rgba(0,0,0,.7);color:#fff;font-size:.75rem;padding:.2rem .5rem;border-radius:999px}.vgrid img.contain,.card img.contain{object-fit:contain;background:#fff}.bc-body{text-align:left;padding:1rem;max-height:85vh;overflow:auto}.bc-body iframe{display:block;margin:.6rem 0}.arq-body{align-items:stretch;text-align:left}.arq-body img{align-self:center}.arq-body h3{margin:1rem 0 .6rem}.arq-body h4{margin:1rem 0 .3rem;font-family:"Space Grotesk",sans-serif}.arq-body p{margin:.5rem 0;color:#e5e5e5;font-size:.95rem}.arq-audio{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.arq-play{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.6rem 1.3rem;font:600 .95rem "Space Grotesk",sans-serif;cursor:pointer}.arq-play:hover{background:var(--teal)}.arq-play:focus-visible{outline:2px solid #fff;outline-offset:2px}.arq-note{font-size:.85rem;color:#e7b8ab}</style>
 </head>
 <body>
@@ -172,8 +172,9 @@
 <article class="card"><img src="images/how-a-gpu-works.jpg" alt="Three teens looking at a graphics card in a plant-filled workshop" loading="lazy"><div><h3>Teen Lab: How a GPU Works</h3><p>Teens race a CPU against a GPU, step through pixel and AI math, and try a pretend chip designer.</p><p class="tags">AI LITERACY &middot; HARDWARE</p><a href="https://afro-architect.github.io/teach-your-machine/gpu/">View live site</a></div></article>
 <article class="card">
 <button class="card-btn" id="openSize" aria-haspopup="dialog">
+<span class="badge-count">5 steps &rsaquo;</span>
 <img src="images/right-size-cover.jpg" alt="A woman studying a printed Server Layout Plan" loading="lazy">
-<div><h3>Choosing the right size and place for AI</h3><p>Choosing a Local AI Server: a planning aid for schools, libraries and community groups. Tap for the five-step story with narration.</p><p class="tags">AI LITERACY &middot; LOCAL AI</p></div>
+<div><h3>Choosing the right size and place for AI</h3><p>Choosing a Local AI Server: a planning aid for schools, libraries and community groups. Tap to view.</p><p class="tags">AI LITERACY &middot; LOCAL AI</p></div>
 </button>
 <div class="card-link"><a href="https://afro-architect.github.io/locally-hosting-classroom-ai/#background">View live site</a></div>
 </article>
@@ -926,51 +927,22 @@
 </div></div>
 </dialog>
 
-<dialog id="sizeDialog" class="proj-modal" aria-labelledby="sizeTitle">
-<div class="modal-body arq-body">
+<dialog id="sizeDialog" aria-labelledby="sizeCap">
+<div class="modal-body">
 <button class="modal-close" id="closeSize" aria-label="Close modal">&times;</button>
-<img src="images/right-size-cover.jpg" alt="A woman studying a printed Server Layout Plan" style="max-height:40vh">
-<div class="proj-extra"><h3 id="sizeTitle">Choosing the right size and place for AI</h3>
-<p><a href="https://afro-architect.github.io/locally-hosting-classroom-ai/" target="_blank" rel="noopener">View live site</a></p>
-<div class="proj-audio" data-player>
-<p class="proj-label">Listen to the five steps (synthetic voice)</p>
-<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note"></span></div>
+<img id="sizeImg" class="size-img" src="images/right-size/step1.jpg" alt="A seated student at a desk with a laptop and a question above it, drawn as a section sketch">
+<div class="modal-controls">
+<button class="modal-btn" id="prevSize">&lsaquo; Prev</button>
+<p class="modal-caption" id="sizeCap" aria-live="polite">A student asks for help (1 of 5)</p>
+<button class="modal-btn" id="nextSize">Next &rsaquo;</button>
+</div>
+<div class="size-text" id="sizeText"><p>A student is building a website about a problem they care about. They get stuck and type a question into an AI tool. It feels like a private chat with a helper. But the words leave the keyboard. Where do they land?</p></div>
+<div class="proj-audio size-audio" data-player>
+<div class="arq-audio"><button class="arq-play" type="button" aria-pressed="false">&#9654; Listen</button><span class="proj-time"></span><span class="arq-note">All five steps, synthetic voice</span></div>
 <input type="range" class="proj-seek" value="0" min="0" max="1000" aria-label="Seek in narration">
 <audio preload="none" src="audio/right-size-narration.mp3"></audio>
 </div>
-<div class="tarot-carousel step-carousel">
-<div class="tarot-loops" tabindex="0" role="region" aria-label="Five steps, swipe or use arrows">
-<div class="step-slide">
-<h4>1. A student asks for help</h4>
-<img src="images/right-size/step1.jpg" alt="A seated student at a desk with a laptop and a question above it, drawn as a section sketch" loading="lazy" style="width:100%;height:auto;max-height:none;border-radius:8px">
-<p>A student is building a website about a problem they care about. They get stuck and type a question into an AI tool. It feels like a private chat with a helper. But the words leave the keyboard. Where do they land?</p>
 </div>
-<div class="step-slide">
-<h4>2. Three places it could go</h4>
-<img src="images/right-size/step2.jpg" alt="Plan sketch: a laptop with three arrows to a room, a school and a company" loading="lazy" style="width:100%;height:auto;max-height:none;border-radius:8px">
-<p>It can stay in the room, go to the school, or go to a company. Each choice changes who can see it and who can switch it off.</p>
-</div>
-<div class="step-slide">
-<h4>3. The model is made somewhere else</h4>
-<img src="images/right-size/step3.jpg" alt="Elevation sketch: a large data center sends a model file to a small classroom" loading="lazy" style="width:100%;height:auto;max-height:none;border-radius:8px">
-<p>An AI model is made once, in huge data centers. That part is finished, and a school cannot change it. The finished model can then be copied to a smaller computer, such as one at a school. Running it there changes where students&#x27; questions go. It does not change how the model was made. Any bias from the original training comes along with it.</p>
-</div>
-<div class="step-slide">
-<h4>4. Bigger is not always better</h4>
-<img src="images/right-size/step4.jpg" alt="Diagram: a small model is one laptop and one server passing a request and an answer back and forth. A large model is shown zoomed far out, as a campus of data center halls full of racks, with cooling towers and a power connection, and the small model appears as a tiny dot at the same scale" loading="lazy" style="width:100%;height:auto;max-height:none;border-radius:8px">
-<p>A small model can sort photos or check spelling. At that scale, one laptop sends a request to one server and gets an answer back. A large model is a different order of size, so the picture zooms far out: halls of racks, cooling and a power connection make up one campus. The small model appears in that picture as a tiny dot, at the same scale. A large model is only needed for harder jobs, so matching the tool to the task can cut cost and complexity.</p>
-</div>
-<div class="step-slide">
-<h4>5. Your community decides</h4>
-<img src="images/right-size/step5.jpg" alt="Plan sketch, two tables. Left: a host sits at the head of a table already set, and four guests are invited. Right: five people sit around a table they designed together." loading="lazy" style="width:100%;height:auto;max-height:none;border-radius:8px">
-<p>This site gives a menu, not a verdict. The people who live with the choice decide, and they can say no, not yet, or ask for more information.</p>
-<p>Invited to a table, or building it? Being invited to someone else&#x27;s table means the rules, the menu and the seating are already set, and you are a guest. john a. powell, who directs the Othering &amp; Belonging Institute, describes belonging differently: people co-create the table and the menu together, so it is partly theirs. He has called this difference the one between inclusion and belonging. That is why the next pages ask who owns what and who decides before anything is chosen.</p>
-</div>
-</div>
-<div class="tarot-nav"><button type="button" data-dir="-1" aria-label="Previous step">&#8249;</button><span class="tarot-count" aria-live="polite">1 of 5</span><button type="button" data-dir="1" aria-label="Next step">&#8250;</button></div>
-</div>
-<p>The cover image is a computer-generated illustration.</p>
-</div></div>
 </dialog>
 
 <dialog id="zoomDialog" aria-label="Full comic">
@@ -1603,6 +1575,11 @@ t.addEventListener('scroll',()=>{const m=n[0].offsetLeft+n[0].offsetWidth/2+t.sc
 i=n.reduce((b,e,k)=>Math.abs(mid(e)-m)<Math.abs(mid(n[b])-m)?k:b,0);c.textContent=`${i+1} of ${n.length}`},{passive:true});
 box.querySelectorAll('.tarot-nav button').forEach(b=>b.onclick=()=>{const k=(i+ +b.dataset.dir+n.length)%n.length;
 t.scrollTo({left:mid(n[k])-mid(n[0]),behavior:'smooth'})});});
+</script>
+<script>
+(()=>{const S=[["A student asks for help", "A seated student at a desk with a laptop and a question above it, drawn as a section sketch", ["A student is building a website about a problem they care about. They get stuck and type a question into an AI tool. It feels like a private chat with a helper. But the words leave the keyboard. Where do they land?"]], ["Three places it could go", "Plan sketch: a laptop with three arrows to a room, a school and a company", ["It can stay in the room, go to the school, or go to a company. Each choice changes who can see it and who can switch it off."]], ["The model is made somewhere else", "Elevation sketch: a large data center sends a model file to a small classroom", ["An AI model is made once, in huge data centers. That part is finished, and a school cannot change it. The finished model can then be copied to a smaller computer, such as one at a school. Running it there changes where students' questions go. It does not change how the model was made. Any bias from the original training comes along with it."]], ["Bigger is not always better", "Diagram: a small model is one laptop and one server passing a request and an answer back and forth. A large model is shown zoomed far out, as a campus of data center halls full of racks, with cooling towers and a power connection, and the small model appears as a tiny dot at the same scale", ["A small model can sort photos or check spelling. At that scale, one laptop sends a request to one server and gets an answer back. A large model is a different order of size, so the picture zooms far out: halls of racks, cooling and a power connection make up one campus. The small model appears in that picture as a tiny dot, at the same scale. A large model is only needed for harder jobs, so matching the tool to the task can cut cost and complexity."]], ["Your community decides", "Plan sketch, two tables. Left: a host sits at the head of a table already set, and four guests are invited. Right: five people sit around a table they designed together.", ["This site gives a menu, not a verdict. The people who live with the choice decide, and they can say no, not yet, or ask for more information.", "Invited to a table, or building it? Being invited to someone else's table means the rules, the menu and the seating are already set, and you are a guest. john a. powell, who directs the Othering & Belonging Institute, describes belonging differently: people co-create the table and the menu together, so it is partly theirs. He has called this difference the one between inclusion and belonging. That is why the next pages ask who owns what and who decides before anything is chosen."]]];let i=0;const $=id=>document.getElementById(id);
+const set=n=>{i=(n+S.length)%S.length;const [t,alt,p]=S[i];$('sizeImg').src='images/right-size/step'+(i+1)+'.jpg';$('sizeImg').alt=alt;$('sizeCap').textContent=t+' ('+(i+1)+' of '+S.length+')';$('sizeText').replaceChildren(...p.map(x=>Object.assign(document.createElement('p'),{textContent:x})))};
+$('prevSize').onclick=()=>set(i-1);$('nextSize').onclick=()=>set(i+1);$('openSize').addEventListener('click',()=>set(0))})();
 </script>
 </body>
 </html>
