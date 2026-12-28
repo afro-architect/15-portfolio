@@ -103,3 +103,6 @@ nav a[aria-current]{color:var(--accent)}
 .proj-modal .tarot-loops img{flex:0 0 100%;width:100%;min-width:0;max-height:none;aspect-ratio:2/3;object-fit:contain;background:#0d1030;border-radius:8px;scroll-snap-align:center}
 /* Toolbox carousel: square loops, then the 4:3 walkthrough shown whole. */
 .proj-modal .toolbox-carousel .tarot-loops video{aspect-ratio:1;object-fit:contain;background:#000}
+.proj-modal .step-carousel .tarot-loops{max-width:620px;padding:0;gap:1rem;align-items:flex-start}
+.proj-modal .step-slide{flex:0 0 100%;min-width:0;scroll-snap-align:center}
+.proj-modal .step-carousel .step-slide img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:8/5;object-fit:contain;background:#fff;border-radius:8px;margin-bottom:.75rem}
