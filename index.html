@@ -1155,7 +1155,13 @@
 <dialog id="arqDialog" aria-labelledby="arqTitle">
 <div class="modal-body arq-body">
 <button class="modal-close" id="closeArq" aria-label="Close modal">&times;</button>
-<img src="images/dj_quilt.jpg" alt="DJ quilt, work in progress" style="max-height:40vh">
+<div id="sosCar" role="group" aria-roledescription="carousel" aria-label="DJ quilt photo and Sanctuaries of Sound walkthrough" style="width:100%">
+<div class="sos-track" tabindex="0">
+<figure><img src="images/dj_quilt.jpg" alt="DJ quilt, work in progress" style="width:100%;height:50vh;object-fit:contain"><figcaption>The quilt, work in progress (1 of 2)</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="images/sanctuaries-walkthrough.jpg" src="videos/sanctuaries-walkthrough.mp4" style="width:100%;height:50vh;background:#000;object-fit:contain" aria-label="Captioned walkthrough of Sanctuaries of Sound using the AfroArchitect card"></video><figcaption>Sanctuaries of Sound walkthrough, with sound (2 of 2)</figcaption></figure>
+</div>
+<div class="modal-controls"><button type="button" class="modal-btn" data-step="-1">&lsaquo; Prev</button><button type="button" class="modal-btn" data-step="1">Next &rsaquo;</button></div>
+</div>
 <h3 id="arqTitle">Augmented Reality Quilt <span class="tags" style="color:#e7b8ab">WORK IN PROGRESS</span></h3>
 <div class="arq-audio">
 <button class="arq-play" id="arqPlay" type="button" aria-pressed="false"><span id="arqIcon">&#9654;</span> <span id="arqLabel">Listen</span></button>
@@ -1168,14 +1174,6 @@
 <p>I will then digitize the quilt and add event triggers that display augmented reality audio recordings of music, voice narration, and visuals of their stories.</p>
 <h4>Companion site: Sanctuaries of Sound</h4>
 <p>A community quilt archive I am building alongside this quilt. It is a work in progress.</p>
-<div id="sosCar" role="group" aria-roledescription="carousel" aria-label="Sanctuaries of Sound screenshots">
-<div class="sos-track" tabindex="0">
-<figure><a href="images/sanctuaries-quilt.png" target="_blank" rel="noopener"><img src="images/sanctuaries-quilt.png" alt="Sanctuaries of Sound home page: a quilt of blocks for DJs, venues and parties" width="1200" height="800"></a><figcaption>Home page: a block for every DJ, venue and party (1 of 3)</figcaption></figure>
-<figure><a href="images/sanctuaries-patch.png" target="_blank" rel="noopener"><img src="images/sanctuaries-patch.png" alt="A DJ card with a record-style drawing and narration player" width="1200" height="800"></a><figcaption>A DJ card with drawing and narration (2 of 3)</figcaption></figure>
-<figure><a href="images/sanctuaries-community.png" target="_blank" rel="noopener"><img src="images/sanctuaries-community.png" alt="Community quilt view with featured artists checked" width="1200" height="800"></a><figcaption>Community quilt: choose featured artists (3 of 3)</figcaption></figure>
-</div>
-<div class="modal-controls"><button type="button" class="modal-btn" data-step="-1">&lsaquo; Prev</button><button type="button" class="modal-btn" data-step="1">Next &rsaquo;</button></div>
-</div>
 <p><a class="btn" href="https://afro-architect.github.io/sanctuaries-of-sound/" target="_blank" rel="noopener">Visit Sanctuaries of Sound</a></p>
 </div>
 </dialog>
@@ -1599,9 +1597,12 @@ const go=()=>el.scrollIntoView({behavior:'instant'}),ro=new ResizeObserver(go);r
 const stop=()=>ro.disconnect();['wheel','touchstart','mousedown','keydown'].forEach(t=>addEventListener(t,stop,{once:true,passive:true}));setTimeout(stop,6000)})();
 </script>
 <script>
-/* screenshot carousel in the quilt pop-up: buttons or swipe, wrapping at both ends */
-(()=>{const t=document.querySelector('#sosCar .sos-track');let at=0;
-document.querySelectorAll('#sosCar [data-step]').forEach(b=>b.onclick=()=>{const n=t.children.length,w=t.clientWidth;at=(Math.round(t.scrollLeft/w)+ +b.dataset.step+n)%n;t.scrollTo({left:at*w,behavior:'smooth'})})})();
+/* quilt pop-up carousel: buttons or swipe, wrapping at both ends; video stops when out of view, on close, or when narration plays */
+(()=>{const t=document.querySelector('#sosCar .sos-track'),v=t.querySelector('video'),a=document.getElementById('arqAudio');let at=0;
+document.querySelectorAll('#sosCar [data-step]').forEach(b=>b.onclick=()=>{const n=t.children.length,w=t.clientWidth;at=(Math.round(t.scrollLeft/w)+ +b.dataset.step+n)%n;t.scrollTo({left:at*w,behavior:'smooth'})});
+new IntersectionObserver(e=>{if(e[0].intersectionRatio<.5)v.pause()},{threshold:.5}).observe(v);
+v.addEventListener('play',()=>a.pause());a.addEventListener('play',()=>v.pause());
+document.getElementById('arqDialog').addEventListener('close',()=>v.pause())})();
 </script>
 </body>
 </html>
