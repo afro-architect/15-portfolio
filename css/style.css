@@ -108,3 +108,12 @@ nav a[aria-current]{color:var(--accent)}
 .size-text,.size-audio{width:100%;max-width:640px;text-align:left}
 @media(min-width:800px){.proj-modal .toolbox-carousel .tarot-loops{max-width:min(640px,68vh);padding:0}
 .proj-modal .toolbox-carousel .tarot-loops video{width:100%;height:auto}}
+
+/* Greyed-out "coming soon" cards */
+.card.soon-card{background:#d9d9d7;color:#333}
+.soon-card .ph{display:block;width:100%;aspect-ratio:4/3;background:#bdbdbb}
+.soon-card h3,.soon-card p{color:#333}
+.soon-card .tags,.soon-card .soon-flag{color:#3d3d3d}
+.soon-card .soon-flag{font:600 .8rem "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.ph-square{flex:none;width:min(100%,45vh);aspect-ratio:1;margin:0 auto;display:flex;align-items:center;justify-content:center;background:#8a8a88;color:#111;border-radius:6px;font:600 .95rem "Space Grotesk",sans-serif}
+.proj-modal .arq-play:disabled{background:#666;border-color:#666;color:#eee;cursor:not-allowed}
