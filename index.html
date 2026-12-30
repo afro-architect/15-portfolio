@@ -1155,11 +1155,13 @@
 <dialog id="arqDialog" aria-labelledby="arqTitle">
 <div class="modal-body arq-body">
 <button class="modal-close" id="closeArq" aria-label="Close modal">&times;</button>
-<div id="sosCar" role="group" aria-roledescription="carousel" aria-label="DJ quilt photo, Sanctuaries of Sound walkthrough and AfroArchitect pop-up" style="width:100%">
+<div id="sosCar" role="group" aria-roledescription="carousel" aria-label="DJ quilt photo and Sanctuaries of Sound screens" style="width:100%">
 <div class="sos-track" tabindex="0">
-<figure><img src="images/dj_quilt.jpg" alt="DJ quilt, work in progress" style="width:100%;height:50vh;object-fit:contain"><figcaption>The quilt, work in progress (1 of 3)</figcaption></figure>
-<figure><video controls playsinline preload="none" poster="images/sanctuaries-walkthrough.jpg" src="videos/sanctuaries-walkthrough.mp4" style="width:100%;height:50vh;background:#000;object-fit:contain" aria-label="Captioned walkthrough of Sanctuaries of Sound using the AfroArchitect card"></video><figcaption>Sanctuaries of Sound walkthrough, with sound (2 of 3)</figcaption></figure>
-<figure><video autoplay muted loop playsinline preload="metadata" poster="images/afroarchitect-popup.jpg" src="videos/afroarchitect-popup.mp4" style="width:100%;height:65vh;object-fit:contain" aria-label="The AfroArchitect pop-up on Sanctuaries of Sound: an animated record, description and narration player"></video><figcaption>The AfroArchitect pop-up on Sanctuaries of Sound (3 of 3)</figcaption></figure>
+<figure><img src="images/dj_quilt.jpg" alt="DJ quilt, work in progress" style="width:100%;height:50vh;object-fit:contain"><figcaption>The quilt, work in progress (1 of 5)</figcaption></figure>
+<figure><img src="images/sanctuaries-desktop.jpg" alt="Sanctuaries of Sound on a desktop screen: the menu beside a quilt of DJs, venues and parties" loading="lazy" style="width:100%;height:50vh;object-fit:contain"><figcaption>Sanctuaries of Sound on desktop (2 of 5)</figcaption></figure>
+<figure><video muted loop playsinline preload="none" poster="images/share-a-memory-loop.jpg" src="videos/share-a-memory-loop.mp4" style="width:100%;height:65vh;object-fit:contain" aria-label="Filling in the Share a memory steps: choose, tell, make a patch, set permissions and review"></video><figcaption>Sharing a memory, step by step (3 of 5)</figcaption></figure>
+<figure><video muted loop playsinline preload="none" poster="images/community-quilt-loop.jpg" src="videos/community-quilt-loop.mp4" style="width:100%;height:65vh;object-fit:contain" aria-label="Choosing artists and venues, watching the community quilt arrange itself and opening a memory"></video><figcaption>Building a community quilt (4 of 5)</figcaption></figure>
+<figure><video muted loop playsinline preload="none" poster="images/afroarchitect-popup.jpg" src="videos/afroarchitect-popup.mp4" style="width:100%;height:65vh;object-fit:contain" aria-label="The AfroArchitect pop-up on Sanctuaries of Sound: an animated record, description and narration player"></video><figcaption>The AfroArchitect pop-up on Sanctuaries of Sound (5 of 5)</figcaption></figure>
 </div>
 <div class="modal-controls"><button type="button" class="modal-btn" data-step="-1">&lsaquo; Prev</button><button type="button" class="modal-btn" data-step="1">Next &rsaquo;</button></div>
 </div>
@@ -1598,12 +1600,12 @@ const go=()=>el.scrollIntoView({behavior:'instant'}),ro=new ResizeObserver(go);r
 const stop=()=>ro.disconnect();['wheel','touchstart','mousedown','keydown'].forEach(t=>addEventListener(t,stop,{once:true,passive:true}));setTimeout(stop,6000)})();
 </script>
 <script>
-/* quilt pop-up carousel: buttons or swipe, wrapping at both ends; video stops when out of view, on close, or when narration plays */
-(()=>{const t=document.querySelector('#sosCar .sos-track'),v=t.querySelector('video'),a=document.getElementById('arqAudio');let at=0;
+/* quilt pop-up carousel: buttons or swipe, wrapping at both ends; silent loops play only while in view */
+(()=>{const t=document.querySelector('#sosCar .sos-track'),vs=[...t.querySelectorAll('video')],a=document.getElementById('arqAudio');let at=0;
 document.querySelectorAll('#sosCar [data-step]').forEach(b=>b.onclick=()=>{const n=t.children.length,w=t.clientWidth;at=(Math.round(t.scrollLeft/w)+ +b.dataset.step+n)%n;t.scrollTo({left:at*w,behavior:'smooth'})});
-new IntersectionObserver(e=>{if(e[0].intersectionRatio<.5)v.pause()},{threshold:.5}).observe(v);
-v.addEventListener('play',()=>a.pause());a.addEventListener('play',()=>v.pause());
-document.getElementById('arqDialog').addEventListener('close',()=>v.pause())})();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.intersectionRatio<.5?e.target.pause():e.target.play().catch(()=>{})),{threshold:.5});
+vs.forEach(v=>io.observe(v));
+document.getElementById('arqDialog').addEventListener('close',()=>vs.forEach(v=>v.pause()))})();
 </script>
 </body>
 </html>
