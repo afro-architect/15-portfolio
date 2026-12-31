@@ -1167,10 +1167,18 @@
 <dialog id="simDialog" class="proj-modal" aria-labelledby="simTitle">
 <div class="modal-body">
 <button class="modal-close" id="closeSim" aria-label="Close modal">&times;</button>
-<img src="images/build-a-local-server.jpg" alt="A 3D bedroom with a desk by a window, from Build a Local Server" style="max-width:100%;height:auto;border-radius:6px">
+<div id="simCar" role="group" aria-roledescription="carousel" aria-label="Screens from Build a Local Server" style="width:100%">
+<div class="sos-track" tabindex="0">
+<figure style="box-sizing:border-box;padding:0 2px"><img src="images/build-a-local-server.jpg" alt="A 3D bedroom with a desk by a window" loading="lazy" style="width:100%;height:55vh;object-fit:contain"><figcaption>Home lab opening room (1 of 5)</figcaption></figure>
+<figure style="box-sizing:border-box;padding:0 2px"><img src="images/bals-closet.jpg" alt="Pick a size screen with School closet selected: a locked rack room in 3D" loading="lazy" style="width:100%;height:55vh;object-fit:contain"><figcaption>Pick a size: school server closet (2 of 5)</figcaption></figure>
+<figure style="box-sizing:border-box;padding:0 2px"><img src="images/bals-minirack.jpg" alt="Pick a size screen with Mini rack selected: a small rack of computers in 3D" loading="lazy" style="width:100%;height:55vh;object-fit:contain"><figcaption>Pick a size: home mini rack (3 of 5)</figcaption></figure>
+<figure style="box-sizing:border-box;padding:0 2px"><img src="images/bals-terminal.jpg" alt="Type to the server screen with a pretend terminal window" loading="lazy" style="width:100%;height:55vh;object-fit:contain"><figcaption>Typing commands in a terminal (4 of 5)</figcaption></figure>
+<figure style="box-sizing:border-box;padding:0 2px"><img src="images/bals-ai.jpg" alt="Add the AI model screen with model choices and a pretend chat" loading="lazy" style="width:100%;height:55vh;object-fit:contain"><figcaption>Choosing an AI model (5 of 5)</figcaption></figure>
+</div>
+<div class="modal-controls" style="justify-content:center"><button type="button" class="modal-btn" data-sim="-1">&lsaquo; Prev</button><button type="button" class="modal-btn" data-sim="1">Next &rsaquo;</button></div>
+</div>
 <div class="proj-extra"><h3 id="simTitle">Build a Local Server</h3>
 <p>An interactive simulation of setting up a server, so people can make informed choices about where AI and shared files live. Each path tells a made-up story, then walks through the choices in 3D, with a word list, read aloud and a card to download.</p>
-<p><strong>Work in progress:</strong> all paths work. Characters, hands and saved progress are still being built, planned for January 2027.</p>
 <p><a href="https://afro-architect.github.io/build-a-local-server/">View live site</a></p>
 <p class="proj-label">NotebookLM podcast: How Schools Host Local AI Servers (21 min)</p>
 <p>AI hosts discuss the plan for this simulator, recorded before it was built. Please read the listening notes with it.</p>
@@ -2440,6 +2448,10 @@ document.querySelectorAll('#sosCar [data-step]').forEach(b=>b.onclick=()=>{const
 const io=new IntersectionObserver(es=>es.forEach(e=>e.intersectionRatio<.5?e.target.pause():e.target.play().catch(()=>{})),{threshold:.5});
 vs.forEach(v=>io.observe(v));
 document.getElementById('arqDialog').addEventListener('close',()=>vs.forEach(v=>v.pause()))})();
+</script>
+<script>
+(()=>{const t=document.querySelector('#simCar .sos-track');
+document.querySelectorAll('#simCar [data-sim]').forEach(b=>b.onclick=()=>{const n=t.children.length,w=t.clientWidth,at=(Math.round(t.scrollLeft/w)+ +b.dataset.sim+n)%n;t.scrollTo({left:at*w,behavior:'smooth'})})})();
 </script>
 </body>
 </html>
