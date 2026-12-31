@@ -135,7 +135,7 @@
 <article class="card"><a href="images/ascd_rubric.png" target="_blank" rel="noopener"><img src="images/ascd_rubric.png" alt="ASCD rubric" loading="lazy" style="object-fit:contain;background:#fff"></a><div><h3>ASCD Rubric</h3></div></article>
 </div>
 
-<details>
+<details open>
 <summary>AI curriculum</summary>
 <ul style="margin:1rem 0 0">
 <li>AI literacy</li>
@@ -200,12 +200,7 @@
 <details>
 <summary>Web design curriculum</summary>
 <div class="gallery contain">
-<a href="images/page-structure-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/page-structure-web-curriculum.jpeg" alt="Web curriculum: page structure" loading="lazy"></a>
-<a href="images/content-in-page-structure-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/content-in-page-structure-web-curriculum.jpeg" alt="Web curriculum: content in page structure" loading="lazy"></a>
-<a href="images/content-block-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/content-block-web-curriculum.jpeg" alt="Web curriculum: content block" loading="lazy"></a>
-<a href="images/grids-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/grids-web-curriculum.jpeg" alt="Web curriculum: grids" loading="lazy"></a>
-<a href="images/form-web-curriculum.jpeg" target="_blank" rel="noopener"><img src="images/form-web-curriculum.jpeg" alt="Web curriculum: forms" loading="lazy"></a>
-<a href="images/text_hierarchy_web_curriculum.jpeg" target="_blank" rel="noopener"><img src="images/text_hierarchy_web_curriculum.jpeg" alt="Web curriculum: text hierarchy" loading="lazy"></a>
+<figure><button class="fig-btn" id="openWeb" aria-haspopup="dialog"><span class="badge-count">6 pages &rsaquo;</span><img src="images/page-structure-web-curriculum.jpeg" alt="Web design curriculum, 6 pages" loading="lazy"></button><figcaption>Web design curriculum</figcaption></figure>
 </div>
 </details>
 
@@ -656,6 +651,19 @@
 <p class="modal-caption" id="csCap">Cardstock house demo (1 of 2)</p>
 <button class="modal-btn" id="nextCs">Next &rsaquo;</button>
 </div>
+</div>
+</dialog>
+
+<dialog id="webDialog" aria-labelledby="webCap">
+<div class="modal-body">
+<button class="modal-close" id="closeWeb" aria-label="Close modal">&times;</button>
+<img id="webImg" src="images/page-structure-web-curriculum.jpeg" alt="Web design curriculum page">
+<div class="modal-controls">
+<button class="modal-btn" id="prevWeb">&lsaquo; Prev</button>
+<p class="modal-caption" id="webCap">Page structure (1 of 6)</p>
+<button class="modal-btn" id="nextWeb">Next &rsaquo;</button>
+</div>
+<div class="modal-controls"><button class="modal-btn" id="zoomWeb" data-zoom="images/page-structure-web-curriculum.jpeg" data-alt="Web design curriculum page">Zoom in</button></div>
 </div>
 </dialog>
 
@@ -2314,6 +2322,16 @@ gallery({dlg:'gasDialog',img:'gasImg',cap:'gasCap',open:'openGas',close:'closeGa
 {src:'images/afroarchitets6_website.jpeg',cap:'Guide to Architecture School (6 of 7)'},
 {src:'images/afroarchitets7_website.jpeg',cap:'Guide to Architecture School (7 of 7)'}]});
 
+gallery({dlg:'webDialog',img:'webImg',cap:'webCap',open:'openWeb',close:'closeWeb',prev:'prevWeb',next:'nextWeb',data:[
+{src:'images/page-structure-web-curriculum.jpeg',cap:'Page structure (1 of 6)'},
+{src:'images/content-in-page-structure-web-curriculum.jpeg',cap:'Content in page structure (2 of 6)'},
+{src:'images/content-block-web-curriculum.jpeg',cap:'Content block (3 of 6)'},
+{src:'images/grids-web-curriculum.jpeg',cap:'Grids (4 of 6)'},
+{src:'images/form-web-curriculum.jpeg',cap:'Forms (5 of 6)'},
+{src:'images/text_hierarchy_web_curriculum.jpeg',cap:'Text hierarchy (6 of 6)'}]});
+{const i=document.getElementById('webImg'),b=document.getElementById('zoomWeb');
+i.addEventListener('load',()=>{b.dataset.zoom=i.getAttribute('src');b.dataset.alt=document.getElementById('webCap').textContent});i.onclick=()=>b.click()}
+
 gallery({dlg:'cqDialog',img:'cqImg',cap:'cqCap',open:'openCq',close:'closeCq',prev:'prevCq',next:'nextCq',data:[
 {src:'images/codequest_website.jpeg',cap:'CodeQuest website (1 of 2)'},
 {src:'images/codequest_website.mp4',video:true,cap:'CodeQuest walkthrough (2 of 2)'}]});
@@ -2456,6 +2474,10 @@ document.getElementById('arqDialog').addEventListener('close',()=>vs.forEach(v=>
 <script>
 (()=>{const t=document.querySelector('#simCar .sos-track');
 document.querySelectorAll('#simCar [data-sim]').forEach(b=>b.onclick=()=>{const n=t.children.length,w=t.clientWidth,at=(Math.round(t.scrollLeft/w)+ +b.dataset.sim+n)%n;t.scrollTo({left:at*w,behavior:'smooth'})})})();
+</script>
+<script>
+/* Phones: start with every drawer closed. Larger screens keep the drawers marked open. */
+if(matchMedia('(max-width:767px), (pointer:coarse) and (max-height:500px)').matches)document.querySelectorAll('details[open]').forEach(d=>d.open=false);
 </script>
 </body>
 </html>
