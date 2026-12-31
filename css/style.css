@@ -111,7 +111,8 @@ nav a[aria-current]{color:var(--accent)}
 
 /* Greyed-out "coming soon" cards */
 .card.soon-card{background:#d9d9d7;color:#333}
-.soon-card .ph{display:block;width:100%;aspect-ratio:4/3;background:#bdbdbb}
+.soon-card .ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/3;background:#bdbdbb}
+.soon-card .ph span{padding:.7rem 1.2rem;border:2px solid #333;border-radius:999px;color:#222;font:700 1.05rem "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.08em}
 .soon-card h3,.soon-card p{color:#333}
 .soon-card .tags,.soon-card .soon-flag{color:#3d3d3d}
 .soon-card .soon-flag{font:600 .8rem "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.06em}
