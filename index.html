@@ -238,6 +238,12 @@
 </button>
 <div class="card-link"><a href="https://afro-architect.github.io/Comic-Classifier/">View live site</a></div>
 </article>
+<article class="card"><video class="demo loopv" muted loop playsinline preload="none" style="object-fit:contain;background:#fffdf7" poster="images/brick-bot/poster.jpg" src="images/brick-bot/loop.mp4" aria-label="A simulated robot follows code blocks through a cave to a green goal, no sound"></video>
+<button class="card-btn" id="openBot" aria-haspopup="dialog">
+<div><h3>Brick Bot Lab</h3><p>Build a robot from digital press-fit parts, code it with blocks and run it on a simulated mat. An independent practice tool for classrooms without a robotics kit. Designed and directed by me, with code written with AI assistance. Camera gestures and classifiers are in training, to help learners test how machines classify. Estimate: spring 2027. Tap for screenshots.</p><p class="tags" style="color:#8a2f1d;font-weight:700">WORK IN PROGRESS</p><p class="tags">ROBOTICS &middot; BLOCK CODING</p></div>
+</button>
+<div class="card-link"><a href="https://afro-architect.github.io/brick-bot-lab/">View live site</a></div>
+</article>
 <article class="card">
 <button class="card-btn" id="openCq" aria-haspopup="dialog">
 <span class="badge-count">2 items &rsaquo;</span>
@@ -676,6 +682,19 @@
 <p class="modal-caption" id="wpCap">Website Planner (1 of 4)</p>
 <button class="modal-btn" id="nextWp">Next &rsaquo;</button>
 </div>
+</div>
+</dialog>
+
+<dialog id="botDialog" aria-labelledby="botCap">
+<div class="modal-body">
+<button class="modal-close" id="closeBot" aria-label="Close modal">&times;</button>
+<img id="botImg" src="images/brick-bot/build.jpg" alt="Brick Bot Lab screenshot">
+<div class="modal-controls">
+<button class="modal-btn" id="prevBot">&lsaquo; Prev</button>
+<p class="modal-caption" id="botCap">Build (1 of 7)</p>
+<button class="modal-btn" id="nextBot">Next &rsaquo;</button>
+</div>
+<div class="modal-controls"><button class="modal-btn" id="zoomBot" data-zoom="images/brick-bot/build.jpg" data-alt="Brick Bot Lab screenshot">Zoom in</button></div>
 </div>
 </dialog>
 
@@ -2282,6 +2301,17 @@ gallery({dlg:'wpDialog',img:'wpImg',cap:'wpCap',open:'openWp',close:'closeWp',pr
 {src:'images/webplan2.jpeg',cap:'Website Planner (2 of 4)'},
 {src:'images/webplan3.jpeg',cap:'Website Planner (3 of 4)'},
 {src:'images/webplan4.jpeg',cap:'Website Planner (4 of 4)'}]});
+
+gallery({dlg:'botDialog',img:'botImg',cap:'botCap',open:'openBot',close:'closeBot',prev:'prevBot',next:'nextBot',data:[
+{src:'images/brick-bot/build.jpg',cap:'Build: a Ferris wheel from press-fit parts and pinned beams (1 of 7)'},
+{src:'images/brick-bot/code.jpg',cap:'Code: snap blocks together (2 of 7)'},
+{src:'images/brick-bot/run.jpg',cap:'Run: watch the robot on a simulated cave mat (3 of 7)'},
+{src:'images/brick-bot/lesson-1.jpg',cap:'Curriculum: a 45-minute lesson plan made from the build (4 of 7)'},
+{src:'images/brick-bot/lesson-2.jpg',cap:'Curriculum: picture steps for building in order (5 of 7)'},
+{src:'images/brick-bot/ai-sensor.jpg',cap:'AI, in training (estimate spring 2027): teach a color sensor classifier and test its mistakes (6 of 7)'},
+{src:'images/brick-bot/ai-gesture.jpg',cap:'AI, in training (estimate spring 2027): steer by pointing, with buttons if there is no camera (7 of 7)'}]});
+{const i=document.getElementById('botImg'),b=document.getElementById('zoomBot');
+i.addEventListener('load',()=>{b.dataset.zoom=i.getAttribute('src');b.dataset.alt=document.getElementById('botCap').textContent;i.alt=b.dataset.alt});i.onclick=()=>b.click()}
 
 gallery({dlg:'lbDialog',img:'lbImg',cap:'lbCap',open:'openLb',close:'closeLb',prev:'prevLb',next:'nextLb',data:[
 {src:'images/Lookbook.jpg',cap:'Lookbook (1 of 4)'},
