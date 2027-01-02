@@ -120,7 +120,7 @@
 <div class="grid">
 <article class="card">
 <button class="card-btn" id="openCad" aria-haspopup="dialog">
-<span class="badge-count">5 items &rsaquo;</span>
+<span class="badge-count">3 items &rsaquo;</span>
 <img src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum" loading="lazy">
 <div><h3>Digital Fabrication curriculum</h3><p>CAD, 3D printing, and laser cutting. Tap to view.</p><p class="tags">CAD &middot; 3D PRINTING &middot; LASER CUTTING</p></div>
 </button>
@@ -553,7 +553,7 @@
 <figure><button class="fig-btn" id="openRh" aria-haspopup="dialog"><span class="badge-count">2 items &rsaquo;</span><video muted playsinline preload="metadata" src="images/robotic_hand.mp4#t=0.5"></video></button><figcaption>Robotic hand</figcaption></figure>
 <figure><button class="fig-btn" id="openMidi" aria-haspopup="dialog"><span class="badge-count">2 photos &rsaquo;</span><img src="images/midi1.jpeg" alt="MIDI" loading="lazy"></button><figcaption>MIDI</figcaption></figure>
 <figure><img src="images/paper_lantern.jpeg" alt="Paper lantern" loading="lazy"><figcaption>Paper lantern</figcaption></figure>
-<figure><button class="fig-btn" id="openGlass" aria-haspopup="dialog"><span class="badge-count">3 photos &rsaquo;</span><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg" alt="Faux stained glass lantern, laser cut and 3D printed" loading="lazy"></button><figcaption>Faux stained glass lantern (laser cut and 3D printed)</figcaption></figure>
+<figure><button class="fig-btn" id="openGlass" aria-haspopup="dialog"><span class="badge-count">5 items &rsaquo;</span><img src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg" alt="Faux stained glass lantern, laser cut and 3D printed" loading="lazy"></button><figcaption>Faux stained glass lantern (laser cut and 3D printed)</figcaption></figure>
 </div>
 </details>
 </section>
@@ -636,7 +636,7 @@
 <img id="cadImg" src="images/cad_djcontroller.jpeg" alt="Digital Fabrication curriculum">
 <div class="modal-controls">
 <button class="modal-btn" id="prevCad">&lsaquo; Prev</button>
-<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 5)</p>
+<p class="modal-caption" id="cadCap">CAD DJ controller (1 of 3)</p>
 <button class="modal-btn" id="nextCad">Next &rsaquo;</button>
 </div>
 </div>
@@ -2102,7 +2102,7 @@
 <img id="glassImg" src="images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg" alt="Faux stained glass lantern">
 <div class="modal-controls">
 <button class="modal-btn" id="prevGlass">&lsaquo; Prev</button>
-<p class="modal-caption" id="glassCap">Faux stained glass lantern (1 of 3)</p>
+<p class="modal-caption" id="glassCap">Faux stained glass lantern (1 of 5)</p>
 <button class="modal-btn" id="nextGlass">Next &rsaquo;</button>
 </div>
 </div>
@@ -2288,11 +2288,9 @@ gallery({dlg:'mbDialog',img:'mbImg',cap:'mbCap',open:'openMb',close:'closeMb',pr
 {src:'images/MBAI3.jpg',cap:'Mission Bit AI curriculum (3 of 3)'}]});
 
 gallery({dlg:'cadDialog',img:'cadImg',cap:'cadCap',open:'openCad',close:'closeCad',prev:'prevCad',next:'nextCad',data:[
-{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 5)'},
-{src:'images/lantern_in_tinkercad.mp4',video:true,cap:'Lantern in Tinkercad (2 of 5)'},
-{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting (3 of 5)'},
-{src:'images/3d_printers_demo.jpeg',cap:'3D printers demo (4 of 5)'},
-{src:'images/mascots.mp4',video:true,cap:'Mascots (5 of 5)'}]});
+{src:'images/cad_djcontroller.jpeg',cap:'CAD DJ controller (1 of 3)'},
+{src:'images/3d_printers_demo.jpeg',cap:'3D printers demo (2 of 3)'},
+{src:'images/mascots.mp4',video:true,cap:'Mascots (3 of 3)'}]});
 
 gallery({dlg:'gbDialog',img:'gbImg',cap:'gbCap',open:'openGb',close:'closeGb',prev:'prevGb',next:'nextGb',data:[
 {src:'images/gingerbread_house_students.jpeg',cap:'Gingerbread house (1 of 2)'},
@@ -2345,9 +2343,11 @@ gallery({dlg:'midiDialog',img:'midiImg',cap:'midiCap',open:'openMidi',close:'clo
 {src:'images/midi2.jpeg',cap:'MIDI (2 of 2)'}]});
 
 gallery({dlg:'glassDialog',img:'glassImg',cap:'glassCap',open:'openGlass',close:'closeGlass',prev:'prevGlass',next:'nextGlass',data:[
-{src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg',cap:'Faux stained glass lantern (1 of 3)'},
-{src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal2.jpeg',cap:'Faux stained glass lantern (2 of 3)'},
-{src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal3.jpeg',cap:'Faux stained glass lantern (3 of 3)'}]});
+{src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal.jpeg',cap:'Faux stained glass lantern (1 of 5)'},
+{src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal2.jpeg',cap:'Faux stained glass lantern (2 of 5)'},
+{src:'images/faux_stained_glass_lantern_lasercut_3d_printed_personal3.jpeg',cap:'Faux stained glass lantern (3 of 5)'},
+{src:'images/lantern_in_tinkercad.mp4',video:true,cap:'Lantern in Tinkercad (4 of 5)'},
+{src:'images/laser_cut.mp4',video:true,cap:'Laser cutting the lantern panels (5 of 5)'}]});
 
 gallery({dlg:'gasDialog',img:'gasImg',cap:'gasCap',open:'openGas',close:'closeGas',prev:'prevGas',next:'nextGas',data:[
 {src:'images/afroarchitects_website.jpeg',cap:'Guide to Architecture School (1 of 7)'},
