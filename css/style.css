@@ -111,8 +111,10 @@ nav a[aria-current]{color:var(--accent)}
 
 /* Greyed-out "coming soon" cards */
 .card.soon-card{background:#d9d9d7;color:#333}
-.soon-card .ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/3;background:#bdbdbb}
-.soon-card .ph span{padding:.7rem 1.2rem;border:2px solid #333;border-radius:999px;color:#222;font:700 1.05rem "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.soon-media{position:relative;display:block;width:100%;aspect-ratio:4/3;background:#bdbdbb;overflow:hidden}
+.card .soon-media video{display:block;width:100%;height:100%;max-height:none;aspect-ratio:auto;margin:0;object-fit:contain;filter:grayscale(1);opacity:.75;pointer-events:none}
+.soon-media span{position:absolute;left:.5rem;top:.5rem;white-space:nowrap;padding:.4rem 1rem;border:2px solid #333;border-radius:999px;background:#e6e6e4;color:#222;font:700 .8rem "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.proj-modal video.soon-demo{flex:none;width:min(100%,45vh);height:auto;aspect-ratio:1;margin:0 auto;display:block;border-radius:6px}
 .soon-card h3,.soon-card p{color:#333}
 .soon-card .tags,.soon-card .soon-flag{color:#3d3d3d}
 .soon-card .soon-flag{font:600 .8rem "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:.06em}
